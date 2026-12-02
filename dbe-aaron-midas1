@@ -1,0 +1,643 @@
+
+00:31
+Hey, Aaron, how's it going? 
+
+00:34
+Hey good, how do you doing? 
+
+00:36
+Pretty good. Hey, do you mind if I start this zoom AI 
+
+00:43
+Getting sure, I'm from 
+
+00:46
+Yeah, I'm just trying to Okay. So how's it going? Do you feel it better? 
+
+01:03
+A couple weeks ago when we talked, you were sick. 
+
+01:06
+Yeah, I'm getting over. I mean, it's been lingering, but definitely definitely better than I was. So how you doing out of Thanksgiving? 
+
+01:16
+Good good, yeah, I'm from Kansas, so I lived down here in Texas, but normally I go back to Kansas as a family for my, you know, holidays, but My sister had a wedding two weeks ago, so this year just did a friendsgiving instead, it's got congrats, yeah, yeah, how about you? 
+
+01:38
+Yeah, it was good. My wife's parents couldn't come because of weather that this is like. A state of emergency with rain and trees down, but it was nice. 
+
+01:49
+We'll see them in a couple of weeks anyway. So It's always good to have some great, so 
+
+01:54
+Yeah, definitely. Yeah, you heard about the flooding, my friend, my friend lives in Bridgewater in Jersey. And she was telling me it's crazy there, it was crazy. 
+
+02:05
+Yes, that's like the town. I live in Bedminster right next to it. 
+
+02:08
+Okay, okay, cool. So you're, you're, you work at the Quinton site or yes. 
+
+02:17
+Yep, been here for 11 years. But we're closing, so 
+
+02:22
+Yeah, so what's going on? Are you? Are you moving to a different role or what's going on with you? 
+
+02:29
+Well, my main role as a supervisor so I managed pilot plant and catalysis and separations. So I still have that role. My move date is June 1, so I basically have to tell the company by March 1, whether I'll go to Texas or not. 
+
+02:47
+Trying to trying to figure that out, I you know, my I parents are here, my twin brothers here, my wife's parents are here so I prefer to stay but my wife's not working and I need a job. So 
+
+03:02
+Yeah, yeah, that's a tough one. 
+
+03:05
+Yeah, so it's We'll see today much. 
+
+03:08
+Once you come visit the campus and like, test it out beforehand at least 
+
+03:13
+They had organized trips and stuff. I mean, I had been down there, so I mean, I have no issue with Texas, really like, if it's more just the family stuff, so if you know, if we have to go, we'll go and see what happens, we'll be okay, yeah 
+
+03:30
+Uh gosh, like 13 years. Okay. Yeah, I've been, I've been, I came out of grad school, fresh out of grad school. 
+
+03:38
+So yeah, had some different roles, mostly like analytical characterization, type roles. And And most recently, I've been in like an AI scientist role in the lcs company, but actually, before this, I did do some limbs related stuff, I was working on lab, vantage and kind of rolling that product out. I said yeah, but I really don't know anything about Midas I mean, I've heard about it. 
+
+04:11
+I've heard there's like 40 years of legacy data. So it's like, super embedded into the company. But I've never used it, I've never really seen it myself, to be honest. 
+
+04:25
+What's your what's your background? You chemist, or physicist or 
+
+04:28
+Physics. 
+
+04:32
+Okay, cool. But I mean, I'm happy to do whatever you want. I mean And I'll be around right, so even you're supposed to take over Gen., one, yeah. 
+
+04:46
+Yeah, like, you know. Your lead as to how you want to do that. But I'll be around. 
+
+04:53
+I mean my wife's supposed to give birth in March. So even after Jan one just, you know, I'm not gonna go to. I'll be around to help if you want. 
+
+05:05
+I really appreci. 
+
+05:06
+How do you want to you want to just give you an overview or if you want to do you want to see Midas first, you want to know more about the role first. 
+
+05:14
+All of those sound good. I do. Yeah, I'm mostly curious about the role right, like let's start there, because I see, so you're the bvm, and then I see that Jatin is not how you pronounce his name. 
+
+05:30
+And so he's the po, so I guess, first of all, like is he like the kind of your main counterpart, like how do you guys work together? What's what's the compare? And contrast of those 2 roles? 
+
+05:42
+How's that work? 
+
+05:43
+Yeah, so let me let me pull up the governing side for you, and I try to walk you through. 
+
+05:50
+Is that the one that Brian shared? Yeah, could you send that to me because I think I saw it, but yeah, it'd be good to have the link. 
+
+06:04
+There's all of our governance council meetings, so you should have hopefully have access 
+
+06:11
+I do think. 
+
+06:14
+All right, so If you go on a slide 3, you want me to share my screen sure. Okay, so there is me and that'll be you in the center. So if I am, I'll go through Jed, but in general, what I would say is you are the Interface between everyone right Everyone is supposed to go through you. 
+
+06:44
+Meaning, you have app here governors cancel these are the customers. Can you go? Can you see It? 
+
+06:52
+Yeah, yep. Right? So you know, Midas is a lymph system. 
+
+06:57
+It does a lot of things from inventory safety blending distillation, work requests, does a lot of stuff. All right, so it has let's just say a 1000 round number a 1000 users. Those users are your customers and those users are or customers are part of different organizations and exxmobil. 
+
+07:21
+These are the main organizations, so flt is a huge one, you know, loobs grease fuels I know these maybe old nomenclature, but like they are big users of Midas. Base stocks, intermediates, fuels, embassy, active materials and process that's like M.Tech research, big users. Now the product that's also part of mtec research. 
+
+07:49
+So what these governance council members are supposed to be, they're supposed to represent their organizations, right? Because you can't interact with a 1000 people, you will interact with a lot, but what they're supposed to do is they're supposed to interact with their people like a Pyramid, right, they go to their groups and say, guys, tell me what's good, what's bad about Midas, they are then supposed to come to you and give you that feedback. I will tell you from here. 
+
+08:18
+I've heard 0 from them in a year and a 1/2, I hear Nothing. 
+
+08:24
+So that's how it's supposed to work. But in reality, that's not what's going on. 
+
+08:29
+Yeah, and in some sense, that means it's like, in some sense, I say that means that mitis is okay. Right I mean and other things I do I don't know how, you know how much they take this as like a big part of their role like, you know, this isn't their job title, right? These are supervisors or managers or researchers. 
+
+08:49
+Right? So this is a secondary or tertiary role. They're supposed to take it seriously, but again, one of the things I was dig on is, and you'll see the Like I put this in every Every single governance council meeting, which is once a quarter like this, is their role, advised on strategy value advocate for what's right, what's wrong, provide feedback right now, they don't do that, then they can't come and complain that things aren't working. 
+
+09:18
+That's so their job is to come to you and tell you what's working. What's not? They're not supposed to submit bug tickets. 
+
+09:25
+But they're supposed to say, hey, you know, I'm hearing from my organization that the whole blend module sucks. ISO I guess the point is, I don't hear anything from them. So So you could kind of just say like this represents your customers and don't hear much from them. 
+
+09:45
+On the right, this is this is what I would call the core Midas team. This is IT So jaten is the product owner John's great. He's. 
+
+09:58
+He joined around the same time. I did, which was May 2025, he like you had never seen Midas. Okay. 
+
+10:06
+So what his job ISIS to really help steward, what the Midas team works on and you know, keep track of all the tickets, you know, what plan the next two weeks, the next 3 months, the next year prioritize tickets. Work with the developers to, you know, figure out what does the ticket mean? And all that stuff? 
+
+10:33
+So he's he's very, very involved, I probably talked to him every day. He's like he's a good guy, okay? Eric is the architect, meaning he's You know, the brains behind mitas, he has a lot of history of mitas, he knew about mitas too. 
+
+10:50
+He knows the, you know, core structure, the code of Midas. He's, you'll talk to him a lot too, but usually jacket is my first person to talk to often Jat, and you'll say, I'm not sure I need to get Eric. 
+
+11:05
+If I see 
+
+11:06
+But Eric's very good too, eric, is Less responsive Jat and zarry responsive, you know, everyone's different, Austin and Matt are in the manager positions. They've been very pleasant, but I don't interact with that much. You know, they're, they, you know, Jan reports, Austin Eric reports that Matt, they're more high level. 
+
+11:34
+The people that you know they engagement is minimal. 
+
+11:38
+Okay, so basically go to chatton and/or Eric first and then They may funnel up to Matt and Austin. 
+
+11:47
+If they need it, and they won't go to matter Austin, for technical stuff, they'll go to them for like, hey, we got a request for To add XY and Z We're thinking that we shouldn't do this, can we get your blessing, Austin's also part of the Aurora, so he's a good person, because he could say from a it's not only from a Midas perspective, from an aurora's perspective, we're not going to do it. So like on zoom, I talked to Jack all the time. I also have a group chat with Jat and Eric, we're talking all the time. 
+
+12:23
+It's a good relationship and I'm sure I'll probably fine for you too. 
+
+12:29
+Do you hav one-on-one meetinggs with either both of them? Or is it really just like, hey, pick up the phone call, or I am whatever you need to. What's that arrangement like? 
+
+12:40
+On the word doc I sent you, that's the bdm meeting I have so we have a buy week jazz in India. This I was gonna add you it to the December, but jattens in India this whole month. So usually it's me and Jack and talking, Boston will come sometimes, Eric and Austin are more optional, and it's really between me and Jat, and I think it would be good for you to have a buyigly with Jatin and Eric and make awesome optional, and you could take over my meeting. 
+
+13:12
+If you want me to be at the first couple, usually what we'll do is I set him up general messing me, hey, add this to the agenda, add that to the agenda. So we'll add over the two weeks, we'll have like 234 bullets, we discuss them and discuss anything else. We need to? 
+
+13:30
+Okay? So 
+
+13:33
+So this is the buy weekly bvmo, architect meeting, you're talking about, you have this twice a month and you make Austin optional. 
+
+13:43
+Yep, exactly. Try it. Okay, so getting back so really, you know, again. 
+
+13:51
+You're the interface, right? So to the top of your customers and the people that represent them to the right. Is it? 
+
+13:59
+To the left, are your SMEs? I think I added you to the sme chat. You know, they're, they're going to be more useful to you. 
+
+14:09
+And I think what my advice would be. Stay involved. But start to delegate to them, like if you get a like I got a message yesterday. 
+
+14:19
+Hey, my work request isn't working right? I actually got Are we on that? 
+
+14:25
+I think so. So sme channel, right? 
+
+14:30
+Oh, I read you the sme channel. But I can't remember where the chat was to be honest. 
+
+14:36
+Oh, wait, no, this is no, this was something else. 
+
+14:40
+This is the it entertain chat. 
+
+14:45
+The one I was talking about was digital, no, the electus minus alerts. Yeah, exactly, Mr R and minus R down. Yeah, anyway. 
+
+14:58
+Yeah, so basically what I would say is like, we'll have to announce that you're taking over for me because I get a lot of messages and I'm sure I'll continue to get a lot of messages because when we announce stuff, it's not like everyone reads it, but since you don't know mitas it'll be harder for you to like, answer or trebleshoot. So what I would say is you're gonna want to learn to do that, right? I mean, to be the bvm, you're gonna want to know the platform you manage, but that will time, so what I would do is work with the SMEs to learn to stay involved with those travel shooting bug fixes etc. 
+
+15:37
+Right now, a lot of come to me just for some history, like when I took over in May 2025, mitas was a disaster. So part of the reason they want to bring me in, was they said, all right, we want fresh blood. And they're like Aaron, try to fix this. 
+
+15:53
+And some of the big problems were, there were hundreds and hundreds of tickets that were not were not completed. But not only were tickets not completed, no one knew the status of them. So in May 2025 I made the decision all right, I emailed everyone that ever used mice and said all tickets that were submitted prior to today will be deleted if you still have a problem submitted again. 
+
+16:18
+Sorry you may not like this but like we have so many tickets we don't know what it was done we don't know what it wasn't done. So we're starting over And so we kind of brought structure, we also made it that you had to submit a ticket through an sme, so users could not submit tickets on their own, they had to go through the sme, and this way the sme can make sure that the ticket was right, right, so like some, we got a lot of tickets where like people just didn't know how to use it. Are you like, you know, did you turn it on like, you know, from the most basic stuff as to I can't install the software. 
+
+16:50
+Well, let's go to Midas, right. It's a website to R$2 tickets like, hey, I'm submitting something I get this error black screen right? So, you know, so we went away, we funneled through SMEs and over a year and a 1/2, we've completed like over 90% of the tickets. 
+
+17:06
+And now we're at a point where Midas is working. Well, like we get few complaints, we get few bugs right. So we're in a much different state now. 
+
+17:16
+Part of the reason I say that is because I wanted to do a good job and so I was answering as much as I can. We're probably I should have been saying, hey, please contact, you know, Josh or Victor or Dan. The SMEs have changed right so a year and a 1/2 ago there are different people. 
+
+17:34
+But a lot of the SMEs were not responsive. So if you look at the SMEs from a year and a 1/2 ago I mean almost all of them have chains, they were based on location and area. SMEs mean subject matter expert, and half of them had no clue might as well. 
+
+17:49
+So it was kind of like just a bad structure. So anyway, my point is, these people now should be experts in their area. So if something in the digital tooth chat, or you get an email saying, hey, my blend's not working engage, well, this is old, but you'll engage blend operations, sme, you'll engage. 
+
+18:11
+Maybe if it's a Greece blend, you'll engage, Jack, include them and push on them right, Jack, you know, someone from your group submitted this, did you talk to them? You know, you're going to want to have the SMEs do their job that makes sense. Yeah 
+
+18:29
+So yeah, it sounds like if if it's the case that a lot of end users have been directly contacting you for various issues, then and they're supposed to go through their SMEs, they haven't necessarily been doing that. This is probably a good opportunity for me to come in and kind of reset that and push back on the end, users to go through the proper structure which is there to meet 
+
+18:59
+And I mean, I could bring this upright, it's we kind of like so this instruction Manuel, I wrote For the most part, and it has been It's gotten bigger and bigger. 
+
+19:11
+I skip through this. This is like really awesome. It's also very, very detailed in long, so I didn't. 
+
+19:17
+I didn't thoroughly go through it. 
+
+19:20
+Yeah, so it's not supposed to be a booger, that's probably like, you know, it got bigger and bigger. You know, a lot of this started as I was emailing so many people, and I just started to put in a document, and then I'm like, you know, I'm like s***. I have like half an instruction man already. 
+
+19:33
+And then we, you know, I made a Wikipedia but like, you know, you'll see here like This really describes what you're supposed to do like SMEs, or this is what they lead. You know, go through them if you're not, if the SMEs are not helping, they go to you, right. You know, this is You're supposed to be the last point of contact sometime, but I became one of the initial points of contact, which again. 
+
+19:57
+I was happy to do, but I think they'll be different for you, it's also a different time, right? I don't, the number of messages I get are much less. So, anyway, right now, I think hopefully this explains the structure right? 
+
+20:10
+You have You're in the middle, these represent the customers, the business lines, these represent your experts, where all of the customers can talk to the SMEs who can then come to you. This is your IT team to make the changes actually necessary and Midas, the other thing that you need to do is help prioritize, right? So tickets will come in. 
+
+20:36
+You need to work with basically everyone to understand like what do we work on those two weeks? What do we work on the next 3 months? Do you know the whole agile framework? 
+
+20:47
+Yeah, kind of. 
+
+20:50
+I've been talking sprints, and pies, I mean, a sprint is two weeks, a pie is a quarter, there's usually 6 to 7 sprints in a pie. So basically, you know, your next sprint is your next two weeks, right? So you'll organize work based on sprints, and if you don't have time this sprint, you do it, the next sprint, can we break it in, meaning that it wasn't planned, but it's a bug that's affecting. 
+
+21:12
+Users, and then you do pie is a more high level. All right? Well, next pie, we want to tackle this big change or There's always features and pies to like do, like, we always like bucket at like operational fixes, buck fixes, like it fixes, so you always have buckets to, like, give you that wiggle room to break stuff in and I can show you that you Jan, Jan can show you that stuff also. 
+
+21:39
+Okay. You'll see up here, Nali inputs. Extremely minimal, we've For the most part, this is complete. 
+
+21:52
+I don't interact with Kirk ever Dave, when we were friends in Clinton, so I know him, but he's like your logistics person, but most of it's done already, so I don't think you have to worry about that, never interact with Todd or yosendia ever Tian and drag very minimally, if he needs something, he's going to email, you, he's going to tell you it's important and then you kind of have to work, you'll work with jad and Eric to figure out like 
+
+22:24
+What has been nervous on? 
+
+22:26
+So my nerve is like mitas, is brother, sister, counterpart, for blend formulation, I don't use it. I never had to use it. But and to be honest, I don't have much I don't know much about it can interact with mitas a lot and formulators use Minerva, but like minus Minerva, they are working well over the past year and a 1/2. 
+
+22:54
+I don't know if I've ever had a problem with that part. So it's just not something I got engaged with, okay? I'll set up and see that question. 
+
+23:05
+Yeah, so looking at the green here operations, SMEs, business workflow SMEs are these So operations, it's looking like these are more like lab type people, and then business are like the business units, right, like fuels, grease etc, is that basically how that's worked? 
+
+23:28
+Yeah, so so maybe I'm 
+
+23:31
+And then I guess another question do you guys do? Do the SMEs ever meet like as a group 
+
+23:41
+No, but you could change that one. They do meet in the demo medium, so that's another meeting. You have every two weeks where they're called the sprint demo. 
+
+23:52
+Yes, that one is tomorrow, right? I think Japan 
+
+23:55
+Euphoria, I asked something about you that yeah. So they're all invited to that you kind of leave that with jad and so you could watch what Jen will be here tomorrow, but you can kind of see what happens, what the purpose that I mean is really to demo all the work in the last print that's going to be released. So that the SMEs know, hey, these are the changes to Midas, so they're aware I just want to show you quickly the governance from, I say, maybe 
+
+24:29
+Do they go like you said that all of the SMEs were invited? Do they go or is that? 
+
+24:35
+50% would be a good day. 
+
+24:38
+Is it the same 50%? I'm just trying to understand if there's like certain SMEs that are more active Vs not active and 
+
+24:46
+Yeah, I could. I could talk to you about each one if you want, but yeah, some are more engaged. Some are less, some are really not needed. 
+
+24:52
+But yeah, so you'll see here the old structure of the SMEs was by module. You know, do you know what I mean by module? 
+
+25:01
+Yeah, that's the little apps on the left panel of it, right? 
+
+25:07
+All right, so my just you go here. And these are what we call the modules. Hey, but what we found is in your input was perfect, right? 
+
+25:20
+There's really 2 parts of modules, right? There's the customer, and then there's a doer, so I wrote this stupid thing in the manual. That's right. 
+
+25:35
+Many years are set up like a customer service provider right. Request or facility, and you're going to want to learn what these terms mean. Right? 
+
+25:43
+So that's how we broke the new structure was the customers. And you'll see that these lineup with the governance council I amp A&P now, but right so these are your customers. They're the ones that are requesting work. 
+
+26:00
+And then these are the people doing work. Gosh, so like for example? Logistics and sds requests, they're all part of the request module special analysis part of the request module, but they're different people that do it, that's why we broke it out, so really we should cover all the people doing work. 
+
+26:23
+This should cover all the people requesting work. So when you go into mitas. For example Like anyone can make samples, anyone can check their inventory but for example, if I go to test this is where you submit a test I want you to test the density of my material right. 
+
+26:42
+So you can go in and You had a minus number. You had a test and I could walk you through this sometime. I won't do it all here. 
+
+26:57
+And then I you submit it. This person is not going to run the test. This person is requesting a test. 
+
+27:05
+The person that runs a test is going to be someone represented by the top analytical casting Michelle Warren, so she doesn't run all the tests, but she's the sme, who represents all of analytical testing, so at the service provider. So but what you said was right, right? These are the people that do work these are people that request work. 
+
+27:30
+Trying to? What was the other question you had 
+
+27:34
+Oh, yeah? That's no, that's basically A 
+
+27:38
+One important storm you're going to want to learn in minus is facility. So facility is a work group So, for example, if I go to a work request and you'll see here again is the customer service provider, submit and process, submit and process right. So all customers can submit only a small group of people can process. 
+
+28:03
+So processes, the operations component submit is the customer component When I go to submittary quest, let's say I want to ship something and we made this much better. Where, like, first is you have to say, where are you shipping from? Clinton. 
+
+28:18
+Facility, these are the groups that are involved with shipping It's up to the customer to select the right group. So that that's like a fundamental part of Midas. And I wrote that here also right for our poor analogy, if the customer wants to order a Pizza, they must request the type of Pizza and must request a correct pizzeria, the facility Right if they want a pepperoni Pizza from Domino's. 
+
+28:46
+But order a mustard Pizza from Pizza, the customer can't expect any from Domino's. So for example 
+
+28:52
+That, that's good. 
+
+28:55
+Have I submitted a shipping request? 2 embassy embassies, medical biological scientists The only thing embassy does is to ask reviews. As all they do So if I submit something here and I put containers in, they're not going to go around the building finding containers, or you know. 
+
+29:17
+Right, so it's up to the customer to submit to the right person. 
+
+29:20
+What would they do in that case? If somebody did submit containers or whatever the embassy would embassy just be like, no Cancel delete this, or would they? Is it part of their process to reach out to the person and be like, hey, you ordered a pepperoni from Domino's? 
+
+29:37
+But I think you wanted it from Pizza Hut. 
+
+29:40
+Yeah, so it's a so it's a good question, right. So one of the things how this worked 6 months ago is if I put a shipping request every single facility available showed app so if I go to Admin work request master data. These are all the different facilities. 
+
+29:59
+What we've done is we've basically said all right, each facility. What request are you allowed to do? And this is based on like, what do you do? 
+
+30:09
+Right, so Clinton's shipping only does shipping, so they're not going to show up. If I go back here And we can review this. I'm sure it's quick, right? 
+
+30:19
+So if I do container registration Clinton clinton's shipping is not an option. So it's now greatly simplified the list for users, so it helps them to not select the wrong thing. It still happens, though, and that's what we did here right so Clinton's shipping, you could only request at clinton technical center and you could only request it as a shipping request so it helps people not select the wrong stuff so we're getting a lot less of that. 
+
+30:44
+It still does happen, though, and basically what will happen is it's really up to the service provider to what we say they checked their cue, so if you go to Request process all requests what they're supposed to be doing every morning is they're supposed to filter. I work in Clinton shipping, so I go to a facility. He goes and in shaping. 
+
+31:13
+All right, what is my to-do list? These are all the things that they need to do. And you know you'll see a lot are completed. 
+
+31:24
+A lot of submitted somewhere in progress. Again, who can do stuff? That's like, you know? 
+
+31:33
+They can still submit to the wrong place sometimes and happens, but facilities is not just for work requests, for example, if I submit a test Dan, just, for example, select method D4445 is a common one. You'll see it's got a ton of facilities. If I want to test it in Clinton, and I select Shah, which is Shanghai Shah, will never complete my test because they don't have my sample. 
+
+32:04
+So what will happen? It'll just sit there forever. Because Shah is gonna wait for the sample to arrive and if I drop my sample in Clinton, it will never get tested. 
+
+32:15
+So the usual you just did an email in a year or in a day or in 6 months say, hey, why didn't I get tested? And I was like, hey, where's your sample, they're like, that's in Clinton like well, you submitted it to Shanghai. So facilities exist. 
+
+32:29
+All over, they submit, they exist in tests and blends and requests, so it's kind of an overarching theme. And again, like I said, we try to make it more dummy proof like so like the list is smaller, but it still happens. And I can go through the INS and outs There's also some operations, things that like operations group have told people like, for example, shipping. 
+
+32:52
+If you go back to requests, you have to go 
+
+32:56
+I'm okay. I'm okay for another 1520 minutes. 
+
+33:01
+I can go on everyone but Like here, there's 4 groups right? We've given Clinton, people who work here instructions, right? If you are dropping off your sample yourself, you submit to Clinton shipping. 
+
+33:14
+If you want someone to pick up your sample and drop it off, you submit to SMG sample management, so this is the common one where people submitted to Clinton's shipping, their same belt is sitting in their lab and you can email two weeks. Why wasn't my sample shipped and we'll say did you bring it down to shipping like they said, no very well if you want someone else to move it, you need sample management group to move it, so there's still some places where people can submit to the wrong one. I really know that. 
+
+33:45
+But, you know, again, operations group have they've provided their own, you know? Instructions to users. 
+
+33:54
+Yeah, no, but it seems I mean the difference between the order shipping, the Clinton shipping and the sample management group seems pretty clear, cut the way you just explained it so that that's actually we don't have as far as I know, we don't have that kind of concept of a sample management group. Here. Do you know what's going on with the labs like? 
+
+34:18
+Are they moved yet? Are they like? I'm just I guess my question is. 
+
+34:26
+Are users going to move to Houston and then continue using vitas? And so do we need to replicate this sample management group here in Houston, like, how does that all work with this whole Nali thing? 
+
+34:40
+Yeah, yeah, answered yes. But it's for you. It's all been done so. 
+
+34:43
+That's why, when I sit like down, the governance council like This week we did this all so like, for example, we made A year ago, this was Clinton specific And so what we did is we redid this whole thing, so now it's cytogic, we can add a site and we can add the facilities right here, right? So if you work on campus, you would submit to Houston campus sample management crew. And if you work at B.Tech, you submit to B.Tech sample management group as a bvm, you have control of this, or you will when you get the rolls all right, so I can go to, for example, these are the sites. 
+
+35:22
+Let's say we hope open up spencers, chemical shop, you can add that, or you will be able to add that Once you add that, you know, you can add, for example, Spencer's, sample management group, you could say, what type of request you'll say they work at Spencer's, chemical plants. So you'll have control of it. So we all this used to be hard coated in Midas. 
+
+35:46
+And so one of the big inputs, I had was everything should be controlled by the users or the experts right? So like I don't want to email Eric delets and say, hey, please add a new sample management crew, that's not right. So we control that here we control it for blends, we control it for analytical, we control it everywhere for the most part. 
+
+36:08
+So now he's, I mean, I'm sure we could have missed that. But to your question, all that stuff for Nali has been covered, and the rule for Nali is left in place. So if you used it in Clinton, you used it in the new location so if you were using minus to move containers around the building in Clinton, it'll be available in Texas. 
+
+36:33
+It may not be available today, but you know it will be once now is complete and like Dave Griffin is someone you can contact, but like these groups are set up in Texas. 
+
+36:53
+So this is kind of what I am thinking of as master data, right, like that's how we thought of this kind of stuff in lab vantage. So I'm curious about like What if there's a brand new lab, Spencer's, chemical shop, or whatever? And they, because this is actually I think this is happening with carbon materials or proxima. 
+
+37:20
+There's basically a new business line, and eventually they're going to need to get into limbs. So how does that work like? Do you have a process? 
+
+37:32
+I guess I guess my question is. Has that ever happened? Does that happen? 
+
+37:35
+Where you have like a new group coming online? And they have a need for creating master data. These are the tests I use. 
+
+37:43
+This is the equipment set of equipment that we use our sites, our facilities, et. Cetera, you know, what are we testing for has that happened like? What's that process? 
+
+37:55
+Look like for you guys. 
+
+37:56
+So as long as they're at xmobil, you're not ExxonMobil. 
+
+38:00
+I guess then we are. 
+
+38:02
+Well, I'm parties that third parties, I would just for now, let's leave to the side, because that gets a lot more complicated, but if they're FM mobile, as long as you have the role. So if you go to the instruction manual, you'll see the roles and you'll see their kind of you talk about master data. Basically, an sme roll is the master data roll, you can see master data, right? 
+
+38:21
+Right. So the SMEs have control of the master data for their module. Right? 
+
+38:27
+So do you know about Michael's death? That's like the fake minus. That's like the development part. 
+
+38:34
+Okay. 
+
+38:36
+So this year you can, this is where if I were you, I'd start playing around. You can't break anything, because it's development. So for example, I'd like, let's just say what you're doing right. 
+
+38:48
+We built a new site. All right, we'll add it, state name, Spencer, carbon materials. And it's active and the abbreviation will be whatever S CM. 
+
+39:03
+I think the other stuff is optional, right? All right, we now have a new site. And if we go to the list You're there. 
+
+39:14
+Now if I want to add a chemical to your site, well, I need locations. So the structure is site location, sublocation, sublocations, free text Fraternal, outlier, the location we'll call it S CM you know 11. Go see if so, now I have a new site and a new location. 
+
+39:35
+So if I wanted to register a sample. Hey, I'm gonna put a sir, you know? Fences, first chemical We'll make it a he always had the better camera D so 999 that 0 is water. 
+
+39:54
+It's an easy one to remember. Research I spell your neighborhood 
+
+40:08
+Spencer, I don't know why it's not showing up, I logged it 
+
+40:12
+There you go. I'm guy, so guy. You spent remorse will add a container, right? 
+
+40:17
+So you have a bottle of water In the location we want to do this S CM one right, add sample register. Alright, so now we're going to go to the inventory And if you wanted to do Your sights. We should see one container, right? 
+
+40:47
+So your site, you know, kind of and again, this is quick, but you know, I registered a sample it has your location. It has your sights. You're the owner. 
+
+40:58
+How much is there? It's a bottle, right? So now let's say we want to do a work request. 
+
+41:06
+We want to ship it You'll see that. Spencer's, not there right? Because we didn't create the facility so I can go here and work requests. 
+
+41:17
+I'm going to add a new facility, so you go by Spencer, a Spencer, what does that 
+
+41:23
+Spencer or Spence. 
+
+41:25
+All right, so Spencer's, shipping. We'll say you do shipping, and we'll say you do on side to sightshow. That's what you do. 
+
+41:37
+We can make you the contacts. And Okay. So now if I go to request You're I'm maybe I didn't click active. 
+
+42:34
+And then was not working. 
+
+42:42
+But so I guess to answer the question if there was a new group Spencer's, cmv shopper, when I'm around Yeah, it sounds like the process would be, you gotta. You gotta designate an sme, and the sme is going to be responsible for setting up the master data for their site and then training the people in their area. 
+
+43:07
+Yeah, not just you know, I was the sme for work request for blending for sites location right? So I've tried to delegate it, but I will tell you that they won't know how to do this, okay. 
+
+43:24
+I don't be fairly infrequent, right like sites and facilities. I mean, that's not going to change too much. 
+
+43:33
+Yeah, no, you're definitely right. I mean Yeah, it should be very infrequent. You may not have to do it in the next year because we've set it up for Nali, but if we open a site in Kentucky, and they want to use Midas, then you may have to do it once the bigger thing I would say is teaching people to fish instead of getting right. 
+
+43:56
+Like these went off, I would say, you should do or the sme to do, but the SMEs, the groups need to train each other how to use it. I don't know why it's not working. 
+
+44:12
+It's because you're trying to show it, and it's how it always goes. 
+
+44:17
+Yeah, failed. Anyway, what else anything I know? We're over? 
+
+44:22
+Whatever wanna catch up more tomorrow? You have any other quick questions, yeah? 
+
+44:27
+I'm thinking if it's okay with you. Let's meet frequently Over the next couple weeks and yeah, I'm just gonna brain dump you all my questions and observations. If that's okay. 
+
+44:42
+And if we can't meet, that's totally fine too. What do you think? Like, what do you think the highest value thing for me to do in the next, let's say day or 2? 
+
+44:58
+I would, I would start, I would go to minus death, so you don't don't go to the rail version and just I clicked around. I mean I don't know. I mean it's hard. 
+
+45:13
+I mean, if you're familiar with Nothing's too complicated, but you gotta learn to use it, so I mean, you're also welcome to just wait and I think if you Come to the demo meeting, start coming to the meetings. You'll pick it up, but just understanding. Can you look at that slide that I sent the like high level like what does Midas do? 
+
+45:39
+I feel like I did, but I don't have it. In front of me, so was that an email? 
+
+45:55
+Much or I yeah, I think I emailed it to you. Oh, no I put in a link in the When we met, I'll give it, you know 
+
+46:07
+I just got my, oh. Maybe that's why. 
+
+46:13
+Yeah, I got you link. Okay at the end of the day, I think you want to know your platform because you're going to be the bvm, so what does might just do and tinker around? And You could look through the instruction manual like it should go through every module. 
+
+46:36
+So maybe, you know, try to register a sample, try to submit a test. You know, it'll be hard in a process stuff. You also need to get rolls, so I mean, I basically have every role I don't think you need every role but it will help you at least mess around in Deb. 
+
+46:59
+So 
+
+47:00
+Okay, cool. Yeah, I will review this PowerPoint for some reason. I think I missed it so I'll check that out and then I'll poke around does. 
+
+47:13
+Let's meet again soon. 
+
+47:16
+Can you set up somebody for tomorrow? 
+
+47:18
+I set up something before the demo session. 
+
+47:23
+All right, cool, yeah, and if you have questions to shoot me a message but you'll be fine minus isn't a pretty good spot now. The other thing is that minus is gonna probably get killed. So you know with with project that were I know they haven't said it will or will not, but all the rumors say it's gonna, but so you may be, you know, your main objectives may be different. 
+
+47:46
+I'll be all right. All right, I hope this was help. 
+
+47:50
+All right. Yeah, kind of this is this is good. This is really good, really appreciate the time. Thanks a lot, Eric, see you, so have a good one by 
+
