@@ -1,0 +1,319 @@
+
+00:21
+Hey, Austin. 
+
+00:24
+Hey, Spencer, how are you? 
+
+00:27
+I am doing well. How are you? 
+
+00:29
+To encourage to incur 
+
+00:31
+Hey, can I start this zoom a ii ii? 
+
+00:35
+Yeah, I'm so like it's 
+
+00:36
+Okay, I haven't really used it before this week, but I'm trying to But. See if there's any value in it. 
+
+00:47
+Well, just whenever you get used to you, we'll be switching to teams in the trying to figure out something else. 
+
+00:54
+Yeah, I heard I heard that's probably gonna happen, but is it definitely happening? 
+
+00:59
+Yeah, so I migrated, actually this week. Starting basically like right whenever we got back from the break and so I have both now, teams and zoom, I'm not going to use teams until like all my folks that I deal with are on teams because like I don't know if you were around or remember the whenever we switched from like Lotus notes. Chat over to Skype for business that was such a cluster. 
+
+01:26
+Such there was like people on you were in limbo all day, having to check rumored to check both and I was like, I'm not doing that again, so I'll just keep you using zoom until I know everybody I talk to on a regular. Basis is on teams. 
+
+01:40
+For sure, yeah, that's weird that they would switch you over without switching everyone else over like, who are you going to talk to? 
+
+01:46
+I'm seeing exactly 
+
+01:48
+That's funny. But yeah, hey, thanks for meeting. I just wanted to kind of introduce ourselves and did have some questions for you as well. 
+
+02:00
+So I. So today's my first day in Claudia's group I'm coming in as Lim's ecosystem application lead, I don't really know what that means. It's very long, a lot of words. 
+
+02:15
+I don't really know what it means yet. So still trying to figure that out, but I guess in terms of my background I have based it in Houston, I'm not there today because of the open house, but I'm based at the campus and started started working at ExxonMobil, like 13 years ago, something like that out of school and worked in characterization, doing manufacturing support, so I had some lab background, have some background with lab vantage limbs, so I helped kind of develop that product and roll it out and then the last assignment, but when I went back to the laboratory for what assignment, and then this most recent assignment had been in the lcs. 
+
+03:11
+Group doing AI science work. 
+
+03:15
+Michael. Yeah, so what's funny so your role, this was kind of so I came to this role as the IQ product manager for global labs. Basically, not this past October the October before. 
+
+03:31
+So I've been in the role so a little over a year. Now I've always been in the upstream in my sort of career, so this whole area is like brand new to me. So I I've been with a company for a little over 15 years. 
+
+03:45
+I started with xto, so I was hired the first Exxon wave hired after the acquisition, so started a year after that. Acquisition in Fort Worth, so I'm from there, so it was like no big deal for me. And then I moved over to the X mobile side shortly, 3 years after that, and I kind of got moved over to it. 
+
+04:07
+So my background's not really I would say, degree background is not in it. Electrical engineer, but like I was doing at xto I was doing like skating related stuff like out in the field. And then whenever one Brad idea I had I was like, I want to move over to the xmo mobile side, and they were like, you're crazy. 
+
+04:26
+And so I did, and they just placed me. Over in the it side, and I kind of been there ever since, so yeah, it's been it's been a really different, but mainly around the upstream, so this area has been like pretty new I've had to rely on, he actually mentioned your name whenever we were kind of coming up with this whole. Concept of this new sort of structure you wind up in place. 
+
+04:47
+But Rodney reddix is on my team, and so I asked him whenever we were talking about who would be a good limbs bvm. He was like I worked with Spencer Morris once upon a time, and I was like, yeah, I floated that anymore to Anita, and now here we are, so yeah, so we just reward November 1st to kind of accommodate, build the structure for the it side, and then you guys for digital enablement, where kind of reorgan there were some that occurred November 1st, there was some that occurred, obviously today with yourself. 
+
+05:24
+And so we were trying to build this structure up, we do have a kind of a kickoff meeting that's like next week. If it's on your calendar. Kind of just to kind of talk about all this stuff and like how we want to work, what are our roles and responsibilities for ehit and my business enablement, because there has been in the past, not necessarily in this place but there was when I first came over a little bit of friction. 
+
+05:47
+Between what was called the glow digital team and say it, whereas like that glow, digital team actually supported applications out of their shop outside of it. With that rework, they moved everything over to my team, I took over a lot of their contractors, and so basically the whole execution arm of glue digital was moved over to it kind of where it should be. We're still trying to get that lay of the land for a lot of those applications that moved over, but at least for limbs, it's pretty structured as of today now, obviously, with Aurora and all that sort of stuff, it'll change. 
+
+06:21
+But as of right now. I can kind of show you what our work looks like kind of going right now. So you'll see some of these slides again, next week, the so we combine, we used to have a individual Midas, team, an individual lab, manage team. 
+
+06:42
+And then we have like a hodgepodge of applications that rolled up underneath them. Those were like the big applications we just kind of collapsed that into a single team called glims, where it'll have a single single product owner, a single system architect, and the IP side, we have a scrum master on that side. So then like you're going to be sort of our bvm or business venture manager for say the limbs area sort of going forward, so it's day, like, for example, we might us we deal with Aaron Sadler, who sits over in Clinton lab, bandage, we sort of we deal with yuccinia, yusinia also deals with a lot of the folks that are global from like a power user standpoint, and they kind of funnel things. 
+
+07:26
+Through her, so I guess the outlook is like, you'll kind of help be that funnel to help us first, you know, own and prioritize, and like those all that sort of fun stuff that we're going to be doing sort of coming up in the future. So yeah, high level. That's kind of what we' 
+
+07:43
+We're in L. A. 
+
+07:46
+Mla is a part of Midas, it's just the component of Midas, it's one of those things that where, like somebody made it once upon a time. It's called mobile loobs analysis, someone made it once upon a time in an it inherited it. There's another one. 
+
+08:03
+That's called Midas, fetch, that's kind of come over to it, so anything that's like directly related to limbs or components of limbs. It's gonna be in that like limbs tower. And so John who sort of reports to me, he's our product owner for that space, so you'll probably be in a lot of conversations between jotten and like myself. 
+
+08:26
+And then I have like the rest of sort of this like wing as well, we have this lab operations and productivity, which is all those tools that came over from that glow digital team, basically, anything that enables operations within the lab, and then also there's like a productivity suite that is think of it as like things that glow digital is doing that, they probably shouldn't have been doing like building out forms that had workflows that maybe had a tool within it or ExxonMobil that could serve it. 
+
+08:56
+So we're kind of like I said, we moved all that execution over to the it side, and then when our stakeholder over there is going to be a counterpart in your team Mike, commonly for that operations of productivity space, so there's going to be some collaboration between the 2, because, you know, sometimes limbs interact with some of these other tools, and those sort of things, but there is like the direct sort of let's say swim lanes or towers for each of those areas, and how we broke up the applications biomedical science that's all embassy. 
+
+09:29
+So we support the embassy area, and so embassy pcms, some of those sort of things, unlike pcms, like helps each of these applications, because like we're pushing sdses over to Midas, we're moving them over to biovia, and then lab bandages, like consuming them from like this as pro standpoint, so everything meshes. Together we just have like I said, our sort of dictated and scope for each of those respected sort of teams that are listed, there gosh. So yeah, I think this is a fun space. 
+
+10:05
+I would say they, I mean, Aurora is going to deliver a whole bunch of new things. I will say, getting you plugged into that, you know, project to help, you know, steer in the right direction will be definitely very, very, it's well needed. 
+
+10:22
+So I mean, I've heard about Aurora, what is it exactly? 
+
+10:27
+So if you go to go to Aurora, that explains like the high level sense of it, but I will say the realistic thing is, basically think about you have all these toys in a toy box for applications and processes, and they're scattered amongst all Uber the globe, like, you know, you go to etc. They have their own process for doing stuff for whether it's logistics or sample management, you go to B.Tech, they have their own idea. Hello, now has their own idea. 
+
+10:56
+So this kind of derived from nowie, where now, we're all centralized in certain locations, but now, it's like time where we align our processes, and then once we align the processes, we're able to apply technology to those processes. So that's like, what Aurora is set to deliver, so like they're dumping all those toys out on the toy box and saying, okay, what is your process for this? And then each site has like a representative where they're coming at it to say this is our process, and then we have some consultant and folks helping us to basically map out what a global process looks like, and then we're able to then, you know, go out to market or use some of our current tools that are out there and saying, can your tool accommodate this process. 
+
+11:42
+And then eventually the goal is one limbs. But that like, if you say that in one of our meetings, it scares everybody which is kind of interesting, but I mean, I get where they're coming from, I'm kind of the outlier, so I always kind of challenge everybody, and like why can't we go to one limb? So like why can't we get rid of Midas, and then put everything in the lab band at tour? 
+
+12:03
+Vice versa, whatever the business chooses and everybody kind of freaks out, but I think a lot of it's just like heritage mindset of like Clinton. Does this B.Tech does this Halo? Does this? 
+
+12:14
+And so now everything's kind of brought together? It's really kind of shown its face, because there's lab technicians that are having to use every single one of our lens systems. Now, because they're doing things. 
+
+12:26
+And just think about yet, I remember in order to do it in my us, I gotta do it this way or do it's a wild bandage, I gotta do it this way. So the goal is to 
+
+12:34
+A lot of fragmentation that gets when you have all these legacy systems, and then put everybody under one roof yeah So I mean, to me, yeah, absolutely it makes sense. The vision should definitely be one lives, I would hope. 
+
+12:50
+And that's going to be, if you're all onboard with that, that's going to be, you'll make our sort of David hedge, if you had a chance. I mean, I know, you certainly in the world, but because it kind of reached out to him, he's our senior principal for like technology for it, he's kind of the, I would say, the chair of all this from like a digital, sort of technology standpoint, representing it on the order project, and he loves to challenge all the folks, because all the folks that are a part of the Aurora project are not it background. 
+
+13:22
+A lot of them are either they came from the like business, either it's like site or they worked in the lab like that sort of thing similar to like yourself. And so, you know, they have their biases. And so sometimes they have to play like devil's advocate on a lot of this stuff, and it's fun, because I think this is kind of what I like doing is like diving into process, identifying a process, and then applying that technology to it. 
+
+13:45
+And so it's nice that we're finally, it sounds like it's been needed for a long time. And also, it sounds like there's been projects that have tried. To do this in the past that have failed, and so now it's like, okay, let's do this and not fill. 
+
+13:57
+And I think now we really enabled that because you don't have that site sort of bias that kind of existed in the past. 
+
+14:06
+Yeah, I think it's a good good time good potential here. 
+
+14:11
+But yeah, I know, you set up the meeting to talk about cnb in proxima, so sorry, we kind of dive into and really, from your, from your perspective on all that for like limbs, there's so like my product owner in yusinia have been working with cmv on what is needed. From yk lab, bandage standpoint I don't know if you've ever seen the diagram that Connie, who's like kind of the business representation for cmv has put together. It's a very well-thought-out document mainly what they need from like a Lens standpoint is how do we get third party data into limbs, which we already have that process for lab manage, is just a matter of sharing that with the cmv project on like what the requirements are and if there's any tweaks that we need to do to lab bandage, that's, you know, obviously the conversation that you know we need to have right now, it's kind of in like it's infant stages. 
+
+15:07
+They're in like a buildout sort of phase, and they're kind of preparing everything. And like I said, I know yassinia and Evan from my side have been working together on that so Evan is the product owner. Right now, for lab, manage, eventually it's going to shift to jotten, but this stuff that's in flight, I want them to keep working on until we sort of have good lineside over before they transition it over to that single Lens team. 
+
+15:31
+So yeah and then for proxima. So I don't know if you've ever talked about Ron, or you know, Laurent, he's an interesting character. He he first came and was like, I want my own limb system. 
+
+15:45
+And I was like, you're not gonna get that dude, so we kind of went back-and-forth for a little while. And now he's accommodated, he had some concerns with how many people had access to data in lab bandage, like from an Admin standpoint, and we fixed that for him, I brought it up to Evan, the product owner, and I was like, hey, talk to Laurent, understand his concerns and see how we can maybe. Remediated to where he's not trying to go get his own limb system, and so they were able to accommodate it. 
+
+16:18
+His needs like we removed a whole bunch of people that had Admin access. He was just more concerned of like if they started putting data into lab, manage for proxima that people could like muddy up the water of like what that data looks like, and that sort of stuff. And so now I feel like he's in a good place. 
+
+16:34
+He's more now focused on data aggregation. So there's a component to both cmv and proxima to where there's data coming off these pilot plants that is going to like sample manager, which my team doesn't support sample manager. There's a component of it that may be supported within say, you guys' shop, because sample managers supported globally by another imit team that handles, like the manufacturing base level sample manager. 
+
+17:06
+But he's looking to get that data that's coming off a sample manager that's going to the manufacturing data lake, and then tying research data to it, and like aggregating it, and then being able to, you know, do whatever you want, whenever that data is together and so the big thing was getting his data over to lab manage, which, like I said, we accommodated his concerns. Now where that's at He's more focused on like getting this data from the manufacturing data set right now. So all of his limbs related concerns are kind of pushed to the side, why he's focused on that, not saying it'll most likely come back up, but I think like the direction that we kind of are doing is like kind of putting people in these current product sets that we have before Aurora, sort of makes a decision on like what direction we're going to go, is it going to be? 
+
+17:56
+We should put everything in lab image, or is it going to be some other tool that comes from somebody else and we're going to move everything over to it eventually so we'll see what that is. I don't know when that trigger point's going to be from the project. But I do know our priority today, from an it standpoint is we're kind of at a keep the Lights on, sort of phase for applications or being mindful of any new big changes. 
+
+18:20
+But these big projects like cmv and proxima will accommodate what is needed for those because those are like, big business deliverables that we've got to accommodate to regardless of Aurora, so kind of our priority lately for it, for and regarding limbs has been aurorally related, which we haven't had much come off of and it's been cmv in proxima, like a close tie, and then we've been accommodating, like there's been changes that people have requested, and if it's global enough we may take it up to this like interim governance. 
+
+18:54
+You'll probably hear that word a lot, where there's a like Claudia sits on the I sit on it. You'll probably be a part of it from a limb standpoint of like these things coming in that like, yes, you, I and say, jot nor Evan, have a conversation, we think that it's a good idea to do it. It goes to the governance, we represent it, and then they give us a green light or tell us, no I'm foreseen, there shouldn't be much in the limb space. 
+
+19:20
+I feel like we knocked off a lot of it early on whenever we kicked off the Aurora project. But Here's the sailor can't be something that may pop-up, but I feel like in regards to that advantage. They've kind of put a lot of grips on a lot of stuff for Midas, there are some things that have trickled through, but with Clinton, sort of in a decommissioning, sort of aspect, they've kind of paused a lot of stuff of like initiatives that they were doing the last big one, they did was we implemented this third party, portal to it, where xinjiang can like go in and put in like sample record samples and like that sort of thing within Midas. 
+
+19:57
+We did that if we had that governance structure in place today, we probably wouldn't approve that, because it was just one of those big changes that required a lot of work to the product to the data set. Because that's another thing is like part of Aurora is like we're trying to build a centralized data foundation for research as a whole, and anytime we make big changes to like these products changes that back in data set. So they've been doing a lot of work because, you know, you'd be surprised how much time how many people refer to what a sample is in their data. 
+
+20:30
+So I know I spoke a lot there, but that's kind of like where CMB and I told Evan today there was a meeting this morning that Evan was a part of I told him to turn on the AI notes, and then once he sends those over, he's going to include you as well. So you can kind of get up the speed on where that conversation is, for cnb, like I said, proxima, he's been kind of dark because he's off chasing data related items right now, but he'll probably show back up your eventually. 
+
+20:59
+Okay. So but as far as both CM V and proxima, I mean, is there any I did get a PowerPoint presentation from Claudia? Looks like it's pretty interesting. 
+
+21:12
+Actually, let me just share my screen. It's super lovely because of trying to understand like, is this Is this this warm? Is this like a standard? 
+
+21:28
+Yes, well, so this is a lean canvas, so like anytime we're trying to build out, like let's say there's like a we know something's gonna be a lot of work. You know, you got minor changes. You don't need to do a lean canvas for like minor changes. 
+
+21:42
+Like if you're just tweaking like, if you need things tweaked here, and there, that's just normal work process style stuff like we prioritize, whether it's a ticket that's opened. Or whatever it may be to the team we prioritize and work those accordingly, big items like the cmv item. Because there's like it's touching multiple areas. 
+
+22:01
+It's touching limbs. It's touching data. It's touching sample manager, we want to put together like a lean canvas for it. 
+
+22:08
+So that's what this is here. And so like I said, anytime there's like a big bundle of work that's where elink is sort of gets introduced and that the part of the responsibility of like myself. And like, even like my product owners is like helping facilitate, filling this out. 
+
+22:24
+So like we get it started, and as you can see, there's like a request your sort of thing. So if somebody ever came to me, like let's say, cmv was brand new, and they came to me, like, hey, we have this thing they started showing the diagram that you probably have their own looks like slide 5, and they're like, hey, we need all this stuff. And I'm like, okay, let's let's let's start breaking it down. 
+
+22:44
+I'll send them over that lean canvas template. And I even like I have on there an example and like start filling this out, and it helps them really start to articulate what they actually need, and like also like timing of like when they need it by and so then we're able to decipher what is needed from an it standpoint or if there's something where we have to go involve other teams, what does that look like? So like it's basically it starts the process of folks filling out all this information that is kind of like listed here in this diagram. 
+
+23:18
+So so this is sort of a standardized intake process, and you help facilitate that, but would I have a role in facilitating 
+
+23:28
+Absolutely. So let me show you a diagram that's actually really good. So I put this together a while back. 
+
+23:38
+I need to find a real quick, I think this is Me shirt, my screen, I chill, yeah. So this has the interim governance on it there in governance isn't always going to exist, because like right now, it's just kind of in a place because of Aurora, because we don't want to do anything, and where we're stepping on each other's toes or doing something that contradicts, what Aurora is trying to do so where The user community is kind of like your power users and folks that are using the products on say, lab, managed, -, whatever it may be, they sort of identify like, hey, like you're having like a regular cadence with them, they're like, hey, we want we need to do this thing, so we'll use CMB as an example, so CMB comes to you, and they're like, hey, we have this limbs component, we want to make sure that we accommodate what we're trying to do there from a limb standpoint, and then you're taking a look so between like yourself and then it can start at either you, it, sometimes things come 
+
+24:41
+directly to me, it's just a matter of like, once we get that request that like you and I or you and one of my product owners is like connecting on it and you're identifying, and assessing, like what it is so like it starts out with like you start. Thinking about okay, if this is a lean canvas, let's start filling it out and then the output of it is obviously that lean canvas of filling it out so then it's like passed over either I'm made aware of it, or my po, like brings it up to me. We're taking a look at it and we're like, okay. 
+
+25:10
+Yep, this is something we want to do, you're really advocating for it, as our like, business venture manager or digital business lead. So then we start the it sort of process, I would say, like, we create a work item on our board which we call an epic and then it starts getting broken down right now, it's at the because of this interim period everything goes to our beat at, which is an architect, so business data application and technology, so depending on what it is, it goes to our bdad architects to evaluate, and then they're supposed to kick Uber, like what's the the solution should be, if there is something like brand new, or if it's like, hey, we need to go like in cnb's case, because they need manufacturing data, they go and involve their counterpart, architect on that side for manufacturing. 
+
+25:59
+So then right now after it passes that and again, this happens pretty quickly, it sounds slow, because there's a lot, but it does happen anytime we after we create this epic, the epic, the lean canvas helps me fill out the epic and what's required there and then once it goes to the beat at, they have a week to respond to us. And that they're in my organization, so like we work with them on a daily basis and we have regular cadences where we meet. They have to respond within a week on something they could respond, they need more time, but oftentimes so far when we've tested this, they've responded pretty quickly. 
+
+26:35
+And then it goes to like, is this something that we want to bring app from an inner governance perspective, or is it, they just go do item? So like, do we think that anything's going to contradict with what we're doing with Aurora, if not, it just immediately starts going to work breakdown, and then my team starts to break down the work and then it gets prioritized in our backlog with the help of you. And then it's off to execution, I know that's a lot that's what I listed here, but like I said, it does happen pretty quickly. 
+
+27:04
+And we work at my team works in a what. We call a pie, which is basically a quarter sort of aspect, so Oftentimes, we're trying to drum up work before the pie starts or quarter starts and so you're working with my po on and my po will like, you'll have a regular cadence with them to say, like, okay, we're about to start this next pie. What are the items that we need to work and whether it's like work that gets drummed up, or it's like work that we've had to say, we have this other stuff in progress. 
+
+27:35
+We didn't. The user community was okay, we didn't have to break it in, we're going to work. It on this Pi, you're helping us prioritize what is on there, and then the po is telling you how long it's going to take. 
+
+27:45
+And that sort of thing. So once you start seeing it, it starts to make a lot more sense. 
+
+27:52
+Is this going to be shared at the meeting next week? We were talking about okay, yeah. 
+
+27:57
+So this is kind of like the process without the governance, this is kind of like everybody in 19 follows, everybody in it and then has an it counterpart, that's like a business partner, has a process that looked exactly like this, everything's not going to be an epic. And so the lean canvas is more for epics, so you don't feel like you have to fill out a lean canvas for everything thing, and it'll start to it just helps you break. It's just a tool that helps you break down everything that is like needed on there, from like a work standpoint, so you're not having to like do something. 
+
+28:29
+And then somebody's like, well, you didn't deliver what I wanted, where you're like, it's on here on the lean canvas. So you, this is what you agreed to that you wanted us to do. 
+
+28:38
+Makes sense defining scope and justified rationalizing picking it apart makes sense. As far as as far as that lean canvas for the CM V stuff, and as far as the proxima stuff What do you think are the immediate? You know, objectives or unresolved work that I can help facilitate. 
+
+29:03
+Should I just connect with fiestinia on? 
+
+29:05
+Or yeah, I would connect with the senia and probably Evan for my same, so his name's here, Evan bouten. So he's the product owner like I said right now for lab beanich, and so they've already been involved with conversations with Connie on cmv side. And there's another component, too on that you showed on that side, because there's more than one pilot plant, and so there's certain pilot plants that are just gonna go just to sample manager, and then there's the pilot plants that they want to get third party data into lab, manage. 
+
+29:40
+And so like I said, they Evan. And yuscinia have already been on top of it for quite some time, now it's just getting like hand over to you and then getting involved in, like if there's any other meetings and those sort of things going forward. I got it. 
+
+29:57
+And I don't know if I should chance to go ahead. 
+
+29:59
+With Connie as well 
+
+30:01
+Yeah, I would say so like, I would say, first start with Evan and yassinia to kind of get the lay of the land and like what their what they've already done. And then also if they know like what it else is needed. And then after that, I would say it would be good to connect with Connor to say like, hey, this is what was already in flight. 
+
+30:21
+This is what we intend to do because like today, when we met with Connie, I had a meeting with her Claudia and Mike from the CMB side, they basically she was just showing us that same diagram that you flashed up a little bit ago, and they were quite the opening question was like, how do we handle this third party data? And I was like, well, you need to talk to usinia, because it's been done before we have a process for it, but there's a certain piece or format that it has to be in in. Order for it to get Uber to lab manage and so that was kind of like an open in the item and I know they met literally like right after we had that conversation, because Evan was peeing at me, and I that's when I told him to turn on the AI so whenever he can share those notes with you to kind of see where they left off and those sort of things to help you kind of digest it a little bit. 
+
+31:13
+Got it. Wonderful, so I will definitely connect with Evan and yassini on that. Just real quick. 
+
+31:24
+Also, what can you help me understand the difference between your role and Keith thrives? 
+
+31:30
+Yeah, so Keith is my counterpart, so I can show you I'll probably talk about it quickly and then try to flow up the deck so Keith is so we within research it we have sort of two different Wings so you have my team with global labs, which has limbs the lab operations, the productivity and biomedical sciences, or embassy Keith, is more data related so he owns our data platform. He also owns the tools that are Matt, hub and Minerva, which consume data from, say, Midas and lab vintage, and so he just has like another product suite within his sorted portfolio. 
+
+32:12
+He mainly deals with like our, I will say our products folks on the business side. So he works a lot with crystal Wrigley, and some of her folks and like, in Tian, that kind of sit over there within that sort of products area, your main interaction will be between myself. I said, Evan for right now, and then eventually jotten once we sort of have that handover on the limbs team, and then we'll make sure that if we have anything data related, we will make that connection on the it side with keys to make sure that we get prioritization and that's sort of thing. 
+
+32:54
+Perfect. Yeah, you saw that email about yeah, that email about Keith and Keith is like, well, this is like global labs related. So you know me, because him and I we, I mean, we say, like right next to each other. 
+
+33:06
+So we work in hand Keith, a part of our governance as well, the interim governance. But it's mainly like I said in the data aspect, and that CMB and proxima have been more so far, have been more data related, and they have been like application related. There's been like little things here and there, but for the most part, it's been really data related. 
+
+33:25
+And so key's been working with and helping with prioritization on his team for getting their data, things accommodated, too. 
+
+33:35
+I say. All right, cool. Well. 
+
+33:39
+I think we're out of time. Yeah, but I really appreciate you meeting. Do you think? 
+
+33:44
+Do you think we should set up one on ones or 
+
+33:48
+Yeah, I think Kaden's, yeah, you and I should have a regular cadence, I do. Like, I said, I don't want to, eventually, I don't want to step on the toes of Jaden so whenever we have this kickoff, sort of next week, we'll talk about kind of what that looks like between like a interaction between say you as the like it or like stakeholder from like the limb side, and then with the product owner and product manager, I would say for right now like you and I to connect like on a monthly basis, that's kind of how I do it with Aaron. 
+
+34:23
+I do Aaron so him and John meet on a like weekly basis, and same with Evan and yassinia, they add me as like a as a sort of optional, I'll pop in here, and there based on like meat, or like, let's say there's like an escalation or something like that, but I would say like a direct 1 on 1, it's more or less, like on a monthly basis. That's how often I'm I sort of touch with, yeah, recently, and then I wasn't, I never really met directly at cinny. I was always meeting with Todd who nissani a report reported to and Aaron I meet with on a more frequent basis just because Midas has had a lot of sensitivity in the past and like when they were trying to get it right, so I try to stay in touch with him, but yeah, I would say for the most part on a monthly basis. 
+
+35:10
+It'd be good to connect with each of like the stakeholders, just to kind of maybe check-in, because then we can start talking about, like, hey, how John do and hey, how's Evan doing? And like those sort of things? So 
+
+35:20
+It sounds great, cool. All right. Well, thanks a lot. 
+
+35:24
+Austin, good to meet you, and we'll talk again. 
+
+35:27
+So I'm going to see a spinning 
+
