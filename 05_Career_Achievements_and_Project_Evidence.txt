@@ -1,0 +1,65 @@
+J. SPENCER MORRIS  |  CAREER ACHIEVEMENTS AND PROJECT EVIDENCE
+Prepared December 3, 2026
+
+This is a companion to the dated résumé and LinkedIn profile. It records changes since those snapshots and preserves examples with enough detail to use in applications, interviews, performance reviews, and development planning.
+
+CAREER UPDATES SINCE THE JANUARY 2025 RÉSUMÉ
+• May 2025 — Completed the University of California, Berkeley Master of Information and Data Science (MIDS), per Spencer’s account. Earlier résumé wording describes graduate coursework in progress. The program included research design, Python, frequentist statistics, data engineering, applied machine learning, natural language processing, computer vision, generative AI, and a capstone.
+• June 1, 2025 – November 30, 2026 — Computational & Data Scientist, CCS100, ExxonMobil Low Carbon Solutions. The formal job role changed to Artificial Intelligence Scientist – Associate on March 1, 2026. File 03 documents responsibilities, deliverables, review feedback, and the later Blue Sky presentation.
+• December 1, 2026 — Moved to ExxonMobil Research as LIMS Application Ecosystem Lead. Spencer described the remit as harmonizing laboratory information management systems and work processes across LabVantage, LabWare, and MIDAS in Global Laboratory & Operations. It builds on his prior global LIMS implementation and governance experience. At this date it is a new assignment. The earlier global rollout and adoption results belong to prior roles.
+• Earlier education — B.S. in Physics, minor in Mathematics, Northeastern University (2008); graduate study and research in Applied Physics at Rice University, including work in Douglas Natelson’s group. The career records document graduate coursework at Rice without an awarded degree.
+
+SELECTED WORK EXAMPLES
+
+Global LIMS design, rollout, and adoption | ExxonMobil Research and technology sites
+Spencer’s work spanned selection, requirements, harmonizing laboratory workflows, test leadership, master data, launch preparation, training, and sustainment. The test-lead entry describes work for five technology sites. A separate CareerConnect entry describes the launch across four sites and a user base of more than 800 on five continents. Those are two different scopes. He led or coordinated Power User, Data Governance, and Instrument Integration groups and produced training slides and videos for the Baytown rollout.
+Evidence: CareerConnect January 2026 assignment and general-experience entries; 2020–2023 PDS/PADP records. The deployment and user counts are Spencer’s recorded figures.
+
+Turning laboratory data into usable analytical records | LabVantage
+The 2025 PDS summary records Spencer writing SQL statements and Python scripts to combine MAKE and TEST data in a LabVantage report. Decision-makers could search and analyze related manufacturing and test records together. Earlier PDS materials describe establishing a Data Analyst Network, developing a reference-data framework, and working with Astrix on more than 20 additional instrument parsers. These are distinct examples of data integration, governance, and instrument connectivity.
+Evidence: 2025 PDS summary slide and raw text; 2023 PDS records. The parser count is from the 2023 PDS.
+
+Measurement science to applied ML | Polymers and manufacturing quality
+Spencer developed microscopy and sample-preparation methods and helped manufacturing and customer teams investigate polymer defects. His 2019 PDS draft describes 44 polyethylene/polyvinyl alcohol customer cases, including coordinating tests and combining evidence to constrain root causes. Later work included image processing and clustering for film defects, manufacturing-data approaches for product-quality classification, and an ML method to classify polymer type and quantify comonomer content in copolymers. The 2025 summary tied the latter method to investigating small unknowns such as gels.
+Evidence: 2019 PDS/PADP and 2025 PDS slide/detailed notes. The 44 counts cases investigated in the draft. No accuracy, savings, or reduction in defect rate is inferred.
+
+Scientific programming before the data science degree | Laboratory methods
+Spencer used MATLAB to process laboratory workload data and Spotfire to visualize metrics across the analytical network. In another application, his PDS describes a MATLAB algorithm to phase-shift NMR spectra for reproducible analysis. The first example supports operational analytics and consistent reporting. The second supports signal-processing judgment on instrument data.
+Evidence: 2016–2017 annual records and 2023 PDS.
+
+Scientific ML | Keck Planet Finder
+Analyzed temporal variation in radial-velocity calibration data and relationships between science and calibration sensors. The saved LinkedIn project describes control-chart visualizations and summaries for the QuickLook pipeline. A later project discussion describes examining an October 2024 etalon dataset, folding calibration behavior over a daily cycle, and investigating a possible relation to liquid-nitrogen fills. The investigation is evidence of instrument diagnostics and physical reasoning. An achieved improvement in radial-velocity precision would require a measured result.
+Evidence: September 2026 LinkedIn Projects export; May 2025 project discussion; time-series skill worksheet.
+
+GenAI and retrieval | Homiere, Berkeley W210 capstone, April 2025
+The team built a personalized home-search prototype. Its final presentation explicitly assigns Spencer “Gen AI,” “Model dev,” and “Retrieval pipeline.” The deck shows a cleaned listing dataset with 10,243 rows and 36 columns, text embeddings and Pinecone retrieval, and an LLM stage that summarized, explained, and re-ranked candidates. The team architecture included S3, Streamlit, and AWS Bedrock. The dataset size and architecture describe the team system; the role slide identifies Spencer’s own scope.
+Evidence: “Homiere: Personalized Home Search,” W210 final presentation, April 15, 2025. Role attribution is on the “Team Homiere” slide.
+https://docs.google.com/presentation/d/1S6kmq8TOYiJpZCYjcfIRSX2OIDOtmnDv/edit
+
+NLP and computer vision | Berkeley graduate portfolio
+• Chemical named-entity recognition — fine-tuned BERT-family models on chemistry-related text for chemical-entity and relation extraction in academic and patent literature. Useful evidence for domain NLP and model evaluation.
+• Persona-tailored RAG — designed and evaluated persona-dependent retrieval-augmented generation evaluation metrics, prompt variants, and LLM-as-a-judge workflows. This was a separate project from Homiere.
+• Multispectral terrain classification — designed and implemented a classification workflow using satellite imagery and alternative image features.
+• Astronomical classification — engineered physics-informed features and explored 12 modeling approaches across tabular and image data for object classification and galaxy typing using SDSS and Galaxy Zoo 2.
+Evidence: résumé 2025a, September 2026 LinkedIn Projects export, and corresponding self-assessment sections. The LinkedIn TXT preserves all nine project descriptions.
+
+Quantum-dot devices | QD Vision
+The résumé and LinkedIn record electrical/optical characterization of multilayer quantum-dot devices, instrumentation and automated measurements, and work on displays, photodetectors, and photovoltaics. LinkedIn lists five U.S. patents. For publication lists, preserve the titles and numbers together:
+• Device including quantum dots — US 9,496,141 and US 10,056,523.
+• Light-emitting device including quantum dots — US 9,793,505, US 10,333,090, and US 11,005,058.
+Evidence: September 2026 LinkedIn Patents and Experience exports; résumé 2025a. The LinkedIn Experience text places the automated-instrumentation assembly example under the 2007 co-op. The résumé also uses it under the 2008–09 Engineering Physicist role. QD Vision is the common attribution.
+
+WHICH ORIGINAL RECORDS ADD THE MOST VALUE?
+
+1. Annual PDS and KO feedback. Keep the self-assessment, reviewer-attributed examples, and any final manager assessment together. File 03 already preserves the first two. The lead/support list, the seven corridor scenarios, the use of the charts in actual decisions, and continuity during a colleague’s leave are much harder to recover from a job title. An original individual submission or final manager assessment would add attribution where the current record has a consolidated summary.
+2. Selected work products with personal contribution identified. The Homiere team-role slide establishes ownership of the retrieval pipeline. The Blue Sky presentation and discussion show how Spencer handled competing model assumptions in front of decision-makers. A comparable laboratory report or project handover could document which code, methods, figures, or recommendations he personally produced. For external use, a concise public-facing project description can omit internal names, contract terms, and portfolio metrics.
+3. Official role history and credentials. A dated CareerConnect record resolves the June 2025 assignment versus March 2026 reclassification. A role charter for the new Research assignment, Berkeley degree record, and original certification records would supply authoritative titles, degree wording, and dates. The saved LinkedIn lists the IBM Data Analyst credential and includes its verification link in file 02.
+4. Recommendations and technical recognition. An original signed recommendation gives a named observer’s account of Spencer’s contribution. Past career work identifies a 2022 Berkeley recommendation from Chunping Wu and draft/submission evidence for a recommendation from Laurent Baumes. The final wording should come from the signed or submitted copy. The 2016 annual record also describes a Global Research Award for work on analytical effectiveness and responsiveness, in addition to the four academic honors listed on LinkedIn.
+
+SOURCE LOCATOR
+• résumé — “_archive.zip” → “J Spencer Morris_Resume_2025a.docx” and paired PDF.
+• LinkedIn — “_LinkedIN stuff.zip” → “2026-09 dump” → six saved PDFs, September 13, 2026.
+• Annual evidence — “_ExxonMobil PDS.zip” and “Archive_01_text_corpus.zip,” by assessment year. The September screenshot archive also preserves the 2026 PDS and KO summary. File 03 gives image names.
+• Formal/internal history — January and September 2026 CareerConnect snapshots, indexed in “Archive_07_Normalized_Transcription.md”; current and earlier work are distinct from the self-maintained historical entries.
+• Assessment — the captioned workbook screenshots and Development Planning Toolkit identified in file 04.
+• Periodic Labs résumé — February 10, 2026 chat attachment reference and February–March correspondence establish a later résumé lead. “Periodic_Labs_Recovery_Report.md” documents the search; the original résumé remains the most valuable missing career document.

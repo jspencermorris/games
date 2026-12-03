@@ -1,0 +1,182 @@
+LINKEDIN PROFILE  |  J. Spencer Morris  |  September 13, 2026
+Source: the six PDFs in “_LinkedIN stuff / 2026-09 dump”. Profile text and section detail are combined here. Navigation, promotions, private analytics, and suggested profiles are omitted. This is the latest saved snapshot located. Later live edits could not be verified.
+
+J. Spencer Morris  |  He/Him
+Materials | Measurements | Models
+Houston, Texas, United States
+https://www.linkedin.com/in/j-s-morris
+Profile language: English
+500+ connections · 525 followers at capture
+About: No profile summary appears in the capture.
+
+EXPERIENCE
+ExxonMobil, Chemicals Technology, Analytical Science
+Full-time · 13 yrs 6 mos
+Baytown, Texas, United States
+
+LIMS Specialist
+Oct 2019 - Present · 7 yrs
+• Led design/deployment of Laboratory Information Management System (LIMS) using agile approach
+• Initiated reference database/governance to promote data integrity & sustainability
+Skills: SQL, Scanning Electron Microscopy (SEM), +16 skills
+
+Characterization Specialist
+Aug 2015 - Sep 2019 · 4 yrs 2 mos
+• Developed analytical strategies to build knowledge about materials/structures incorporating polymers
+• Investigated & identified root causes for problems related to polymer manufacturing/conversion
+• Developed metrics for laboratory utilization & recommended resourcing/capability strategies
+Skills: SQL, Scanning Electron Microscopy (SEM), +16 skills
+
+Research Technician
+Apr 2013 - Jul 2015 · 2 yrs 4 mos
+• Developed methods to prepare & measure morphology of materials/structures incorporating polymers
+• Initiated global learning hub to promote awareness of technical/process information
+Skills: Scanning Electron Microscopy (SEM), MATLAB, +11 skills
+
+Research Technician
+Kelly Science, Engineering, Technology & Telecom · Full-time
+Jul 2012 - Mar 2013 · 9 mos
+Houston, Texas, United States
+• Characterized morphology of materials/structures incorporating polymers
+Scanning Electron Microscopy (SEM), MATLAB and +9 skills
+
+Research Assistant
+NET MATRIX SOLUTIONS, INC · Freelance
+Jan 2012 - Apr 2012 · 4 mos
+Houston, Texas, United States
+• Explored relationships between technology, economics, & culture by composing sections of a manuscript about mid-21st century society
+Research and Development (R&D) and Data Analysis
+
+Research Fellow
+Rice University, Natelson Group · Part-time
+Sep 2009 - Jun 2011 · 1 yr 10 mos
+Houston, Texas, United States
+• Developed methods to fabricate & measure electronics of nano-devices incorporating strongly-correlated materials
+Scanning Electron Microscopy (SEM), MATLAB and +10 skills
+
+Engineering Physicist
+QD Vision, Inc., Device Physics · Full-time
+Aug 2008 - Aug 2009 · 1 yr 1 mo
+Watertown, Massachusetts, United States
+• Studied electro-optical properties of multi-layered thin-film devices incorporating quantum dots
+• Developed methods to measure electronics & optics of displays, photodetectors, photovoltaics, & other circuits
+MATLAB, Polymers and +12 skills
+
+Praktikant
+HYDAC Group, Elektronik · Internship
+May 2008 - Aug 2008 · 4 mos
+Saarbrücken, Saarland, Germany
+• Modeled electromechanics of viscosity sensor during its deformation in fluids
+MATLAB, Research and Development (R&D) and +7 skills
+
+IGERT Research Associate
+Northeastern University, Menon Group · Part-time
+Jan 2008 - Apr 2008 · 4 mos
+• Characterized morphology, electronics, & optics of thin-film solar cells incorporating quantum dots
+Scanning Electron Microscopy (SEM), MATLAB and +11 skills
+
+R&D Co-op
+QD Vision, Inc. · Full-time
+Jul 2007 - Dec 2007 · 6 mos
+Watertown, Massachusetts, United States
+• Designed/built electrical & optical assemblies with automated instrument control, data acquisition, & data analysis
+MATLAB, Research and Development (R&D) and +10 skills
+
+R&D Co-op
+E Ink Corporation, Materials Analysis · Full-time
+Apr 2006 - May 2007 · 1 yr 2 mos
+Watertown, Massachusetts, United States
+• Developed methods to measure morphology, composition, mechanics, & electronics of emulsions incorporating charged microcapsules
+Polymers, Research and Development (R&D) and +8 skills
+
+R&D Co-op
+W. R. Grace & Co., Formulations · Internship
+Jul 2005 - Dec 2005 · 6 mos
+Cambridge, Massachusetts, United States
+• Characterized mechanics & composition of adhesives incorporating additives
+Polymers, Research and Development (R&D) and +4 skills
+
+EDUCATION
+Northeastern University | Physics & Mathematics | 2003 – 2008
+Associated skills shown: Organic Chemistry, Analytical Chemistry and +15 skills
+
+University of California, Berkeley | Information and Data Science | 2023 – 2025
+Associated skills shown: Analytical Chemistry, Materials Science and +13 skills
+
+LICENSES & CERTIFICATIONS
+IBM Data Analyst | Coursera | Issued Dec 2022
+https://coursera.org/verify/professional-cert/BC7ABVKRLKYS
+
+PROJECTS (9)
+Evaluation Approaches for a Persona-Tailored RAG System  |  Dec 2024
+Developed and assessed novel evaluation approaches and metrics for RAG systems adapted for different user personas; engineered base prompts and leveraged LLM-as-a-Judge.
+
+Evaluating BERT Variants and Classification Approaches for Chemical Named Entity Recognition  |  Aug 2024
+Fine-tuned transformer-based models on chemistry-related text to devise models for chemical entity identification and relation extraction in academic and industrial patent literature.
+
+Terrain Classification Using Satellite Imagery  |  Apr 2024
+Designed and implemented a computer vision system for automatic terrain classification using high-resolution multispectral imagery; leveraged variety of image analysis and feature extraction approaches to improve model performance.
+
+Machine Learning Insights into Astronomical Object Classification and Galaxy Typing from SDSS and GZ2  |  Dec 2023
+Applied classical machine learning techniques to classify astronomical objects and galaxy types; used physics-informed models to engineer new features; explored 12 modeling approaches across both tabular and imagery datasets.
+
+Transit Modeling Using Graph Neural Networks  |  Dec 2023
+Modeled BART subway network with a Neo4j graph database to identify optimum stations to place drone stations for a hypothetical flower delivery service.
+
+Unveiling the Impact of Elemental Carbon on Tensile Strength of Steel Alloys  |  Aug 2023
+Regression modeling of the influence of elemental composition on the mechanical properties of steels, with causal analysis for carbon concentrations
+
+Our Planet in Perspective: Exploring Exoplanet Discoveries  |  Apr 2023
+EDA of properties of exoplanets discovered as of 2023; feature engineering based on physics-first principles; statistical correlations between physical properties; timeseries analysis of measurement techniques
+
+Data Reduction Pipeline Improvements for Keck Planet Finder
+Extensive EDA to identify cross-correlations between science and calibration sensor data for improved precision in radial velocity measurements; implementing advanced control chart visualizations and summaries into QuickLook Pipeline.
+
+Homiere: Pioneering Multimodal AI in Property Tech
+Implementing a software engineering project that introduces a groundbreaking multimodal AI solution in property technology sector for enhanced searching.
+
+SKILLS (27)
+Each line includes the associations and endorsement counts visible in the skills export.
+• Image Processing — Characterization Specialist at ExxonMobil / University of California, Berkeley
+• PyTorch — University of California, Berkeley
+• Keras — University of California, Berkeley
+• LangChain — University of California, Berkeley
+• Docker — University of California, Berkeley
+• Neo4j — University of California, Berkeley
+• Atomic Force Microscopy (AFM) — 7 experiences at ExxonMobil and 4 other companies / Northeastern University / NSF IGERT Associate Award
+• Laboratory — 11 experiences at ExxonMobil and 8 other companies / Northeastern University / Light-emitting device including quantum dots
+• Characterization — 11 experiences at ExxonMobil and 8 other companies / 2 educational experiences at Northeastern University and 1 other school / Light-emitting device including quantum dots
+• LabVIEW — Research Fellow at Rice University, Natelson Group / Northeastern University / Light-emitting device including quantum dots
+• R (Programming Language) — LIMS Specialist at ExxonMobil / University of California, Berkeley
+• SQL — 2 experiences at ExxonMobil / University of California, Berkeley / 1 endorsement
+• Python (Programming Language) — 2 experiences at ExxonMobil / University of California, Berkeley / 1 endorsement
+• Data Analysis — 12 experiences at ExxonMobil and 9 other companies / 2 educational experiences at Northeastern University and 1 other school / Light-emitting device including quantum dots
+• Organic Chemistry — 4 experiences at ExxonMobil and 1 other company / Northeastern University
+• Analytical Chemistry — 4 experiences at ExxonMobil and 1 other company / 2 educational experiences at Northeastern University and 1 other school / 1 endorsement
+• Optoelectronics — 9 experiences at ExxonMobil and 6 other companies / Northeastern University / Light-emitting device including quantum dots
+• Polymers — 7 experiences at ExxonMobil and 4 other companies / Northeastern University / Light-emitting device including quantum dots
+• Electronics — Research Fellow at Rice University, Natelson Group / Northeastern University / Light-emitting device including quantum dots
+• Optics — 9 experiences at ExxonMobil and 6 other companies / Northeastern University / Light-emitting device including quantum dots
+• Scanning Electron Microscopy (SEM) — 6 experiences at ExxonMobil and 3 other companies / Northeastern University / Rice Quantum Institute Fellowship
+• Research and Development (R&D) — 12 experiences at ExxonMobil and 9 other companies / 2 educational experiences at Northeastern University and 1 other school / Light-emitting device including quantum dots
+• Materials Science — 11 experiences at ExxonMobil and 8 other companies / 2 educational experiences at Northeastern University and 1 other school / Light-emitting device including quantum dots
+• Semiconductors — Engineering Physicist at QD Vision, Inc., Device Physics / Northeastern University / Light-emitting device including quantum dots
+• Laboratory Information Management System (LIMS) — 2 experiences at ExxonMobil / 2 endorsements
+• MATLAB — 9 experiences at ExxonMobil and 6 other companies / 2 educational experiences at Northeastern University and 1 other school / Rice Quantum Institute Fellowship
+• JMP — 4 experiences at ExxonMobil and 2 other companies / Northeastern University / Rice Quantum Institute Fellowship
+
+PATENTS (5)
+• Device including quantum dots — US 9,496,141
+• Device including quantum dots — US 10,056,523
+• Light-emitting device including quantum dots — US 9,793,505
+• Light-emitting device including quantum dots — US 10,333,090
+• Light-emitting device including quantum dots — US 11,005,058
+
+HONORS & AWARDS (4)
+• NSF IGERT Associate Award — Associated with Northeastern University, Menon Group
+• Northeastern University Dean's Scholarship — Associated with Northeastern University
+• RISE/DAAD Fellowship — Associated with HYDAC Group, Elektronik
+• Rice Quantum Institute Fellowship — Associated with Rice University, Natelson Group
+
+SNAPSHOT NOTE
+The profile lists LIMS Specialist as the current position and includes the Berkeley program and nine projects. It omits the CCS100 assignment that began in June 2025. The LCS role record in file 03 supplies that experience. The December 2026 move to Research occurred after this export.

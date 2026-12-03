@@ -1,0 +1,87 @@
+RÉSUMÉ ARCHIVE  |  January 5, 2025
+J Spencer Morris_Resume_2025a  |  Transcribed from the original Word document and checked against its paired PDF.
+
+The text below preserves the document at that date. “Present” and “ongoing” refer to January 2025. A February 10, 2026 chat references a later résumé attachment during the Periodic Labs application process. Its exact text has not been recovered. For the completed Berkeley degree, the subsequent LCS assignment, and the December 2026 role transition, see files 03 and 05.
+
+J. SPENCER MORRIS
+Houston, TX • jspencermorris@gmail.com • (857) 204-5763
+
+EXPERIENCE
+
+EXXONMOBIL CHEMICAL COMPANY | Houston, TX
+Research Scientist • Analytical Science | Nov 2022 – present
+• Developed methods to quantify compositions of organic materials
+• Leveraged characterization data to build data-driven models for polymer films
+LIMS Project Lead • Analytical Science | Oct 2019 – Oct 2022
+• Business Lead for design/deployment of Laboratory Info Management System (LIMS), including planning, selection, work process & data harmonization, training, & sustainment
+• Initiated data governance program to promote data integrity & sustainability
+Characterization Specialist • Advanced Characterization Department | Aug 2015 – Sept 2019
+• Developed analytical strategies to build knowledge about materials/structures incorporating polymers
+• Investigated & identified root causes for problems related to polymer manufacturing/conversion
+• Developed metrics for laboratory utilization & recommended resourcing/capability strategies
+Research Technologist • Advanced Characterization Department | April 2013 – July 2015
+• Developed methods to prepare & measure morphology of materials/structures incorporating polymers
+• Initiated global learning hub to promote awareness of technical/process information
+
+KELLY SCIENTIFIC | Houston, TX
+Microscopy Technician • Independent Contractor | July 2012 – March 2013
+• Characterized morphology of materials/structures incorporating polymers
+
+RICE UNIVERSITY | Houston, TX
+Research Fellow • Physics & Astronomy Department, Natelson Group | Sept 2009 – June 2011
+• Developed methods to fabricate & measure electronics of nano-devices incorporating strongly-correlated materials
+
+QD VISION INC | Watertown, MA
+Engineering Physicist • Device Physics | Aug 2008 – Aug 2009
+• Studied electro-optical properties of multi-layered thin-film devices incorporating quantum dots
+• Designed/built electrical & optical assemblies with automated instrument control, data acquisition, & data analysis
+• Developed methods to measure electronics & optics of displays, photodetectors, photovoltaics, & other circuits
+
+NORTHEASTERN UNIVERSITY | Boston, MA
+IGERT Research Associate • Department of Physics, Menon Group | Jan – April 2008
+• Characterized morphology, electronics, & optics of thin-film solar cells incorporating quantum dots
+
+EDUCATION
+
+UNIVERSITY OF CALIFORNIA, BERKELEY | Berkeley, CA
+Data Science • graduate coursework | Jan 2023 – ongoing
+
+RICE UNIVERSITY | Houston, TX
+Applied Physics • graduate coursework | Sept 2009 – May 2011
+
+NORTHEASTERN UNIVERSITY | Boston, MA
+Physics • B.S., Minor in Mathematics | Sept 2003 – May 2008
+
+ACHIEVEMENTS
+
+PATENTS
+• US Patent 9,496,141
+• US Patent 9,793,505
+• US Patent 10,056,523
+• US Patent 10,333,090
+• US Patent 11,005,058
+
+AWARDS
+• Rice Quantum Institute Fellowship
+• RISE/DAAD Fellowship
+• NSF IGERT Associate Award
+• Northeastern University Dean’s Scholarship
+
+PROJECTS
+• Our Planet in Perspective: Exploring Exoplanet Discoveries
+• Unveiling the Impact of Elemental Carbon on Tensile Strength of Steel Alloys
+• Machine Learning Insights into Astronomical Object Classification and Galaxy Typing from SDSS and GZ2
+• Terrain Classification Using Satellite Imagery
+• Evaluating BERT Variants and Classification Approaches for Chemical Named Entity Recognition
+• Development of Persona-Tailored RAG System
+
+SKILLS
+
+CHARACTERIZATION
+• Imaging, optics, electronics, electro-optics, morphology, composition, PLM, SEM, EDS, TEM, AFM, XPS, FTIR, XRF, ToF-SIMS, GC-MS, DMA, TGA, DSC, GPC, PPMS, CPS, Instron, vapor permeability, zeta potential, magnetic susceptibility, oscilloscopes, spectrometers, integrating sphere, 4-terminal/low-current, coulomb blockade, kelvin probe
+
+COMPUTING
+• LIMS, LabVIEW, SQL, Python, Matlab, Simulink, C++, VS Code, JMP, Minitab, Spotfire, Origin, Maple, AutoCAD, Adobe Photoshop, Adobe Illustrator, Microsoft Office Suite, Azure DevOps, AWS, Google Cloud Platform, Git/GitHub, Docker, Kafka, Neo4j, Tensorflow, Keras, PyTorch
+
+MISCELLANEOUS
+• Machine learning, agile software development, automated data acquisition & analysis, image analysis, chemometrics, statistical analysis, data analytics & visualization, business analysis, technical writing, laboratory, R&D, DoE, condensed matter, materials analysis, polymers, semiconductors

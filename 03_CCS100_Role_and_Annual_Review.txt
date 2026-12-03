@@ -1,0 +1,65 @@
+J. SPENCER MORRIS  |  LOW CARBON SOLUTIONS · CCS100
+June 1, 2025 – November 30, 2026  |  Career record prepared December 3, 2026
+
+ROLE IN BRIEF
+Spencer helped the Carbon Capture and Storage business decide where and when to bring CO₂ storage capacity online. He ran and improved portfolio simulations, compared storage and contract alternatives, maintained planning and economic code, and presented what the models implied for demand coverage, cost, timing, and risk. He also taught colleagues how to use the tools. Day-to-day stewardship of an inherited model, responsibility for specific code changes, and analysis presented to leadership were distinct parts of the job.
+
+TITLE AND ORGANIZATION
+• June 1, 2025 — Joined ExxonMobil Low Carbon Solutions, CCS100. The local title was Computational & Data Scientist. CareerConnect recorded the job role as Data Scientist (11201013). Spencer describes his initial organization as CCS Business & Commercial Development.
+• September 2025 — The team moved into CCS Business Operations in Spencer’s account. The later CareerConnect business-unit label still said CCS Business Development.
+• March 1, 2026 — The formal position and job role became Artificial Intelligence Scientist – Associate (1000066), within Computational & Data Sciences, Data Science, Digital & Analytics. The work and local title continued across the reclassification.
+• November 30, 2026 — Last day in the LCS assignment. On December 1 Spencer moved to Research as LIMS Application Ecosystem Lead.
+
+WHAT SPENCER RECORDED IN THE 2026 PERFORMANCE DEVELOPMENT SUMMARY (PDS)
+The annual review covered April 1, 2025 through March 31, 2026. Its first two months preceded the LCS move. The PDS text and the May feedback summary describe work already done by that review. The November example below documents later work separately.
+
+1. Storage decisions and milestones. Spencer described himself as a primary supporter of the probabilistic portfolio workflow. He ran simulations, built standardized charts and templates, presented chance-of-meeting-demand (CMD) results, and helped teams compare the cost, timing, and risk contribution of individual sites to the overall portfolio. He listed decision forums for Calcasieu, Osprey, Iberville, MS1, MS2, and the East Texas 4 (ETX4) corridor.
+
+2. Lead and supporting assignments. His PDS explicitly identifies him as primary/lead analyst for the Gulf Coast enhanced oil recovery (EOR) opportunity, Louisiana sequencing, and storage milestones. It identifies him as supporting analyst for Mississippi storage sites, Blue Sky expansion, LCDC, and PA/LC LNG. He also contributed to Mississippi/Jackson Dome sequencing and the sizing and timing of storage. The fall Blue Sky review gave him a distinct presentation responsibility later in the year.
+
+3. Model and software changes. Spencer reported implementing updates to the Jackson Dome economic model, base-dollar-year handling, tax and bonus depreciation, and capital-expenditure profiles. In the probabilistic model he reported improving fractional-year startup timing, the unit-testing framework, and time-dependent access risk. The KO summary also cites economics refactoring, iCost fixes, and better ways to extract insights from simulation results. Realistic injection-rate profiles and site-specific economics were team enhancements. The PDS drafts credit a teammate with leading parts of the rate-profile/economics work.
+
+4. Data, adoption, and continuity. Spencer supported alignment of model data structures, names, and calculations with the Data and Palantir teams. He worked with subsurface, land, development planning, portfolio coordination, economics/modeling, and application colleagues. He trained a subsurface user to run the code-based probabilistic workflow and helped establish recurring knowledge-sharing sessions in Business Operations. During a colleague’s parental leave he was the primary contact for the probabilistic storage workflow, running analyses and presenting results for recurring technical and milestone reviews.
+
+WHAT KNOWLEDGEABLE OTHERS CREDITED HIM WITH
+These observations come from the consolidated “KO Feedback Summary - Spencer 2026” document. Individual submissions and a final manager-signed review were not located. Statements below are attributed to the summary or to an unnamed reviewer when the summary does so.
+
+• Portfolio decisions. Reviewers described moving from stand-alone site evaluations to comparisons of system capacity, cost, and likelihood of meeting demand. They singled out the milestone and SLM-1 charts as something management used to prioritize sites and allocate resources. One summarized example ended with management deferring action after it understood the opportunity better.
+• East Texas 4. The summary credits Spencer with modeling seven coordinated-development scenarios. One reviewer linked the analysis to a 13 MTA addition to the active portfolio. Seven is the documented scenario count. The 13 MTA is a reviewer-attributed planning outcome, distinct from operating capacity, CO₂ stored, or a result attributable solely to Spencer.
+• Technical ownership. Reviewers described him taking over complex inherited code, improving the CCS100 Planning and Jackson Dome/storage models, and maintaining the full cadence of Storage TCM and TLM deliverables during a colleague’s leave. His role included execution, maintenance, interpretation, and transfer of knowledge. The original probabilistic model was developed by a colleague.
+• Working with others. Reviewers cited precise handling of assumptions, careful listening and requirements capture, coordination ahead of milestone reviews, and teaching colleagues to run the workflow. They also asked for earlier contact with stakeholders, a clearer recommendation for decision-makers, and more exploration of assumptions when someone challenged an output.
+
+Selected wording reproduced in the feedback summary:
+“These charts are crucial in giving management the information they need to prioritize sites and decide where to allocate resources.”
+“He is very precise and cares about the details and assumptions used in the models.”
+“He came up to speed on a complex system quickly and provided needed continuity for the team.”
+
+HOW THE ANALYSIS WORKED
+• STORM was the probabilistic model. Rate and volume ranges (P10/P50/P90), site availability, technical and land-access assumptions, and timing turned a list of potential sites into a range of supply paths. An earliest-possible-start view showed what could be available. The demand-driven simulation staggered the buildout as the portfolio needed capacity. In the November presentation, the P10 storage outcome was the favorable end of the range and P90 the downside.
+• CMD means Chance of Meeting Demand. In the November analysis, the presenter described the chart as the probability of a monthly shortfall below 0.1 million tonnes, averaged over the year. It let stakeholders see when added capacity would protect service. That threshold belongs to this analysis.
+• SINO was the team’s deterministic linear optimization model using Gurobi. It evaluated a selected demand, supply, and economic case. Spencer compared its output with STORM’s. The two models had different physical buildout and economic assumptions. Their results were especially informative when Spencer could explain why they differed.
+• Working tools included Python, VS Code, Git/GitHub, Jira tickets, unit tests, and scenario-output charts and presentation decks. PDS materials also describe LLM-assisted coding and collaboration on Palantir-oriented data flows. The records support model development, testing, and data integration. They establish neither authorship of the Gurobi solver nor ownership of a production ML deployment.
+
+AFTER THE REVIEW PERIOD  |  BLUE SKY, FALL 2026
+Decision: What would the business gain by expanding an existing eight-year CO₂ storage service agreement starting in October 2027? Spencer’s corrected case description put the base at 0.85 million tonnes per annum (MTA) and the proposed expansion at an additional 1.15 MTA.
+
+Contribution: Spencer prepared and presented the November 2 round-four comparison. He evaluated the base contract against expansion alternatives, showed the timing of shortfalls and changes in CMD, and compared incremental net present value (NPV) against the base-only case. His slides and discussion examined contract duration, site delays or exclusions, and the residual value of unused storage. The meeting transcript records him walking leadership through the deterministic and probabilistic results.
+
+Finding: Under the deterministic planning case discussed, demand could already be met, so the incremental service could displace other storage. In risked simulations, some paths experienced a shortfall. Extra capacity could therefore avoid penalties or recover revenue. Allowing terminal value for displaced storage also changed the deterministic comparison. The case for near-term coverage was easier to interpret than distant-year value, which depended on what other storage would become available.
+
+Follow-up: Leadership asked about the distribution underlying the NPV comparison and a downside case excluding Sunflower and Texas options. The November 2 record includes the questions and Spencer’s offer to investigate. No later contract approval or realized financial outcome is established here.
+
+LEARNINGS AND DEVELOPMENT
+Spencer’s PDS described learning CCS economics and the software-delivery process while supporting live decision deadlines. He gained experience estimating the implications of startup timing, taxes, depreciation, capital spending, and site availability. His own development themes were faster independent delivery of code changes, earlier agreement on scope and assumptions, more proactive engagement, and clearer recommendations. Reviewers agreed on the value of making the business implication explicit and testing the source of a challenge to the model. In his November 30 closing discussion, Spencer described greater confidence reasoning through Blue Sky and talking about it. A colleague recognized his contributions to software robustness and encouraged him to voice an initial judgment and clarify it as needed.
+
+REUSABLE RÉSUMÉ LANGUAGE  |  NEW DRAFT BASED ON THE EVIDENCE
+• Stewarded a Monte Carlo storage-portfolio model and maintained decision support through a colleague’s extended leave. Built charts used in milestone reviews to compare site timing, cost, and the chance of meeting CO₂ storage demand.
+• Modeled seven coordinated-development scenarios for an East Texas storage corridor and presented the implications for portfolio capacity and demand coverage.
+• Updated economic and probabilistic planning code for tax depreciation, capital spending, fractional-year startup, and changing access risk. Improved unit testing and coordinated model-data requirements with platform and subsurface teams.
+• Presented a contract-expansion analysis combining deterministic optimization and Monte Carlo simulation, explaining how demand shortfalls and residual storage value changed the economic comparison.
+
+SOURCE KEY
+PDS — 2026 PDS screens 20260913_164106.jpg and 20260913_164109.jpg; associated working texts p_1, p_1b, and p_2. The screens contain the lead/support distinctions and site names that were placeholders in earlier drafts.
+KO — “KO Feedback Summary - Spencer 2026,” including screens 20260913_164158, 164206, 164212, and 164218; May 3 “KO summary for myself” captures in the PDS archive. The saved document aggregates anonymous reviewer feedback.
+HR — January 11 and September 13, 2026 CareerConnect snapshots; Archive_07_Normalized_Transcription.md.
+Later work — November 2 “Voice 261102_125514.BlueSky_original.txt” (especially 07:31–09:57, 23:49–26:31, and 29:33–36:13) and November 30 “Voice 261130_125822. Ccs100_original.txt” (28:43–30:40 and 36:24–37:03), supplemented by Spencer’s contemporaneous descriptions. The recordings’ text is automated transcription.

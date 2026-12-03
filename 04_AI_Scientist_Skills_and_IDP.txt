@@ -1,0 +1,115 @@
+J. SPENCER MORRIS  |  AI SCIENTIST SKILLS AND INDIVIDUAL DEVELOPMENT PLAN
+CCS100 assignment, June 2025 – November 2026  |  Prepared December 3, 2026
+
+Three different records answer different questions. The Development Planning Toolkit describes experiences a job can provide. Meenakshi’s workbook defines skills and records Spencer’s self-assessment. The annual review and work products show where Spencer actually applied them. The ratings below are the values visible in his workbook on September 13, 2026. Earlier suggested ratings differ in several places. No assessor determination or manager approval was located.
+
+1. THE TARGET JOB ROLE IN THE DEVELOPMENT PLANNING TOOLKIT
+
+The September 2026 toolkit selection was Data Science, Digital & Analytics → Computational & Data Sciences → Artificial Intelligence → Artificial Intelligence Scientist – Associate. It specified the Professional development path and Associate objective. The description calls for solving well-defined problems with minimal supervision, Python proficiency, endorsed tools and practices, and hands-on experience in a specialized AI field.
+
+Associate responsibilities and Spencer’s corresponding evidence:
+
+• Acquire and cleanse data, perform exploratory data analysis (EDA), and engineer features. In CCS he worked with site-specific rates, volumes, access timing, and economic assumptions, and aligned data definitions with the platform team. The clearest examples of exploratory analysis and feature engineering also include spectroscopy, film defects, multispectral images, and physics-informed astronomical features.
+• Train physical, statistical, or machine-learning models against defined metrics. CCS provides direct evidence of operating and enhancing a statistical simulation to evaluate demand coverage and economics. For training and evaluating learned models, the chemical named-entity recognition and image-classification projects provide more direct evidence.
+• Convert business expertise and EDA findings into model inputs. Spencer translated subsurface, land, planning, and commercial assumptions into portfolio scenarios and represented changing site availability over time. The Blue Sky presentation makes this skill observable: he traced different economic conclusions back to the assumed buildout, capacity shortfalls, and residual storage value.
+• Deploy with ML engineers, support sustainment, and document the solution lifecycle. The CCS record shows inherited-code stewardship, unit testing, handover, user training, reusable review charts, and collaboration on Palantir-oriented workflows. Evidence of formal production ML deployment with an ML engineer and full lifecycle documentation remains open.
+• Apply software engineering to well-defined questions. Jackson Dome economics, depreciation changes, fractional-year startup, time-dependent access risk, and unit tests are concrete CCS examples. Git/GitHub and Jira supported the work. His PDS identified faster independent implementation of complex changes as a development goal.
+
+The Associate role lists four “Measured Skills,” each at the proficiency level the role could develop (1). They are Applied Software Engineering for Data, Deep & Reinforcement Learning, Machine Learning, and Mathematical Framing of Business Problems. The corresponding mapped work experiences are Advanced Analytics, ECF - Specialized - Risk Exposure, and Technology Deployment & Integration. These are catalog attributes. For example, STORM is good evidence of mathematical framing and risk exposure. Spencer’s own workbook records only foundational exposure to reinforcement learning.
+
+The toolkit’s Experience Guide for the selected path:
+• Required — Advanced Analytics (any time, either setting); Opportunity Evaluation (any, either); Technology Deployment & Integration (any, in-capability); Technology Program Development (any, in-capability).
+• Priority — Business Transformation (mid, either); Management of Change (any, either).
+• Preferred — MSP, Vendor, Contractor Relationship Management (mid, either); Market Analysis & Insight Generation (mid, either); Identifying, Assessing Adequacy & Monitoring Risk (any, either).
+• Evidence across roles — Portfolio simulation and corridor/contract studies support Advanced Analytics and Opportunity Evaluation. CCS tool sustainment and the prior global LabVantage implementation support Deployment & Integration. The global rollout, power-user network, and instrument-integration partners also provide examples of change and vendor coordination. The records do not establish completion of every experience on this path.
+
+2. MEENAKSHI’S COMPETENCY MAPPING
+
+Workbook visible in the screenshots: AI-SCIENTIST-COMP-SELF-ASSESSMENT_Spencer-Morris.xlsx. Reconstructed from the photographed sheets and Spencer’s saved transcription of the instructions. The editable Excel file itself was not located.
+
+There are eight tabs: INSTRUCTION, AIS COMP-SKILL MAPPING, FUNDAMENTAL SKILLS, TIME-SERIES SKILLS, NLP-GenAI SKILLS, COMPUTER VISION SKILLS, AUTONOMOUS R&P SKILLS, and BAYESIAN SKILLS. The four core specializations are time series, NLP/GenAI, computer vision, and autonomous reasoning and planning. Bayesian skills have their own requirements.
+
+Competency | Role translation | Fundamental skills | Core specialization requirement | Bayesian skills
+COMP 1 · Associate | Individual contributor, learner | L1 | L1 in one field | Optional
+COMP 2 · Advanced | Independent contributor, mentor | L2 | L2 in one field | L1 desirable
+COMP 3 · Expert | Thought leader, instructor | L3 | L3 in one field, L2 in a second, L1 in the other two | L1 required
+COMP 4 · Sr. Expert | Visionary, strategist | L3+ | L4 in one field and L2 in the remaining fields | L2 required
+
+The sheet asks assessors to aggregate the evidence, and requires lower-level competencies before progression. L1 emphasizes using concepts correctly on well-defined problems. L2 adds depth, current literature, and independent problem definition and solution. L3 adds new methods and complex problems. L4 adds early recognition of technical trends and strategic influence. Spencer’s notes from Meenakshi’s overview say that a new method or approach can count as an algorithmic contribution, and that internal peer review, including a patent application, can be relevant. Evidence still needs to address the particular skill.
+
+3. RECORDED SELF-ASSESSMENT
+
+One number describes how much of a specific level’s definition Spencer felt he met at the time: 0 = no skills, 33 = some, 66 = significant, 100 = nearly all (over 90%). A dash means the progress cell was blank. Each number below was read from the photographed workbook. The averages reproduce its “Aggregated skill progress” column and do not determine a competency tier.
+
+Worksheet / skill                                  L1    L2    L3    L4
+FUNDAMENTAL SKILLS
+  Probability and statistics                      100    66     0     0
+  Data query, processing, EDA, feature engineering 100    33     0     0
+  Algorithm                                       100    33     0     0
+  Models                                          100    66     0     0
+  Model assessment                                100    66     0     0
+  Solution development                            100    33     0     0
+  Explainable AI (xAI)                             66     0     0     0
+  Advanced topics                                 100    33     0     0
+  Worksheet average                             95.75 41.25     0     0
+  The L1 rubric for Advanced Topics says “N/A.” Its progress cell shows 100, which is included in the sheet’s average.
+
+TIME-SERIES SKILLS
+  Time-series basics                               66     –     –     –
+  Traditional methods                              33     –     –     –
+  Tree-based methods                               33     –     –     –
+  Neural networks                                   0     –     –     –
+  Linear & additive models                          0     –     –     –
+  Bayesian methods                                  0     –     –     –
+  Worksheet average                                22     –     –     –
+
+NLP-GenAI SKILLS
+  NLP basics                                      100    66     –     –
+  Semantic and knowledge representation            33     0     –     –
+  Traditional methods                             100     0     –     –
+  Neural networks and deep learning               100    66     –     –
+  GenAI                                           100    33     –     –
+  Worksheet average                              86.6    33     –     –
+
+COMPUTER VISION SKILLS
+  Basics                                          100    66     –     –
+  Traditional methods                             100    66     –     –
+  Deep learning methods                           100    33     –     –
+  GenAI                                           100    33     –     –
+  Worksheet average                               100  49.5     –     –
+
+AUTONOMOUS REASONING & PLANNING SKILLS
+  Knowledge representation                         33     –     –     –
+  Agents                                           33     –     –     –
+  Traditional methods                              33     –     –     –
+  Reinforcement learning                           33     –     –     –
+  Worksheet average                                33     –     –     –
+
+BAYESIAN SKILLS
+  Bayesian basics                                  66     –     –     –
+  Random processes                                 33     –     –     –
+  Graphical model                                   0     –     –     –
+  Inference                                         0     –     –     –
+  Worksheet average                             24.75     –     –     –
+
+4. EVIDENCE TO USE IN THE “DESCRIPTION OF YOUR EXPERIENCE” FIELDS
+
+Fundamentals — At work, Spencer framed a storage contract as a comparison of demand coverage and incremental value. He tested how timing and availability assumptions affected the outcome, presented distributions, and explained differences between two models. Before LCS, SQL/Python LabVantage reports and spectroscopy workflows demonstrated data preparation and integration. Graduate projects supply direct evidence of model selection and validation, including train/validation/test splits, precision, recall and F1. The xAI entry mentions familiarity with feature importance and ICE, with more limited PDP experience.
+
+Time series — The Keck Planet Finder project paired calibration/sensor sequences with radial-velocity measurements. The self-assessment describes investigating trends, error and time-dependent data leakage, with additional experience from chemical-plant measurements. In CCS, injection profiles and time-dependent access risk were inputs to simulation. Those projects show experience analyzing time-indexed data. They do not by themselves establish advanced forecasting.
+
+NLP and GenAI — Chemical named-entity recognition provides a BERT fine-tuning and domain-evaluation example. Persona-tailored retrieval-augmented generation (RAG) provides evidence of prompt design and LLM-as-a-judge evaluation. The Homiere capstone deck specifically credits Spencer with GenAI, model development, and the retrieval pipeline. These are primarily graduate projects. LLM-assisted coding in CCS was an application of the tools within software development.
+
+Computer vision — Laboratory microscopy and image analysis established measurement expertise. Graduate computer-vision work added multispectral terrain classification, filtering, feature extraction, and convolutional networks. Film-defect image processing and clustering provide an industrial example. The completed sheet recorded 100 at L1 in all four vision columns, including GenAI. Its L2 experience description for vision GenAI cites a fusion-language/image model for real-estate search.
+
+Autonomous reasoning and Bayesian methods — The workbook describes basic concepts from study, limited hands-on agent development, and experience with Monte Carlo simulation. It records zero at Bayesian L1 for graphical models and inference. Running a Monte Carlo storage model establishes simulation experience. A claim about Bayesian posterior inference or reinforcement learning would require a separate example.
+
+5. IDP DEVELOPMENT PRIORITIES AND WAYS TO DOCUMENT PROGRESS
+The aims below follow Spencer’s PDS and KO feedback. The proposed artifacts are new suggestions for a future IDP discussion.
+
+• Shape the question earlier. Before a study, capture the decision owner, alternative, baseline, uncertain inputs, and what outcome could change the decision. Retain the agreed scope and final decision summary as evidence of independent problem framing.
+• Own a software change through handover. Keep the requirement, implementation, tests, reviewer feedback, and user handoff for one substantial change. Document which components Spencer owned. Example from CCS: adding fractional-year startup behavior or a time-dependent access assumption.
+• Make recommendations easier to use. Pair each key result with its implication and a recommended next action. The Blue Sky presentation supplies a prior example of explaining how a specific assumption changed contract value. A short decision memo and stakeholder feedback would show progress.
+• Build specialist depth with a demonstrable work sample. Computer vision has the highest recorded L1 and L2 worksheet averages among the four core specializations. NLP/GenAI has several named projects and a capstone with explicitly documented personal ownership. For either path, keep an evaluation result, a method comparison, and a reviewed example of explaining or teaching the method.
+
+Source evidence: September 13, 2026 Development Planning Toolkit screenshot 20260913_161147.jpg, Job Role Catalog screenshots 162325/162331, and workbook screenshots 163341 through 163414 in the September screenshot archive. “2026/Skills Assessment (AI Scientist)/skills assessment.txt” preserves Spencer’s transcription and notes from Meenakshi. “skills_b.txt” and older dossier tables contain suggested ratings. The numbers above use the visible entries in Spencer’s workbook. Work examples come from the 2026 PDS, KO summary, September LinkedIn export, November Blue Sky discussion, and the April 2025 Homiere capstone presentation.
