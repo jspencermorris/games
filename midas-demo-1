@@ -1,0 +1,223 @@
+
+00:03
+It started. 
+
+00:52
+Okay, so let's start. This is our demo horseprint too. That ended yesterday. 
+
+01:00
+So I started apologizing so jetting as you probably you all probably know, he's on vacations, so he will be back next year only. And I would try my best to present this meeting, but I am not him, so I don't have all the contexts all the things, so I would share our sprint goal in our upcoming sprint goal. So, but if you have any questions, I am more than happy to try and errone is here as well, so not trust him to help me, so I'll jump straight to the showcases, but guys. 
+
+01:46
+If you have any questions and girls, just let me know. I'll I promise I would try my best to answer them. Okay, so we are going to start within heki, he's going to demonstrate 2 User stories related so in hekeep the floor is yours. 
+
+02:10
+Anyway. 
+
+02:11
+Lisa, I was gonna make a comment, sorry, Enrique, so we have a new face down the call Spencer Morris, so I don't know if it's been announced, but Spencer's going to be taken over for me officially starting in January, so he'll be the new bvm for Midas and other limb system. So welcome Spencer, we've already started talking a couple times this week, so you guys are in good hands, probably in better hands, so it should all be good with that, I'll probably I'll probably blurt in some context, just more for him, as you guys do the demos, but and for Spencer, again, this is to show all the SMEs who show up to the meeting. 
+
+02:57
+And you what's been done in the past two weeks, so that we know the changes that might is so that for one, if by chance it has a bug we know oh, we just edited that there may be a bug but also so that you can work with the users and be the custards and customer. Support for the changes that happen 
+
+03:18
+Thanks everyone nice to meet you. I'm sure we'll be talking more in the future, so looking forward to working with you guys. 
+
+03:29
+And that's part of my time, I guess I always started presenting myself. I'm in hike. I'm from Brazil. 
+
+03:35
+I'm a soft tour developer to minus team, and we'll probably talk more than expected in the upcoming sprint, but moving jumped into the change that I worked in the last sprint. This one is related also related to Natalie, which We are closing Clinton and other facilities, and when we and some tests will be happening in the meanwhile and we need to be able to check these tests after the shutdown of the facilities and with the facilities, some methods maybe could be ended somehow. And we need to be able to check these tests after that, we won't be able to create in this closed facilities in this ended method, but we need to be able to look at them, and here, we already added this into the view backlogs, the analytical services module and the simple result entry, but now we have also here in show test information to correct and information to review here in the method name it will only have the active ones, but if we check this checkbox, we will see also the inactive methods and I can ask 
+
+04:48
+for a search for a given facility where this method exists and also in the facility. So for example, here we have a bunch of facilities, and if I want to look for enacted ones, so they will show up here in this list not only for the testing formation to correct. But to review, as I mentioned here are the active ones, and here inactive ones. 
+
+05:16
+So let me try this. This probably haven't anyone, but let's perform. Yeah, as I expected a city adf. 
+
+05:28
+Let's see if have something. Yes So this is This is the future and the purpose related. Have any questions comments. 
+
+05:43
+Then, bacteria will easily 
+
+05:45
+Thank you and hiki, so now let you say she's our newest developer in the team. So she joined Maybe a month ago I can recall exactly, but it's her second demo, but her first time showcasing so she'll showcase 4 user stories. So it's just upset. 
+
+06:11
+And so let me just a quick comment. So in terms of that facility inactive part of the reason why we're trying to do this as we close Clinton, we need to stop allowing people to submit tests, because we 're not going to be able to run them right? So if we make a facility or a test inactive on the customer side, they can no longer submit. 
+
+06:35
+All right, so that's our way to basically like stop them from submitting new tests. The problem is okay, well, we're stopping new people from submitting, but we still have to put in the results for 40 things that were submitted in the past month. So if we don't show an active facility now we have a problem where well, we stopped them from submitting, but we also stopped them from entering. 
+
+06:54
+A result so on the analytical services side, we could still enter results for inactive facilities or tests, but we still don't allow users to submit so anyway, just some context for why we did this and you know again the customer service provider customers can't do it, but service providers still can enter results. Thanks, Enrique. 
+
+07:34
+Alright. So hello everyone I need to present to you treat stories that I have here, and the first one is this one. It's a book about viewing the test results, especially in this column. 
+
+07:52
+Here you're gonna show it to you. Showing the parents' child relationship Here it's showing an additional data I shouldn't be It shouldn't be displayed. Oh, and I have changed the format as requested. 
+
+08:14
+In the ticket here, which is the minus numbers,/the containers and the that sequence number. I'm gonna show it to you how it's working just a minute because I need to copy here. So So you go here to the search bar, and you include the middle number that you need to see, and we go to Texas. 
+
+08:47
+You know? Click click here to see the tesses. Here we have the new The new parent has With the new format So that's basically it for this ticket. 
+
+09:10
+Any comments on that You know, okay. So I'll proceed to the next one. Online next one is this one, the ability to identify samples designated for ulner use only, so this is a new flag that we need to add to the simple samples form. 
+
+09:38
+I'm gonna show it to you. They go hearing samples And what gleek to register sample? And now we have this new flag here on our us only, and if you check it, it's gonna Cited the true, and then you can include the information and save and register the sample, and the flag also applies to a new templates. 
+
+10:11
+I showed us on this one. 
+
+10:14
+So if you mark a material, as owner use only well that still show up in no, and the inventory checks when you're submitting a blend for other people, or will that be hidden? 
+
+10:26
+We have not gotten that far yet, I've gotten that that's we will be working that this friend you, it will not show it will not be included as part of the inventory if you're not the owner. 
+
+10:35
+Okay, perfect. Thanks for working on 
+
+10:41
+Hey, Eric so that means that it also wouldn't pop-up on the inventory as well yet. 
+
+10:46
+What do you mean pop-up on the inventory? 
+
+10:49
+Is there anything showing? Once we're looking up, say a specific minus number, we'll show up on the inventory side of it. 
+
+10:57
+Yeah, I think Letitia are going to demo that as well. 
+
+11:01
+Yeah, that's the next ticket. 
+
+11:03
+Yeah, we do have that done as well, so I'll let the teacher Democrat. Thank you. 
+
+11:09
+So for on desticate. We need to show the information for the owner. You've only in the And the inventory part of it gonna show it to you here If we go here to locate containers, I click in advanced search and I go to search criteria. 
+
+11:34
+And the column name I can I guess I like the owner use only. And I'm gonna study here to drew, so I can show it how it's Showing up. 
+
+12:10
+Yeah, maybe the search is too broad. I don't know what it' 
+
+12:14
+It's taking developments, not as fast. We have it down 
+
+12:18
+Yeah Yeah, I was testing and it was taking It was taking along Here I'm so now we have this new costume here on our use only, and it's gonna show if It's true or false. And also I have highlighted the Midas number with this purple Background, so You can look at it and just see if it's a ulnar use only I you know, I think that's basically any comments. And you comment on that. 
+
+13:08
+Yeah, I think that's everything. Thank you. 
+
+13:12
+Since you led in terms of Warner's question, when if warner was in the blend, Moth bowl And he were to do that, he put in a kmid impressed search where they show up purple there, Eric. 
+
+13:27
+No, that was no, we tried to keep the scope as tight as we could, because of Aurora and other things. If we need to do something else, we'll probably have to go back to Austin. 
+
+13:39
+Aaron, that's that's perfect for me on my end. I would end up going through the inventory anyway. On the inventory, tap to check the cam ID's so it looks great in my end, really. 
+
+13:52
+Directly from the blend page, you do this for it. Yeah, okay. 
+
+14:03
+I think you live 
+
+14:04
+Yeah, thank you. 
+
+14:06
+Now, Kelsey is going to showcase a bug the a horse when submitting results of a distillation experiment and 3 other requests. 
+
+14:18
+So 
+
+14:22
+Good afternoon, everyone. Let me just share my screen. Okay, I've nowhere and run. 
+
+14:35
+Can see it. 
+
+14:38
+Yes, we are seeing it. 
+
+14:40
+All right, so the first first item, let me just hide this. The 1 the first item is the bug gonna be Australian, you submit any installation result without feeling the net weight, so it was throwing like A Back in this year, not like a validation on the UI more friendly and we start like validate those fields here and if we try to submit that it's missing, we are tagging here that's required. And it's returning exactly a few that's missing for each coach that is missing that feud. 
+
+15:26
+So now is more friendly used to The better you're white and you X. 
+
+15:44
+All right, the second item Is regarding to create like a turgo? When we like checking the installation results, she showed the tests if we have for each cut so now we have ability to turn on and turn off. To track like the test methods for each good that we submitted are going to submit the result. 
+
+16:16
+So In questions, it's All right, Delta chewitins is regarding like most for the managing distillation templates page, the first one / 2 start on the page like with this checkbox, the checkhead, and you are filtering this distillation template, so if we include here we can see that we'll be showing some an active templates, so inactive, one, if we tag here We can show it anymore, we can see it so we can see only actives templates, and if we click to see the inactives. And unchecked the jacket box, which you have this one selected And as if we try to type and select any solution template that you're not having more the option on the drop down, so if we click out, we'll select, like the most Record that we have, because we don't have more this record anymore in the drop down so, but this is unexpected behavior. 
+
+17:45
+Is there any questions? Any If you narrowed up Okay, the other one. It's a simple one as well, so only for the charge type that would not be able to add testing charge cuts. 
+
+18:08
+So if we click Tires, type here you can see the bottom, and it's disabled. The I can't add any method, so if we select another one, we can easily add or manage the The methods here I think that's almost it. I don't know if you guys have any questions. 
+
+18:37
+I know, I don't remember right now, who requested this one, but hope that achieved the expectations on that. 
+
+18:47
+Yeah, look, Josh requested. It looks good. Thanks. 
+
+18:52
+All right. Over to you, lis. 
+
+18:56
+Thank you, Nelson, and last but not least, we have was here. He's going to showcase 2 items from ma. Regarding the workflow migrations for stc to Midas, was it 
+
+19:17
+My afternoon, have you ever So basically basically what we did for this big feature was to enable search by simple description and also display the simple description in a couple modules in a couple places across the application, and today I will showcase the last 2 parts of it, and the first one will be here in our global search. I will just type a name of one of my Samples and nowadays will show the samples corresponding to this that contains this word could be any other word, just type of this one, because I was testing with it. 
+
+20:06
+So here now we can see that we have samples with this word, and also as with this same word here via word, or Any other thing that was continued, this text here, numbers, or whatever And also, we did Brother worked here in doing this reporting, where we are displaying. Now the simple description within our filtering, just displaying this case I mean, filter here. So here we have the simple description. 
+
+20:53
+Which we didn't have before. So that was basically the addition, and this will be Also displayed on Daniel X of 5 here. Just in place. 
+
+21:12
+It's open. There you go. So we have minus number in now. 
+
+21:26
+The simple description Invite you. And that was, that was basically the last true legs for this change. Any questions? 
+
+21:43
+That was it for me today. Thanks back to it. 
+
+21:49
+And that was it, so as I mentioned, I would go through the list of upcoming sprint goals. And we're going to have a release, I guess next Tuesday, right? So this items are going to be prediction any questions. 
+
+22:14
+Okay, so welcome Spencer. We're glad to have you here. I also have sad about her own living, so it's a great partnership, right? 
+
+22:26
+But we still have you around for a while. Alright, so 
+
+22:31
+Yeah, it sounds good. Thank you. It's been working with everyone. 
+
+22:36
+Thank you guys. I'll see you in two weeks. Have a great afternoon by 
+
+22:43
+Bye, bye, bye, bye, excuse bye, bye bye bye. 
+
+22:46
+Thanks, everyone. 
+
