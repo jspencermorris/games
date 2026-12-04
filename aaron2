@@ -1,0 +1,307 @@
+
+07:00
+Hey, how's it going, Eric? 
+
+07:04
+Hey, good, are you good? Good? All right. 
+
+07:13
+I showed me the share of my screen yeah. Okay? So So we do go to Midas, help It takes you to A I get dedicated ID ticket patritis. 
+
+07:41
+Okay, you don't need to put on AI or. 
+
+07:45
+Oh, yeah, sure. Here I could do it Okay, so it was go to Midas, help. 
+
+08:03
+Yep, go too much as help, and I have this thing bookmarked, I have like a Midas holder, so No. 
+
+08:11
+You got all the fun links. 
+
+08:13
+Yeah, and I could. We can go through these, but so I'll put you as a request for just so you can actually, you'll start to get the emails you could see how it works. Okay, so applications minus Prequest, type, it's a bug. 
+
+08:34
+What's SFG card? 
+
+08:37
+So yeah, we can go through that. So Yeah, what's let's go through in the handover, but basically the same card is a it's a it's a computer software that interacts with a scanner, so that smg is sample management group. So when they're walking samples around the building, it allows it tells them where to put the samples and once they've delivered to the right place, it activates the samples which is it's another thing in the manual but basically once the samples activated, it means that the testing facility has the sample and can run the test and that starts the backlog that starts. 
+
+09:18
+It's like it's a count, okay. Before our samples, backlog gets pending, meaning that someone submitted a test. But the test hasn't or the sample hasn't gotten to the facility yet. 
+
+09:33
+Gotcha, yeah, and then minus results. Reporting is what's Mr which you probably saw in the chat? 
+
+09:39
+Yeah, I saw that one. 
+
+09:41
+That's another software platform that Gary Lyons is the expert on that is, basically each analytical method can be mrr, active, and so Mr is basically A A way to enter many results at once. 
+
+10:02
+Okay, I thought it was like a dashboard or visualization tool. 
+
+10:06
+Yeah, so like I mean, if I go here to analytical services, you have simple results entry and then Mr. RR right? So Mr is a separate platform, but if I go to simple results entry. 
+
+10:20
+Whatever I look of a method to each 17. 
+
+10:49
+Okay, so for example D4445, it requires, or they're optional, but there is 7 results. You can enter So I could, I could run the test and I could type in the values, if this is Mr active, then what the operator would do is load an Excel file into Mr. And it would do it seamlessly. 
+
+11:15
+So there was many metro, you can't 
+
+11:16
+That parse, like multiple worksheets with a whole bunch of samples or something. 
+
+11:21
+Yeah, and so Mr. Is like the, you know, enhanced workflow to upload analytical data. And we can get you more information about that but many, many methods use mrr. 
+
+11:34
+I got s***. So going back to the ticket right? So we have minus a bug. 
+
+11:41
+It was in the Admin section so we were trying to add Spencer's sight, and we wanted to have that available for shipping. The feature was work request master data Okay, and so then what we'll do, these could be left blank. Right? 
+
+12:00
+So I have you had to fill out the module, the feature and you just click, click keep clicking through until there's no more options. So the request, how do we be, you know Work requests. Facility? 
+
+12:20
+At new site, not showing up in submission. Anyway, yeah And then you try to be as detailed as possible. Okay, so I added a new site and Now we can go to dead with 
+
+12:50
+In my second, sorry. 
+
+13:02
+Okay, so right, so the the site was Spencer. Carbon met. Then Made a new work request facility, and I'm in And that was Spencers, shipping. 
+
+13:37
+Activated it for types. So being shipping? They do not show up in the work requests submission menu. 
+
+13:53
+The site is not there. All right, so that's basically what happened, right? Do you know SQL? 
+
+14:00
+Yeah, a little bit 
+
+14:02
+Yeah, we'll spend some time. This is something I learned on my own, but has been extremely valuable for me. So one thing I And Eric and John know this, you know, very well, but I learned this because one I could pull data myself, which is awesome. 
+
+14:18
+I could like, make my own reports and stuff. So one of the things I did, you know, let me I'll connect a Dev. Okay. 
+
+14:34
+It's one of the things I did is, like, all right? Well, you know, I go into here and I see Spencer, shipping, I see their requests, I see the site. Why isn't it working? 
+
+14:44
+So when II look through the menus And so you can go through this, but, you know, there's a bunch of work requests. So you'll see here, there's work request type. There's work request facility, right? 
+
+15:01
+So we do Let's look at the facility. So like and you don't have to do this, they will do this, but this is if you want to learn it right, select star from bbo dot where request facility. So let's just check Benter, shipping is there? 
+
+15:21
+It's active so that seemed to work. So then I ran to work, request facility type mapping. And 
+
+15:36
+It's not there. 
+
+15:37
+You know it was there, I'm pretty sure it was not ordered All right, so you were there right Spencer's. Shipping was there that worked right? So it looks like this is working. 
+
+15:55
+Then, I went to okay. Well, there's other thing type sight mapping. All right, well, the site's not there, right? 
+
+16:01
+So type Requires. And then you'll see here. Spencer's. 
+
+16:16
+Spencer, whatever we called it in the ticket, right? Spencer's, carbon Mat is not there, so for some reason, this table is not getting updated. Yes, it's very important. 
+
+16:31
+So the US so the UI Yes The UI here works Right, so Spencer shipping worked, it has this, it knows spensorshiping is part of Spencer carbon Mat, but they didn't map the site to Spencer shipping correctly. Why tell us about So one thing you can do if you wanted to and I can, you don't need to do this, but what you could do is just basically ride. And the ticket. 
+
+17:06
+It looks like It does not get updated. Correct me. Okay, I'm showing you this so that like For one I enjoy it, I like learning this stuff, but you can start to see how it works, right? 
+
+17:22
+So 
+
+17:25
+Yeah, this is great. Actually, I want to be able to dive into this kind of level of detail as well, because, like you're showing this helps you troubleshoot, right? Like, you can figure out exactly what's missing. 
+
+17:37
+Right? So you can see this just math correctly right? This map right sponsorshiping is part of that site, but I guess there's a second layer to map the the type to the site, which didn't work, which is why, when you go to ear to submit a request and you go shipping. 
+
+17:55
+It says all right, shipping. What sites are you at? All right, so you see these 7 sites. 
+
+18:02
+Yeah, and this was this was like when you were talking about you kind of you, kind of restricted the number of sites that they could go to right yeah 
+
+18:12
+Right, and what we made it so that in these views right? And so shipping, we don't want to show every site we only want to sit as uses to ship, but I guess there was a spun where you know, not everything got updated, so the acceptance I just got fixed bug this is low priority because no one's ever tried to do this, I guess in a year. 
+
+18:36
+Emphasis of 4, yeah, 4 is lowest. 
+
+18:39
+4 is lowest, so it was submitted. This is a ServiceNow form, but then it goes into ado, so let me just show you, I have my ado folder here. I get notified for every ticket submitted, so I should be getting an email shortly and this is what I used to track in the The Midas tracker, so Let me just show you. 
+
+19:06
+Like I used to track every single ticket, so you could see them online item like 704, right? This is all the tickets emitted. All right, we started back in Unfelt, or it? 
+
+19:23
+He started back in May. And what we completed, what we didn't complete the description, so I you know, we're not doing this. This is retired, but you can look through, if you want 1 day to see, like all right, well, what were the problems? 
+
+19:36
+What were people working on is broken down by module, who was the sme who would we submit on behalf of anyway. The point is that we were attracting this. I don't do this anymore because Jatin has control of this, we don't. 
+
+19:49
+We don't lose tickets anymore. 
+
+19:51
+And you said, that's the adio. 
+
+19:54
+Yeah, so what I do is I get this email? 
+
+19:59
+I wonder if I'm going to get to the side. I don't see anything. 
+
+20:03
+You will get an email because I put you as a requester, but what you should get As let me just show you here like I see this Lister here, Henry, Eric Aaron Alisa jetton we're gonna want to add, yeah, we're gonna add you with not only the developers, but it's like the core team, okay. I would say if you want to be notified about tickets submitted, you can get added this way you will get an email every time anyone on planet Earth submits a ticket for itis so basically anyone that submits a ticket to go to Midas help you will get notified. 
+
+20:46
+You're gonna get notified now. Because I put you as it was requested for you. Right, so you can see here, this was created for me, and you, so we got to email 
+
+20:55
+I just got it. 
+
+20:57
+But you'll also see this email here where The Four of Us or 5 of us also got it. So we'll get it independent and we'll get you added to that list. You also get the ado link. 
+
+21:09
+I will say for some reason. I don't know why sometimes you get an email about it. Sometimes you don't. 
+
+21:15
+Like you'll see here like has Ada link. It makes it easy. I'll get you some links here, but if you don't get it, you can just go right to this. 
+
+21:25
+Ad O board, which is dedicated for Midas. 
+
+21:29
+And I don't say the idio, like 
+
+21:31
+Yeah, so it may I may be getting those, because I'm on those other list emails, so I'll get you all these links and we'll get I'll ask Alisa to get you on the emails, but if you go to this work item she'll see it should be right at the top right, so here is the, you know, the incident number from snow ServiceNow, but you have the ado number and I found using ado numbers to track everything is helpful. So here is, here's your here's your ticket, right? So 
+
+22:00
+You is another link to me so I can see if I have access. 
+
+22:04
+Yeah, so it's just I put it in, I put it in the normal zone. So it 
+
+22:15
+I can't disappear next Let's see. 
+
+22:29
+Cool, I've got access. 
+
+22:31
+Okay. So if you click on work items on the left, I think you should see your ticket at the top there. Should they incident number number number number minus work request facility at news site, not showing up? 
+
+22:47
+See that 
+
+22:48
+No, I don't see that. 
+
+22:49
+We're doing a spirit. 
+
+23:03
+Work items. Okay, so maybe see where's this feature? 
+
+23:11
+I think you're 
+
+23:14
+Okay, so click click on boards on the left over here. 
+
+23:17
+Boards, okay. 
+
+23:19
+And then Oh, you're in the lab, and it's teeth. I go back to work items. So you click on So you click on. 
+
+23:38
+Yeah, well, so what I have is, I don't know, I guess I don't know if my views were saved. Or 
+
+23:58
+Stuart says product, there. Can you click on that? In the letter, yeah. 
+
+24:05
+Can you delete that? Okay, there it is. It's the second one now. 
+
+24:12
+Uh yeah. So someone sometimes yeah, okay I don't know if it had just saved the last time you were in this, but so there's your ticket, got it. 
+
+24:25
+Can you also send me the Excel spreadsheet? I know we're not using that anymore because we're using ado, but just for historical context could be useful. 
+
+24:36
+Yeah, sure, so I have it on. See if this works. Centered in the airline 
+
+25:01
+Let's see. I am cool. Is this your mind or something? 
+
+25:11
+Yeah, but we retired jazz, gonna get it actually on like the Midas official like azerbai, so it'll be retired somewhere else besides my site, but It this is going to be static. It won't be updated again and you can see like this tab is a if you go to the other view of it says. Tracker pivot, I mean, this is kind of like a consolidated view of the quarters or the pies and pies, yeah And you could just, you know, see what The at least the titles and if you want to click on stuff, but anyway, yeah, this is this was trying to like make it transparent to the business of what was getting done. 
+
+25:51
+What wasn't getting done? How many people looked at it? I really don't know, but no one could complain that they couldn't find out. 
+
+25:57
+It was like go too minus tracker if you wanted to see your ticket would have been on there. 
+
+26:04
+Awesome, one more thing. Can you that sequel database? I want to see if I can get access to that too. 
+
+26:11
+Is that on snowflake, or is it just a sequel database? 
+
+26:15
+So it is on snowflake, but I have direct access to sequel. Japan's a group owner so jazz in And yeah, I could email him and ask him to get you access to SQL, though, I think it's just like an idiot, it's an entitlement group so and I could work through that, so I'll get you on you want to get on the emails, the snow emails, yeah. And I'll get you access to SQL, the biggest sense of time also maybe set up an hour, and I can try to I would learn Midas, first. 
+
+26:50
+And then once you learn -, the tables will make more sense, but it's been super powerful like if I could share my screen for a second like I have this. Because, you know, I'm also like I'm a supervisor I'm in like I'm part of Clinton, we're closing the site so like These are all the queries. I run like. 
+
+27:16
+This was my document how to get access, and I'll send you this, but I do all these queries not every day, but like, you know, these are things you can make reports that you can't generate Midas. 
+
+27:34
+Because you're putting the data data directly, and these are things people have asked for. 
+
+27:39
+Yeah, exactly. So, for example, like We're trying to shut down, blending and Clinton, so I'll run this report. I'm Let me disconnect, real quick and go to the rail database. 
+
+28:04
+So this is all of the blends that are needed in Clinton and B.Tech, because we're trying to we're trying to shut down Clinton and transfer to B.Tech so-and-so what this table does is it's the same thing that you would see here so if I wanted to go to blends, prepare a batch. All active batches like this is a blend of research blend plan. I can click on it. 
+
+28:26
+I can work on it. I can see the components I can see the amounts right. So if I had to do this for every blend, it would take me a lot of time, so I've compiled them. 
+
+28:35
+So this is a view of every blend requested, and I could pivot it to say, like, all right, well, how much material do we need in Clinton like, so I could sum it by chemid? Or I could, you know, I've converted everything to gallon. So again, this is just to show you, this could be very very, very powerful for you, it could be powerful for others. 
+
+28:54
+I know they want to give a lot of people access, but as bvm, you'll certainly be entitled to have access, and we can go through this, but, you know, you can do queries as to, when a sample was changed or how many containers are on-site or we're troubleshooting, why does inspencer's shipping show up? 
+
+29:13
+All right, so this is super powerful. Cool well, thanks a lot. We'll talk again later. Picture by 
+
