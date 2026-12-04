@@ -1,0 +1,325 @@
+
+00:11
+Hey, yassania, hey, Spencer, how are you? God doing okay, how are you? Okay. 
+
+00:22
+Just okay, everything is sometimes zube I think again, yes, sure, I'm glad it reminds me every single. Yeah, so just wanted to chat with you about the meeting you had yesterday with you said Connie Chen Wright. And like, what happened in that meeting I talked with. 
+
+00:56
+Austin. Do you know Austin? Yes, Austin holol, and he was he was saying that he talked with I think Evan right before that meeting. 
+
+01:17
+Yesterday I asked Evan to Turn on the Zoom AI. But I looked forwarded to me, but I don't know if he actually did that. And so I'm meeting with Evan later today. 
+
+01:32
+So I yeah, I just wanted to touch touch base with you, and try to figure out what's going on with this stuff. 
+
+01:41
+So that there was something that concerned me about that meeting actually It seems like they want to use that bandage as a temporary repository. Well, they get simple manager. Finished. 
+
+02:01
+So I'm not sure if I mean, if we have If it's just a couple of activities that need to be added, okay, but if they want to hold work area and Flows added for temporary use. I'm not sure that's the best use of our time. But. 
+
+02:23
+You know, I guess if it's a super important project maybe allowed, but it definitely to me seemed like regretted work. The one guy that works at the pilot plant. His name is here. 
+
+02:39
+Let me look at my list. He's not on his name, is Caleb? I believe She was the one that was very You're vocal about their using Several managers and they wanted to use that In the other individuals said that getting sample manager by Porter was not. 
+
+03:11
+Not possible, but and that's why Try to use lab bandage as a quick Contemporary solution. But then, you know, on further discussion, they asked me about our plans here and stuff, and I was like, well, I think Our pilot plans do not use that bandage. Caleb bridged out to The name was Larry, and that person told them that they do So there may be a way for them to To use sample manager the same way that the B.Tech plants are using it. 
+
+04:00
+So they were Discussions on that So they may not even need to do the temporary lab advantage thing I mean, they didn't say temporary, but to me, that's that's what it sounded like, like it was like a until sample manager was set up. So 
+
+04:21
+So I just want to make sure I understand so it sounds like my understanding is that The cmv people want to have a need for storing, basically manufacturing data. The test data. That's okay. 
+
+04:41
+It's both 
+
+04:43
+But I told them for process data that manage is not used for that. For test data is what lab manage is used for and They want to use simple manager for that. 
+
+04:59
+Do they want to use sample manager for both the process and the test data? Is that 
+
+05:04
+Is that sort of that's what it? That's what it seemed like to me, from what Caleb's comments were. That they just want to use sample manager for everything because they use seek. 
+
+05:19
+What is that? 
+
+05:22
+From what I From what? Sydney, I believe her name, is Sydney, shared on her screen. It's They can Visualize, like she had like a chart, she had several graphs, they can work with their data, along with process data, they can do overlays, it's really nice, actually. 
+
+05:53
+So it's That's how they use it. So I When they displayed that, I told them, I managed, we don't In that vanish that they can get pulled data from Matt And met, who has, you know, sub capabilities, but I don't know about processed data in, you know, methub, pulling process data or anything like that that I have no knowledge. So they were gonna have some chats. 
+
+06:33
+About their, you know, which Pat I'm going to take I actually prefer for them to go with sample manager. If that's what they I end up using anyway. Because that would be a lot of regretted work for us. 
+
+06:52
+The whole area and then they're just going to abandon it. As soon as a sample manager comes online for them. 
+
+07:00
+And when you say area, you mean A location or a work area 
+
+07:07
+That both because it would be It would be a whole sight, right? We'd have to set up the The copskinsville site with The work area. But likely it would be one work area, it seems like but I don't know, and whatever activities comes with that. 
+
+07:32
+Okay, so just to recap. 
+
+07:36
+And another and another thing, just before I forget, I don't I would assume. Parsons, because they were, you know, pulling data, not attach. So that would be another You know more work to do with that. 
+
+08:02
+So So it sounds like they have a need, they have this new sight Hopkinsville, and they're producing both process and test data and Ultimately, they want to connect this to sample manager in large part so that they can utilize seek, but they won't be able, they were thinking they wouldn't be able to do that until next year, and so they essentially wanted to use lab damage as a stopgap to store both the process and test. Data before they migrate over to sample manager, but somebody mentioned that there is As a sample manager instance used at the B.Tech pilot plants that may be adaptable for their uses, and so they wanted to look into that before pursuing love vantage. 
+
+09:04
+Is that kind of it? 
+
+09:07
+The only correction would be that they're looking for the advantage for test data, not processed data. Oh, so for process data, I'm not sure where Laura, in the meantime. 
+
+09:23
+I said. 
+
+09:24
+We're just asking about test data 
+
+09:29
+So they just want test data in lab marriage, but is that temporary, or is that 
+
+09:36
+Guess well? From the meetings we had before and previous conversations that was not mentioned until Caleb. He was surprised that that manager was even in consideration because they were expecting to use sample manager. 
+
+09:57
+And then it was explained that lap manage would be, they thought lab bandage would be like for Kind of a temporary Solution? Because they wanted to get things up and running, I think by January And sample manager would not be ready for them, but But they realize that there may be a possible Solution by working with the ptex sample manager Users at the B.Tech pilot plant, it's, of course it's used For polymers here, right? But They may be able to work something with them, is what they The final, you know, conversation was that I explained to them, she actually showed them how the enter they Players and register batches. 
+
+11:08
+For test data. 
+
+11:13
+Pony showed them that. It was system. 
+
+11:18
+She showed her screen and showed them like a quick Bat registration type. Activity. 
+
+11:27
+So Connie is already using lab advantage for polymerms 
+
+11:33
+No, she uses it for cmv. Connie is their contact here at B.Tech. She's the one that I've created activities for already. 
+
+11:42
+Of course. Cnb uses some established activities too. It's not all Testing specific for CMB. 
+
+11:50
+They use other methods that are already established. That's what my understanding was from the comments. 
+
+12:00
+So what exactly are they asking for lap vitage to do? Just get more testing activities. And then the sample manager doesn't work out for process data, get special process or manufacturing related activities to I guess. 
+
+12:19
+First at first, that's what the ask was, but once we told them that there is no process data like It's in the vanish. Actually, the previous meeting, they said they were using something else. I believe it was like historian or something. 
+
+12:40
+Something else that we're looking at for process data that we're already looking at something different. They wanted to look at Lebanon, just for testing. 
+
+12:51
+So But they're already using land image for test 
+
+12:58
+CMB, people not hopskins, so 
+
+13:05
+I see. So That's the issue. It's a brand new location brand new site. 
+
+13:13
+Yes And Couldn't 
+
+13:20
+But my, if they did so, here's my question, are they doing the same tests like, would it just be lifted? Shift replication, the same tests 
+
+13:31
+I don't know. What I don't know from, they didn't, they didn't share. We didn't get that far into the discussion, because when they found out that btich has an instance of sample manager, they thought maybe that might be the way to go, so we didn't get into more details for that vantage. 
+
+13:54
+I don't see 
+
+13:55
+Because that would be the preferred method, right? Since that's what they're going to use. Anyway. 
+
+14:06
+So who is going to Like, what were the follow-ups of that? 
+
+14:17
+It was going to there was some notes on the call. And I'll say that. I follow-up on it like said, Caleb was gonna talk to someone said. 
+
+14:33
+I believe it was set in Caleb that we're gonna talk offline, and they were gonna talk about the requirements and for sample manager. I talked to the B.Tech individuals to see It was something that could be done. Simple manager, you know, rather in their timeline, you know, by their deadline. 
+
+14:57
+Did they say what their deadline was? 
+
+15:00
+There's a startup in January that They kept mentioning January, okay? 
+
+15:09
+Oh, my gosh, when an off time to start up anything. 
+
+15:14
+Yeah, it's the worst I mean. Everyone's out the last 23 weeks of the year, so I'm hoping it would be like mid to late January for their sake for either. 
+
+15:34
+Okay. So what? Can I do to help? 
+
+15:41
+I mean, I told you I have a meeting set up with Evan. Later today and I'm just I mean it's mostly just to like introduce, like for introductions. Sorry, I can. 
+
+16:03
+I can also talk to him about this stuff if it helps. 
+
+16:08
+I mean, you can get get his take on. What was what occurred in the meeting? Because I message him and I was like, I thought, this was exactly what we were not supposed to be doing, you know, adding new areas. 
+
+16:22
+And A new venture Austin said that it was okay, so I That's why I really can't wait for governance to be in place because there's a lot of picking and choosing who gets, you know what, we push forward and what we push back on. It'll be nice to have something I guess that it'll It'd be nice to have you involved too, because now you're looking to be the contact right for all of this stuff. 
+
+16:58
+Yeah, I guess I mean, I really don't know what I'm doing, I'm just trying to learn what is even happening. And this was the first thing I heard about. So 
+
+17:09
+So question for you. We want me to forward you the proximal meetings. Notices, or do you just want to set app some time with Laurent on your Is there as a meeting that I have with Laurent that it's just he and I 
+
+17:34
+Let me ask you, let's, let's think about this. What do you think would be most useful? Because I can also I can. 
+
+17:44
+I can If the goal is to kind of Steer him in a way that Helps as much as possible. Then I can either set a separate meeting with him or I can set the same meeting. I love It might be better to have this to be the same meeting, because that way you and I can stay like a unified force and even can't kind of pick us off and take us into random directions, individually. 
+
+18:30
+That's what I was thinking. That's why that's why I was thinking on, but he's out Thursday. 
+
+18:38
+I mean, it's over the meeting for Friday. 
+
+18:43
+Yeah, that would be good. Yeah, for us 3 to chat and see how because I really need to kind of I mean, if since I'm not, I'm trying to figure out how How to do this because he goes off on so many tangents, and it's confusing the users and I'm not getting anything of what I need to Create activities, and he keeps asking me, what's the process, the progress on master dat? I've perceived anything because people are confused. 
+
+19:21
+So in, I've explained this to him also before, and I know he didn't like it, but I don't only work for proxima. I'm sitting up, you know, and Honestly, I don't think anybody realizes all the stuff Do you that that it just takes so much time and they expect everything now? I mean, what we've had this conversation before? 
+
+19:50
+But It's, it's just with proximate, it's so much harder, because at least with the cmv things now. Even though art keeps interjecting, you know, he just keeps putting himself in the middle of things. I kind of work around him. 
+
+20:11
+Now I have that. Since I've put it out there with John that hey, in order to get things done I need to work around him. I can do that. 
+
+20:22
+Although he keeps, you know, putting his 2 scents in and trying to oh, I'll test this, I'll do that. It's like, you know, he just stops my work. But anyway. 
+
+20:35
+Lauren. I've been able to do that. 
+
+20:40
+Yeah, I He's a very energetic person. So That's the issue there. 
+
+20:52
+Maybe maybe if if Well, you are the lead now. So maybe, if he She kind of leans on you more for The master data type work you and I can get it from the people who or even if I'm able to get it, and you just kind of keep The run, you know, entertainment. I don't know. 
+
+21:18
+I don't even know how to say it. Like 
+
+21:22
+Yeah 
+
+21:23
+It would be great. 
+
+21:32
+I want to help help with that, and I want to help you constraint, and So I have like this. I'll set up a meeting for Friday. You think 30 minutes is sufficient? 
+
+21:48
+We're probably not because he, you know how he likes to go into tangent, and share those spreadsheets that he creates. 
+
+21:55
+Yeah, but I also want to not attempt. 
+
+21:59
+Hit him, do that. 
+
+22:02
+Having like A 
+
+22:03
+A concise, okay, let's try it. Yeah, and see how far we get, yeah, that's fine. It's okay a quick question for the global power user stuff. 
+
+22:16
+Are you gonna be The lead for that or do I still keep holding the meetings and doing all that, you know. 
+
+22:26
+I don't know what when are those very weekly? 
+
+22:34
+One next week, Thursday morning. Okay. I don't know how because I mean I don't I don't know how my role is changing. 
+
+22:46
+You know what I mean like? 
+
+22:48
+I don't either. My Feeling is for now, don't let's not change it without knowing what we're changing it into okay. That's actually let's have a separate meeting to discuss that specifically. 
+
+23:17
+We should figure I've gotten helped to. 
+
+23:23
+Okay, yeah, sounds good. 
+
+23:25
+Okay, so I'll set something up for that, and then I guess I'll set something up on Friday with levron, and then honestly I feel like we should probably touch pace before we meet Lara to strategize a little bit. 
+
+23:42
+Yeah, we can meet like we're right before or the morning of a meeting game okay. 
+
+23:49
+It sounds good. 
+
+23:53
+Anything else about the cnb, stuff? 
+
+23:56
+I guess not. I I guess I just it's more confusing to me than proxima. Because First of all, it's, I mean, both of them are like just new business lines, and I don't You know, what's going on? 
+
+24:16
+It sounds like it's a completely sight. So yeah, I don't have any specific questions right now. I still just don't really understand what's going on. 
+
+24:31
+Because I Yeah, I with with CMB what I What's happening? That is confusing? They call CMB. 
+
+24:47
+They're calling CMB, different. I guess it is one big CMB umbrella. But there's different. 
+
+24:55
+I guess in advantage terms different sites and work areas. So Beta cast cmv. This new one. 
+
+25:08
+We'll call it, you know, Hopkinsville, site and Believe that the other tech centers may have cmv, like stc. Or you know, some of these other sites may have something some kind of testing. Also, they're involved. 
+
+25:29
+And a lot of the activities that are going on with that are in development. Because In an intake form for them It turned out that their workflow has changed, so Some of the items in the in the intake former no longer needed So We've not met on that, but Not again, because what you know what, this this is probably would take Sometimes we explain everything that has happened with this with cmv. I don't know if you would, uh We have 1 minute. 
+
+26:17
+I don't know if you have time after. 
+
+26:19
+Yeah, I do have another meeting. 
+
+26:22
+Yeah, because it's been, it's Yes, it's it is very confusing, and there are many like offshoots, I guess many aspects to it so yeah it takes a bit 
+
+26:38
+Yeah, I expect it well but okay, yesenia. Well, thanks thanks for the information. I'll set up those meetings and we'll just 
+
