@@ -1,0 +1,463 @@
+
+00:14
+Hey, Adam. Hey, do you mind if I turn the Zoom AI thing on? I'm testing it out. 
+
+00:35
+Yeah, I've not used it in the past. But 
+
+00:39
+Pretty hand. 
+
+00:40
+Yeah 
+
+00:41
+Yeah, I'm thrilled real handy. When you have meetings, especially that have Action items and stuff because it's pretty good about picking those out, and then I think you can actually build checklists inside of zoom Pretty well. You know, kind of keep track of action items after meetings which is pretty nice and but when it sits to summary, it's cool to send a summary out after the meeting. 
+
+01:03
+And it kind of says, well, Evan will do such-and-such, and you'll send you and we'll do such. And such spits, or we'll do such-and-such just pretty handy, so I've been impressed with it. It's been, it's been there for a while. 
+
+01:15
+But it's definitely improved greatly over the last few months. You stuff. 
+
+01:20
+Yeah, that's what people have told me, I did try it out when I think it first came out, and I'll be honest, it was it was just wrong. The referees were wrong. It was like misattributing things to people. 
+
+01:34
+And so I kind of just didn't try. And then more recently, people have been telling me, oh, it's actually pretty good now, so we'll see So yeah, hey, thanks for joining. I just wanted to meet with you and kind of introduce each other and yeah, just have a start a dialogue between us. 
+
+02:00
+I must have well, I'm glad you reached out Wyoming you know, my name been with the company, I guess we'll as we turn the corner this year in January. I guess if you count my one contract here. I've been with the company about 15 years I've just recently relocated here to Houston, last March, I'm a native west Texan, well, I was actually born into Mexico, but I lived almost my entire life in Midland Texas. 
+
+02:26
+So I've lived in the permian, the whole time there started out with xco energy just right after the acquisition by ExxonMobil. Was in desktop, it I moved under the skater team and then into uncon it where I was a business analyst, focusing mostly around maintenance and greenhouse gas tracking and Did that for a few years? And then my last position prior to this, when I was on project series with the pioneer energy, it integration as a track lead, and then I've been in this position since March. 
+
+02:57
+So being in research is a bit different since I'm so used to being more on the on. The unconside of you know, old food production, so it's definitely been a lot to learn as far as you know, all of our different labs and kind of the downstream side of things. So But I am currently product owner over lab, manage lab wire lab site. 
+
+03:20
+I know with all the changes, and you probably have heard some of them. There's going to be a restack in my org. Jotten bought, who is going to be on vacation, he goes and visits his family in India every year so he's gone pretty much all in December. 
+
+03:36
+Johnny will be taking over all of the limb systems that are under Austin as manager. So he'll be over lab, wear lab, manage and Midas. He's currently over Midas, now with lab wear, we're already working to retire that Kind of a pre Aurora Lowe hanging fruit item. 
+
+04:02
+But it's already kind of half retired. Now we're moving the chemical inventory management out of it already it was already it was it was really so bad that the she team really just needed to reconcile things, so they just went ahead, moved it over into my Das. Working on the sample management part, but we're looking to retire that probably sometime in Q1 27, but yeah, lab wear will move over to John and I'll still maintain control over lab site. 
+
+04:25
+And then I'll take Uber a lot of the stuff that Greg Housman's Uber or was Uber prior chance retirement, so a lot of the biopia products and all the other myriad of shadow, it kind of items that were Uber there kind of in glow, divigital and informatics team and all that, so it'd be a whole new team Quentin's going to be my architect quentin stone, and then we'll have some nsps onboard it to kind of help with the support there on top of the current existing informatics team, supporting lab bandage with the make and take form and faa. 
+
+04:58
+So that's kind of what I'm at right now, and where I'm at, but how about you? 
+
+05:05
+Before I get to me because you said a lot of really interesting things. So, for example, what is msp? What is that 
+
+05:13
+Edit service provider, okay, so we're currently right now like for lab manage, we have emphasis I have 8 or 9. Let's remember emphasis, 2 full stack developers and then the restaurant analyst and then I have one kind of system Admin. Only the system Admin billfred actually is here in Houston, the rest of with the exception of one of them that's in Brazil. 
+
+05:43
+The rest of them are in India. They do kind of work, a middle shift where they're normally online till about 10 AM or so. So most of my interactions and meetings and stuff dealing with lab managed stuff happens kind of in the morning which kind of works out for everybody, because, you know, we've got the the rdcc lab in India, the etc lab there in Brussels, and then the ftc lab in Shanghai, so everybody's kind of online in the morning, so welcome bulk of my times in the mornings in meetings, and then the afternoons just playing catch up with other things so but yeah, yeah, msp. 
+
+06:25
+So yeah, and then yeah, with the other products, I believe it's tech Mahindra, but I don't know I don't know if you've heard of apps 2.0, but apps 2.0 is kind of an ExxonMobil initiative to push to not use so many different managed service providers, but to kind of funnel into one, so I'm not sure how that's going to affect lab manage. In the future if we're going to have to switch over to whoever they've decided to pick apparently ethos isn't going to be who they pick, which is kind of unfortunate, because all the people that work with me now on, my advantage are pretty familiar with it. 
+
+07:05
+And in that kind of goes hand in hand with probably 2 of my main analysts from lavenge, including the team lead, are leaving emphasis too, so they can have time Santos Mishra is the team lead there at Infosys. And then Anna Paul she's, she's probably the next best analyst on the team. Yeah, she she's really kind of one of the few that like Santos trusts to kind of work independently of him and him not have to really kind of check her work, so supposedly if osis has already got some backfill candidates identified and they usually allow for quite a bit of time. 
+
+07:47
+Of knowledge transfer, but I've heard you're somewhat familiar with lab bandage, at least from an end user perspective, and so and I'm not so like I could open it and I know where the request item page is. But I know that's where most of the action's at, but as far as like, you know, really how it's leveraged and stuff, I haven't really been around long enough to kind of understand the entire business process of it all, unfortunately, and then now getting moved to a different position before. 
+
+08:19
+You've gotten that established so sort of unfortunate, but yeah, definitely going to lose the wealth of knowledge of the people that are familiar with configurating the back end of it. The developers tend to work with our informatics teams, so like howpeci and all of those guys on the faa. File attachment. 
+
+08:41
+And the Make it take form so they kind of work in between them and so they do all of the Java coding on the back end and they'll match that up with whatever the informatics team builds out or the the intake form itself and the bio attachment Program. 
+
+09:01
+Why say? Wow, yeah, that is really interesting. It seems like a lot of expertise might be going away somewhat of that time interesting, and then, as far as me, I do have some background with lab advantage, I helped it kind of designed and rolled out the original product which, as you know, is like customized and highly highly configured, which has always been a problem. 
+
+09:32
+Yes, I'm not a fan of that, and I was working towards hopefully getting away from that. 
+
+09:40
+Yep. 
+
+09:41
+Certainly, yeah, and I think with project Aurora, maybe that becomes a reality, you know, I've already been in discussions with the vendor on a SaaS readiness. You know, Software as a Service readiness, kind of analysis, and they were going to kind of look under the hood and try to give us a comparison of where we're at Vs out of the box from what I understand there's a lot of things that are out of the box now that are native. That are native, that we've customized that are now native to lab manage, so there may be a lot of customizations, we can do away with. 
+
+10:18
+Project Aurora, we're looking more at configuration Vs customization state of mind. I don't know, you know, and of course that also is pinning the decision of what lib system they decide to go with. 
+
+10:32
+Any idea when they're going to decide that 
+
+10:34
+I keep hearing first of the year you know, January February, I do hear a lot of bandage, just one of the candidates. And then there's some kind of Edison, something whether that's some kind of startup company that wowed everybody, but I know, if you talk to Austin, he's like, yeah, I mean, it's all it's wow, and pretty, but it's also kind of a lot of you know. Fluff and all that stuff too, you know, kind of a lot of AI generated stuff so but apparently it looked really good and all that, but then you know, when going to the startup you run the risk of startups, you know, failing or getting bought out lab, wear or lab managers themselves. 
+
+11:14
+So I don't know, I don't really have a dog in that fight. I do know that I think as a product I think lab damage is actually pretty good. I think what really hinders. 
+
+11:26
+It is a lot of the customizations, we've done to it, and a lot of the performance issues that and that's been kind of our mainline of focus. I've kind of in our power user meeting a few weeks ago, let a lot of the power users globally know that like I'm pretty much, you know, clamping down on enhanced bit for questions. I know Austin, my supervisor is pretty much saying 0 enhancements, come about February, but I'm pretty much implementing that now. 
+
+11:57
+It's not being well taken, but that's okay. It is what it is, but yeah, there's been a lot of big initiatives that have been rolled out in lab, manage this year. The what do they call it, they call it slo. 
+
+12:09
+And I don't even know what slo stands for but I know it has to do with strategic customer It has something to do with the cads, and some kind of you know, like strategic and emerging customers that come in. With that in some any way we built that into lab manage. And then also we've added all of the gyms, Jade streams, ids and accounting information to lab vantage, which is a huge endeavor and we're kind of revamping some of how that's mapped within lab vantage. 
+
+12:37
+Right now, because we've had a couple of issues with it and then the slo stuff, they've come back and wanted to revert something that's been reverted in the past, and I pretty much told them I'm not going to do it, but, you know, we did 2 months, and we accepted its testing, and you know, we've reverted things in the past, and then we have somebody else come to usinia and be like, hey, why is this way, you know, and we even had that, you know, based off of like earlier design documents that people like agreed with, and then they revised the design document for it got to us and they're like, hey, and I thought we agreed on this and that. 
+
+13:12
+And so it's been deployed into production a couple of months now, and I'm going to be pretty heavy-handed on whether or not I'm going to allow any more changes. So that or not along with really any other enhancements, I'm pretty much challenging the business now that like, I'm not saying a 100% no, but you're gonna have to really demonstrate some significant business value, and then I'll take that decision to the next level, which would be, you know, to like my boss on that? Because it's we're just, you know, I mean, if we're talking about adding a drop down or you know, a field here and there that might be one thing, but anything else that's going to take? 
+
+13:52
+Longer than a couple of sprint or a sprint to develop or something like that, it's gonna It's pretty much going to be a no and considering us losing some of our chief. Application support people. It's probably a good time to do that anyway, and so yeah, we'll see how that goes. 
+
+14:13
+I think the etc. Folks are pretty okay with that, it's not as accepted at brdtc, then st C as well, they kind of want to try to reinvent the wheel quite a bit. So So like Bambi did. 
+
+14:34
+It's pretty calm, actually, and that probably has a lot to do with, you know, yassinia being on the ground there too, and she's her and I are pretty much in alignment, you know, on this direction that we really need to spend time refining the performance of lab vanish. And refining any other issues and not, you know, building some kind of new gizmo, in it, that, quite frankly, might be just something that somebody's doing for their pediatrics. So 
+
+15:03
+The variously, actually, yeah. 
+
+15:05
+I kind of I kind of hate to throw that out there, but I know people do it and so, but yeah, I'm just trying to, and my my line in the sand is you know, this could end up being regretted work in a couple of months, so I just think we need to, we need to sit. And wait now, you know, come turn to the turn off the first-quarter in 27, if you know we hear some other decisions and all that we might revisit that, but yeah, right now right now, really, I'm just working on base support, you know, any kind of break fixes boat fixes, and a lot of this. 
+
+15:36
+Refinement, right now, as far as the team right now, is digging real deep in all of the Like, you know, when you go to the request item page, like when it first opens app like what that query is, when it first opens things app, we found some pages that are, you know, basically querying a 100 items, but it's only displaying 20 items and trying to understand why it's, you know, and if those are are related to any other code or any other thing, it's needed. And all that because we have everybody opening requests on pages all the time, and it's, it's running the query, this giant query all the time that doesn't mean to be, you know, it definitely can slow some things down. 
+
+16:16
+So I think we make some pretty good progress on that. We're fixing our runner report. Kind of the query times for all of the billfred, are kind of our sisadman, we have a tool called datadog, where he can Basically see all the queries that have been run and kind of given average time and we already have a baseline set from earlier this year, probably about 2 to 3 months ago, so hopefully we'll see some progress on the work we've already done, you know, indexed, done some indexing and query tuning. 
+
+16:52
+So we're kind of going from there, and now, we're teams kind of real, deep into Through every table and all that, and then we're gonna Say about changing some of that up in our what we call our lts environment. So we can make sure we're not going to break anything. And but R lts environment, it's basically just long-term storage. 
+
+17:16
+So all that stands for it's kind of separate from our regular pipeline. So our regular pipeline we have Dev acceptance of production. It's kind of a separate one, so we can continue to make, you know, development changes and keep our regular software development cycle going and work on this other thing and kind of test some stuff out and make sure we're not going to break anything when we start basically deleting stuff. 
+
+17:42
+I know we're leaving a lot of that of the box stuff there because it's supposed to be there. But yeah, we're just trying to roll back years of stuff that may or may not have needed to be changed. So yeah 
+
+17:54
+So you said a couple questions, you said you're going to take over Greg's items, so I guess that's did you say that? Good, Sarah. Okay, just make it sure. 
+
+18:07
+So what is that portfolio look like F aa make it take forms this pro? What is it exactly 
+
+18:15
+Certainly faa, make intake, all of the biobiate products, so cispro kimrich, the Yale Inn, any of the biodia items I could, probably I could shoot you, probably a more comprehensive list I could get with Quentin there was a lot of other thing that may stay with certain people. That maybe Greg helped with, sometimes, you know, like, I think there's some sink reports, and so I don't believe we're taking on supporting any kind of seek reporting or anything like that, certainly it could be there to help, you know, from a data perspective. 
+
+18:57
+Because we knew how people we can leverage on in our group for certain activities, but I can definitely get you a list there, and I think your counterpart in that space is going to be my connoly, if I'm not mistaken, I think, I don't know, I just kind of got the updated. A list of folks today. So but I think Michael's the one that's going to be kind of that. 
+
+19:24
+But anyways, we're going to be the glop team, which is a global lab operations and products. Anyway, I didn't come up with the name, but it's funny and it kind of sucks. A lot. 
+
+19:36
+I like 
+
+19:39
+Hey, I don't know if you've talked to Matthew Denton or not, but Matt, I don't. 
+
+19:42
+And I don't know who that is. 
+
+19:44
+Yeah, he's so he's a program manager, so we got Austin, he's a product manager, he's my boss, and then Matt's our research, it program manager, so he's kind of on the delivery side, so you know, you know, Austin, and I were on the it delivery side. He's more on the on the customer delivery side, so actually all the contractors that I leverage report up to map, and he's kind of there to just make sure that we're doing what we need to do to keep the customers happy. So 
+
+20:15
+So lab where you already or you're really close to retiring, it are people now remind me, how is that being used was it being used as a limb or was it just being used for sample registry that kind of stuff, and was it also only being used at the campus and it's used different how they have they migrated over to a different system, or 
+
+20:38
+So with lab wear, only the chemical inventory stuff is being migrated currently, so that that's being handled, you know, internally by the business, by the sheet team there, so they're handling all of the training, it's going into Midas, the upside is ad is all the Clinton people coming over we're already using Midas for chemical inventory stuff. So they're kind of kind of stopped the training gap from happening for them to go into lab where plus the chemical inventory in lab where it was only about 20% accurate from what I understood, so yeah they got audited, and they were basically given. 
+
+21:16
+A directive to fix it in a hurry, so as opposed to fixing it in lab, wear, and then having to migrate it later, we just elected to have them, go ahead and go into Midas now 
+
+21:24
+It makes a lot of salts. 
+
+21:26
+We were considering cispro, but we were influenced to go into Midas instead. By David Griffin, it was more of his preference, he's kind of a Midas, stand of course, the Clinton, people are pretty much Midas fans in general. And that's fine, you know, Austin's, a little hesitant to do too much in Midas, because it has the potential of with Aurora to be another limb that goes away 
+
+21:55
+Yeah, same thing in flat advantage, right? Certainly, yes, is crow. Right? 
+
+21:59
+Like these, it's all up in the air. From what I understand. 
+
+22:03
+Yeah, so but you know, lab wears use cases is pretty low, I think it had less than a 100 users, so we had the chemical inventory and then there was a sample management that for the geosciences space so mostly used at the campus lab and friends would 
+
+22:21
+Okay, and apparently the drinks are like testing data, or I 
+
+22:26
+I believe I don't believe so I think it's just straight up categorizing samples, you know, locations, what they are so on. And so forth, I don't think it was, actually, it's not used in the same way that lab manages, certainly 
+
+22:40
+Gosh, okay. 
+
+22:42
+So it was kind of little hanging fruit anyway to kind of retire with it, not even though lab we're supposed to be one of the top limbs systems out there, and they were, they were one of our vendor demos when they were going through all this stuff with Aurora, and you know, supposedly, you know. They're the preferred limb system of bsaf, and you know, all kinds of other big companies and stuff so barely can do a lot more than what we're using it for but anyway It was pretty easy to kind of make that decision, but getting the business to move on it with all analyst stuff going on. 
+
+23:16
+They were not Not really excited to be making any kind of changes, even though we could probably pretty easily transition them over to Midas, for the sample management stuff, and then I think just a great deal of the historical data just needs to be archived, and from what I understand some of this art is kind of corrupt from Past Things that have gone on, but not really. I'm not super concerned about that, as long as I can just preserve it in it as is state. So 
+
+23:52
+So when are you? What are you moving on? And what is chatting? 
+
+23:58
+Dropping probably somewhere surprised somewhere in January, it just didn't make sense to do it right now, even though we kind of cut over. So with all the products that kind of Greg was over and stuff, I mean, you know, technically, I'm over them. Now I've kind of you know, talked with the guys. 
+
+24:17
+You know, Quentin's quentin stones still kind of doing, I mean, even though he's the architect, now he's kind of still doing what he was doing, you know, as far as whatever support stuff that he was assisting Greg in, you know, calpeish and the infamatics. Team and you know what, the make and take and faa are still continuing to support that I was already working with those guys. Anyway, you know, and they're in a lot of meetings that already touches lab, manage, and Eloisa, I forget what product she supports. 
+
+24:46
+She only works part-time. You know she's, she's come under me too. And so I basically told all of them just keep doing what you're doing, you know, and if you have any items that you would have normally raised to Greg, just come to me about it, but that we won't be making any significant changes to anything on their day-to-day operations, until the first of the year once I can kind of get more rolled into that and get a better kickoff. 
+
+25:12
+Have, you know, Azure develops boards and stuff that they kind of work off of and so I've got my scrummaster, taking a look at them now to kind of see what we're getting into, and all that, and apparently both of them, at least some of them have some ServiceNow. Ticketing stuff, and then the stuff that doesn't have an applicable service. Now ticket will probably stand that up because I know there's a lot of stuff that's just being conducted over zoom and email. 
+
+25:34
+And The first goal is to kind of just get a formal support model stood up and figure out, you know who my stakeholders are for each of the products and who needs to be in the loop of things and then try to get the word out that, you know, hey, if you need support, let's let's do it through a channel, a proper channel and not Just putting an emails around and stuff because that just leads to chaos in the end but yeah, sometime in January, there's no hard date on that. But there'll be definitely a kickoff on that I won't be dropping out a lab manage like immediately, I'll probably phase out and jot. 
+
+26:10
+And will phase in, so we'll start just bringing them in just kind of how when Rodney passed the Torch to me, just kind of having him in the meetings and started working on the, you know, planning, and getting to see what's going on day-to-day, and I could see where I could probably be. Involved with that all the way up through the next pie planning, and then kind of letting him take over from there. 
+
+26:32
+Gotcha okay. Yeah, as far as me, my background, I too was born into Mexico. Crackles from broswell, so where were you from? 
+
+26:46
+Florida rigging. 
+
+26:48
+Okay, I don't know where that is. 
+
+26:51
+The mountains up, okay, yeah, so if you'd over, go through, say the Roswell, you'd be familiar with and see there's cloud cross right before Cloudcroft is Oh, God what is the name of that town? Anyway, I can't remember, but anyways for white sands is it's right next sand's, so yeah. 
+
+27:20
+I think I know what you're talking about. 
+
+27:24
+You have to go through our teeth and go through the through the mountains and pass cloud craft and then down into dalla magordo, which was just a little bit about an hour and a 1/2 north of El Paso. 
+
+27:36
+Coal cold so I've, I've been with the company for like I gotta say, 14 years something like that. 1314 years and yeah came up through characterization labs, back in B.Tech and I was working in microscopy lab, surface science lab, doing some problem solving there, so coordinating a lot with people in atc and makwin Bangalore, pull global thing did some did a role doing some troubleshooting, so working with the manufacturing plants to troubleshoot issues with like the polymer products and other products that we were making at our plants there, I had a role working with CAD, so kind of our external customers that were selling this stuff to and then had a roll like I told you kind of working on the limbs the lab vanished limbs and rolling that out and dealing with all of the crazy requirements that people just dream up, and then more recently, I've been at the low carbon solutions company, doing data science work, so it's pretty much me and a nutshell. 
+
+29:00
+So I don't really know, you know what's going on exactly, but my understanding is, you know, with this whole with this whole Aurora journey, there's eventually going to be one lip. So right now, I'm just trying to understand what's the state of lab image. What's the state? 
+
+29:20
+Of Midas, eventually I think all of these are going to come under one umbrella, one set of requirements, and then we're going to have weight processing tools to kind of harmonize globally, and especially, you know, at the Houston site, since we've had so many people move from bayetown and Clinton, all into one site. But yeah, right now, I'm just kind of scoping things out and trying to learn the way the land I guess. 
+
+29:50
+In the same Well, I would say, well, my board, but I feel like you've kind of been here and stuff, so I guess you can. You know, come to the I don't know, I mean I think you're taking over yassini's role basically as what it sort of sounds like, or is she still going to be my main point of business contact or 
+
+30:14
+I think I think for lavitage, you know, it's Yeah, I would say I would say, don't change any of that. I mean, okay, she's a lot more knowledgeable about the current state of things than I am. Okay, then use that system in quite some time. 
+
+30:31
+Okay. Yeah, I it's it's it's more like a team lead roll, so do you know crystal? If Christoph goes? 
+
+30:39
+After you, I use on almost all of my meetings as well as you say. Yes, so he's kind of he's kind of the the number two in charge. I guess. 
+
+30:48
+And I guess I guess Shanghai and Bangalore are. They don't have as much representation, but 
+
+30:55
+No, they, I mean bengalore, I mean, I talked to orange, it used to be April Jang, but now she's moved to a kind of a different role which April I thought I had heard in pretty good space as far as things I think a lot of her main concerns have been addressed. And she was not as I don't want to use I don't want to sound, made the news to the word kind of needy, but she was not, she didn't really ask a whole lot, and then Orange came along, and he's And I mean, it's in the nicest way like he's really trying to find things to make things better. 
+
+31:30
+But I do get a lot of enhancement requests for him, so he's gonna be somebody, I'll have to have a little chat with of you know, I might woke up a little bit Swathy. 
+
+31:41
+I'm happy to work with you on that. From 
+
+31:44
+Yes, I too. 
+
+31:45
+I was, and I'm onboard with that like, yeah, we need to slow the role with the enhancement analysts. 
+
+31:54
+Yeah, and so there's there's several items and stuff, so I'm starting to and I mean, the backlog, you know, when I got it had a lot of older items and it was quite a backlog, too, and it wasn't really Rodney's fault. When when they be accounting stuff that got put into lab bandage, apparently, it was built-in the lab vantage. Floyd, and then the business wasn't ready for it. 
+
+32:17
+So I'm not sure what happened there. Romney told me this whole story about it and then just shouting like a nightmare, and then they had to basically back everything back out and so there was a period of several months where, like there was really No background work being done on just normal day-to-day, keeping the business running kind of items so once we got past that and then the s**** that we did for the cads. You know, once we got past those 2 items, and that slo thing started as a real small thing, and then just ballooned into this massive item, and it was something else that really delayed a lot of production deployments, because we were kind of having it sitting in our acceptance, and we couldn't move things. 
+
+33:01
+Past other things, past acceptance, independent of that we end up, you know, you have to move it all at the same time. So our our life cycle was disturbed so here lately we've been able to pair down the backlog, at least for the ServiceNow request down to not too many items, I think there's about 30 items in there and some of those items are fairly old and maybe not relevant. Now I just haven't, you know, pulled the trigger on getting rid of them. 
+
+33:24
+There's a couple of them, I still need some information on, but, you know, the criticality on them. You know, for his age to some of them can't be too high if they've been sitting there that long. There's a lot of other items that are internal on our backlog right now that you know, are, I think we're put there as you know, nice to house and listen to news and all that so definitely, we'll be on a campaign here in the next couple of weeks to try to get that even more cleaner so that I can kind of hand jot in the cleaner plate of things. 
+
+33:55
+So either if I go through the backlog and wonder, you know, well this, you know this. This item's on there from 2023. You know, do I still need to do it or not? 
+
+34:03
+So Definitely be doing that for the lab vantage side, and John runs, I mean, on the minus side. He's a very highly organized individual on the Midas side, although I hear that my business is a little easier to work with because he'd got Andrew, that's kind of the buck stops with him, when it comes to all decisions, so It's not as I mean I know it's a global product but I don't think there's just many global voices. And when it comes to Midas, and that's kind of been, my biggest challenge is, you know, we, you know, I can't say the brdc doesn't come up with good ideas, but then you know, these ideas affect everyone and not everybody's onboard with these ideas. 
+
+34:47
+So that's definitely, you know, we have a buy weekly power user meeting with with all of the labs, and we try to do our best to get alignment on things, but you know, with a 1000 users, there's definitely people that don't get communicated to 
+
+35:05
+So hey, I would ask you going forward if there are any like recurring meetings or anything, where you're engaging with a Claudius team if you could tack me onto those meetings too. 
+
+35:19
+I am not actively engaging with Claudia's team now, but I see where that's probably 
+
+35:23
+Little like senior yassinia and Christoph, oh, y'all 
+
+35:27
+Oh, whoa, oh yeah, the people the reports, yeah, yeah, now yeah, meeting invites incoming. All right, I have I'll separate, so I have separate by weekly meetings with brdtc and st. CI don't have anything with ETC specifically, but I do have a buy weekly meeting with just basically all of the labs, and then that typically occurs on the same week as yassini's by weekly power user meeting. 
+
+35:55
+And then I know she has some B.Tech internal power user meetings that I'm not a part of I've taken part in them, but I guess she doesn't always need me at those. I think she just. She's basically the B.Tech representative everything that comes out of that she just takes directly to me. 
+
+36:12
+So I'm not usually in those since she's kind of the V tech power user as well. So and that's probably that's probably why I don't have a separate, etc meeting. Either because prior to Chris stop, mark Gilson's or goosen's or whatever mark was out of you know, he recently retired, he was in all of the meetings as well. 
+
+36:35
+So he kind of represented all the BTC. So Christoph kind of does Rap for me now yeah 
+
+36:43
+I see my role in part as supporting you to help you push back on glo and the laboratories as they're asking for a lot of things that don't make sense going forward, given the future reality of the project of Aurora, so happy to participate, if you want me to listen in, I'm definitely there to back you up and kind of bring a little bit of sanity. I know a lot of these personalities. I know they're very strong and they feel very passionate about, you know, their particular situation, but like you said, it's a global solution. 
+
+37:20
+And then even more like now, we have this new reality coming up, we need to wrap some of this stuff up. So 
+
+37:27
+You know, it is tough when you're in, you know, and I've been in a lot of customer service roles in Exxon and stuff, and you know, like even Harry kottext, you know, it was always like, find a way to say yes, and now it's like a very much you need. To start saying that, and it's kind of difficult, especially when you've been saying, yes, but you know, so far I haven't had any major flare, upset, you know, I've really had to be heavy-handed about, but certainly, I appreciate your support, and that. 
+
+37:51
+And I think once Aurora's like timeline and scope is clearer and more announced I think because there's a lot of rumors out there too like, you know, there's, I mean it's pretty much shunned on the other half of the planet they're pretty much being told that lab manage is going away, and I've told them. Multiple times like I've told them, the possibility certainly exists, but that's not a decision that's been made, but that's already making the rounds. I think the folks at ETC would be kind of sad, they seem to really like that advantage. 
+
+38:24
+So But I don't know if other folks feel the same way. So, but like Caroline and Christoph and Anna, over there, they seem to be pretty okay without words, and they're definitely not the loudest books in the room, when it comes to anything and sits typically stc and vrdc so got this one small enhancement, we're getting done with for brdtc, it looked like it was going to be bigger than it was, but come to find out it really was solved with a lot of tools that were already in lab manage. And yes, San Diego was good to point that out. 
+
+38:59
+I think once they have that, maybe they'll woe up a little bit so that I just have to basically deal with more interest stcs and all that and the hardest thing with him is very strong language barrier with orange. She's even speaking English, but it's It's a slog with him and so definitely, a lot of patience in there and stuff, certainly was a lot easier for April and stuff, but anyway, we've managed and stuff, and he's a super nice guy, and he he will understand he, you know, and also, he's not like senseless. 
+
+39:32
+When it comes to, hey, when I tell him, like, oh look, things are this way because of this, he's like, okay, you know, so he's definitely not some way that argues with me, but he's still kind of new to, you know, his role. And I think he's just trying to make a splash, and I get it so but yeah, now I'll get those meeting invites out. There's probably 5 or 6 of them for sure, and then I'll see if there's any other ones that I have. 
+
+40:01
+And 
+
+40:02
+Okay, then 
+
+40:04
+Do you wanna be in on the ones with the on the glop side of stuff? The future. 
+
+40:14
+You can you can add me as optional option. No I mean, if Mike mike is gonna be the main rep from Claudia's work that I don't need to be there. However, on the other side there's a lot of interdependency with limbs for all of those right. 
+
+40:30
+So yeah, I think knowing kind of what's going on is probably going to be important for me. 
+
+40:38
+Yeah, I know that we definitely had a lot of conversations on having the faa and make intake as part of that group and not part of the lab manage group, even though it's basically there solely for a lab manage, right? I think you can make an argument either way, but I mean they have operated independently there for a while, I think keeping it independent from the limbs, but having it all in it and enabling to kind of have a lot more, I think the thing that's really kind of hurt me in the past, working with that group is not knowing what they're working on, and then knowing that that may have an effect that day on stuff, and it's kind of the same thing with the labland team, we get lots of you know, hey, I can't log on to need to reset my password and all that and I'm like, we don't do that, you know, and yeah, and I don't, and it just seems like it's a pretty prevalent thing. 
+
+41:36
+So that's one of the things that I'm hoping to help and remedy. And I was going to do this anyway, with the lab land group. Is just to really To kind of have you know, we have like a lab, managed support page that just basically takes you to putting in an issue. 
+
+41:53
+But I really wanted the landing page to sort everything and say look if you need your password reset, go here talk to this person, if you need this go there you know, and so on and so forth, and I haven't gotten that hard yet, but I think it's something that if I'm going to kind of have a hand in both worlds that maybe I can do, and really and I want to talk to like rap wool and you know, see, like, how do you how do you want people to come to you when they need like a password reset, when they're having something wrong with their research ID, and all that like, what's the typical path because I know the faa team or the informatics guys that catch a bunch of that stuff, and I think so, did Quinton. 
+
+42:34
+And Greg. And so that's something I want to try to to get, you know, supported properly, because I don't think that the lab land team's not doing their job necessarily. I just think a lot of people don't know that they exist. 
+
+42:46
+So 
+
+42:48
+Yeah, they're just gonna blame, blame lapants. 
+
+42:50
+Because that's why it's easy to blame, and definitely, it's been in worse shape in the past enough to where it's easy to blame from what I understand so it's getting better, though, definitely getting better. 
+
+43:05
+Is it okay, if I set up some recurring meetings with you just 1 on 1's like, maybe weekly, just now touchless and if we have to talk, if we don't need to talk, we can do that about, do you recommend anyone else that I talk with as I add kind of getting onboarded? Like, I'm just trying to learn who is who. And who 
+
+43:26
+I think I think one thing that might help you out, and he's one of my peers too, but he's over pcms, is to talk with Rodney, because he was my predecessor in La vanis Rodney over Rodney. Rodney can kind of give you, you know, some other maybe past history, and state of the union stuff that he'd gone through while he was product owner, and he probably has a pretty good list of contacts to Outside of that, I mean, in my main dealings, as far as lavende is concerned, I mean, I typically mainly dealing with yosemia, I typically only yassinia and Christoph. 
+
+44:06
+Sometimes, you know, some of the accounting people like Jennifer and I forget her name and He'll come to me later. Be focused on the accounting side, maybe with Other than that most of the time, I'm only mainly talking to the power users, there is a page that has that needs to be updated, that has a lot of the contacts for all of the site, like the site leads and all that And I've been, I want to work with yassini to kind of update that, because it's a little older now, and does it show the correct, you know, still has like, has still has like mark on there and stuff. 
+
+44:45
+So I want to update with what I know, but I know that. There's other sight leads and stuff, so and mainly, that's just like when we do, like acceptance testing and stuff, I'd like to tag them on the on the emails, so let me do some dinging, but I think Rodney would be a good resource for what you're heading into. 
+
+45:04
+Yeah, I know, Rodney, he's a good guy. 
+
+45:06
+Yeah, he's super. Yeah. He's just right across from me, and then yeah, and then as soon as John gets back into town, I'll set app some time where you can chat with him. 
+
+45:15
+But John's not new to the to the limbs world, I think he's a little bit a product owner of mine just for like a year. But he'll be very new advantage, so I think he'll do fine. That's because he at least has been in this world for a year. 
+
+45:32
+Whereas I kind of I rolled in. And I didn't even know, you know, you know, this is, like every other Exxon thing, you gotta learn 10000 new acronyms before you can understand what everybody's saying, and so I had to learn a bunch of app ones. And then gosh, with all the knowledge stuff going on, it was a lot going on when I rolled into town. 
+
+45:50
+And so I feel like I'm just now kind of getting my feet under me for a lab advantage and stuff, and now kind of rolling off of it which is kind of sad. So I'm a little bit disappointed by it, but I'm excited to start up a new team too. It's definitely something I haven't done before, so But yeah, let me get you some meetings and stuff, and if I think of anybody else, I'll, I'll let you know, and then feel free to reach out to me anytime, and I'm typically fairly available in the afternoons. 
+
+46:18
+One of the things that's going on in the lab and for all I'll let you know, but it's not specifically lab, manage the embassy, folks, the biomedical sciences team, we are doing, and I've been working on this today. It's a statement of work for the poc for them their own basically still pin and paper for all the stuff that they're doing on the embassy side, so we're going to stand up like three different test methods for them, on a separate poc environment, SaaS, environment, it's going to give us opportunity to see the SaaS lab, manage. 
+
+46:54
+And then also the lab manage eel in as well, so I think it's going to be a good, I think it's going to make a good business case, that if we do continue with lab manage that we need to one convert to SaaS, and 2I think maybe bring in that eln product, but I'll see if I can get you kind of involved in those meetings as well. So you can kind of see that because that does have potential to tell us that maybe become a future product as well. So 
+
+47:22
+Yeah, yeah, I really appreciate that. 
+
+47:26
+Plus our biomedical stuff is kind of cool. I didn't even know we did all the stuff for it anymore. We're playing with algae and 
+
+47:36
+Yeah, I'm going to do. 
+
+47:38
+Yeah, they aren't they? They play with algae and mice and stuff. 
+
+47:47
+It's all about Life Sciences. 
+
+47:49
+Yeah, Life Sciences. But yeah, they're a 100% like pen and paper Excel spreadsheets, and share points. They don't have any. 
+
+47:57
+They don't have a limb system at all gospe. 
+
+48:01
+Yeah, they're, I actually just moved to this floor today and I noticed embassy is on the other side. So 
+
+48:08
+Oh, okay. So you're over in science too. Yeah, yeah, you know, okay, cool, well, I'm over in energy one, so we're not too far apart, I'm usually, I'm usually on the campus at least well, at least 4 days a week, a lot of times I'll roll out. 
+
+48:21
+About 230 or 3 and then I get back online here at the house just to avoid the traffic, but yeah, but typically available in the afternoon, you know, and if even if it's at 4 this time or whatever, just feel free to put a regular cadence under that 3:30 meeting that I have every. Day is just a month of time that I put on there to kind of review c*** that I may have checked marked for later in the day and during the morning scan of things. So if a 330 time slaughter the 3 o'clock time slot works better for you, just throw it there, but 
+
+48:59
+Alright, sounds good. 
+
+49:01
+Oh, oh, I get excited working with you, man, and I appreciate you setting this up to introduce us. 
+
+49:07
+Yeah, I'm excited. Yeah, I will take care of it. 
+
+49:10
+I'm cool to take care. Good day 
+
