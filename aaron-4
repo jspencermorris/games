@@ -1,0 +1,208 @@
+
+00:01
+I am joined here by Aaron settler. Let's begin the meeting. 
+
+00:18
+Hey? That was mentioned. 
+
+00:24
+Yeah, good, I'm good. Oh yeah, I hope so they're much. I hope they're good now. 
+
+00:31
+They're like to the point is what we did, they show them at. So, you know, there's they were, like 10 user stories, 10 tickets right that have been completed. And now you know, you as ABBM can decide what to put in that minus alert chat. 
+
+00:46
+So for example, like Searching by sample description is something you may want to let people know hey, everyone you can now search by sample description, right? I mean you don't. It's up to you like if there was a small bug fix, I'm not going to put that in the alerts chab. 
+
+01:01
+We also Jan will send out the release notes that everyone gets so anyone that's used Midas, in the past 6 months, will get an email. This is the changes, so if people open them, they could read everything that changed, but that's more up to the user. 
+
+01:15
+And you're gonna, you're gonna send a notice in one of the group chats 
+
+01:22
+Can you see the history of the alert chat like the Midas alert chat like can you speak what was on? Can you see what was there before you joined? Yes All right. 
+
+01:33
+So you can see Jan puts the release notes, right? But that's a link. But if you keep screwing up You'll see I rode, that MRR is having a problem, but Like, for example, in October 5th. 
+
+01:51
+All the mighty post consolidation effort is complete. There are now only 22 rows, and row selection is hopefully straightforward based on the work you need to do right. So that was something I felt like. 
+
+01:59
+All right, let's tell the users this there's more information. If you keep going up you'll see jad put a highlight release highlights when registering a sample, you can create new samples from the metadata, right? So it's really up to you and Jat. 
+
+02:14
+And like, you know, we don't want to tell them every, like, if you tell them too much, they won't read it. But yeah, yeah, I think the chats are there seldom enough that like, hopefully most people look at him. 
+
+02:27
+Makes sense. Yeah, I mean the role of consolidation, for example, that looks huge, so You know, I get it, you don't want to overwhelm people with too many messages that they're not going to read piece of myself. 
+
+02:42
+Yeah, like September 11th release highlights. There was, you know, got some smiley faces some thumbs up, you know, you can now export analytical tests like that was a request, right? So now you could export nxl file so Again, it's in the release notes, but people have to read them, and if you ask someone quick, they're less likely, yeah All right. 
+
+03:03
+So I'm going to share my screen quick, and then my goal for it. Okay. All right, so the hierarchy and we'll go to samples, we'll register a new sample. 
+
+03:20
+So you can see these numbers. These are minus numbers. It always starts with a 2 digit year, so that's the year it was registered. 
+
+03:28
+And then you know, another number. Right. So 27725, right? 
+
+03:33
+These are unique, every sample is unique. So if I were to register a new sample, it will have a unique minus number again 2. Now Like, for example, here, let's go to Spencer's first chemical, okay. 
+
+03:51
+Every single minus number, which is a sample, so if you go to this SQL, it's going to be the dbo dot sample table, right? This is a unique number, okay. Every minus number has to have a Kim ID, the chemid is the substance all right, so for example water right? 
+
+04:14
+You're obviously not the only sample of water in Midas so many samples can be water but this is your sample. Okay, you could have order acetone. You could have platinum catalysts, I mean, there's thousands and thousands of commits. 
+
+04:30
+And the km ID 99.0? That is any, so is there like a correlate, or is there a relationship with sdsses, or is it just Yes, how does that work? 
+
+04:45
+So Go here. So there's different types of chemids. If you go to inventory manage substance, you could see more about this. 
+
+04:59
+So if I were to look up 5? Okay, 67, - 64 -, one, that's a cast number you can Google. This number acetone will come up on Google so that cast numbers are universal to Earth, right? 
+
+05:17
+It's a it's a chemical abstract service code that Sigma alders uses at vw R uses you'll see on sdsses. 9999.0. You'll whoop search it here. 
+
+05:36
+This is a dot component, right? So this is not universal. I don't think it's, you know, at least I think this is, I mean, I actually never tried this. 
+
+05:56
+Yeah, I think that's an internal number that xmo mobil gives it So that's not universal 
+
+06:03
+But sometimes the the chemids are cast numbers, which are universal 
+
+06:08
+Right? So typically a substance will that's a chemical like a commodity chemical will have a cast number. That component water is one of them, but a lot of stock components are typically used for lubricants. 
+
+06:23
+Like lubrizol, 123 is going to have a stock component. Number. Those you can, all those will be linked to the sdsses differently those. 
+
+06:31
+Well, once again, to this, there's a piece of idea here, but basically what I want to show you here for now, at least is that Every sample has to be a certain substance. It can't be that blank. And so this Like this is a unique number of meaning that 999 not 0 can only be water, but you have many samples of water. 
+
+06:56
+It's now maybe I was using the word unique run because you have a minus number here that's a sample. I could have many containers of it. Okay, so I just made 4 more containers. 
+
+07:07
+So for example I bought this from a company, right. I have this big bottle of water, and I'm gonna dump it into a force more cups. That's container. 
+
+07:17
+1234, you could have multiple containers of the same sample. Okay. 
+
+07:25
+Makes sense. 
+
+07:26
+So samples are unique in the sense that there's like 
+
+07:31
+You can buy take aloquets and put them into different containers of that sample, which in that self a form of a substance. 
+
+07:41
+Great, so the hierarchy I would say, is substances, there are is at the top. You have many samples of that substance. Okay, and then you have many containers of the samples. 
+
+07:54
+Okay, okay. Okay, so that's the substance sample container, okay. Now that that's, that's the inventory, okay, now what I want to do is I want to submit a test. 
+
+08:10
+I wanna submit ICP metal analysis on my water. Okay, so what you will do is you'll submit a test and I'm not gonna go through this all. But once you submit the test, it generates ATS M. 
+
+08:24
+Okay, so what? When you submit the test, you'll actually select the container, the specific container you're testing. So if I were to search here In tests Put up right? 
+
+08:41
+You'll see this minus number. Has 48 tests? Okay, so you're gonna have 48 tsns plus you're all the way to the bottom. 
+
+08:57
+How 48 tsns for that minus number okay. 
+
+09:04
+The second you lost me, okay. 48 sorry, what okay, so So so sorry, 48 tests equals 48T sons test service number. Test sequence number okay for a given minus number. 
+
+09:27
+The minus number contains a bunch of testo is a minus sort of like a collection of work. 
+
+09:34
+All right, let's let. Okay, let's do this differently. I want to explain it better, okay, Spence's first chemical, let's search it. 
+
+09:44
+All right, samples, it has one container container 0 okay, test. Has should have none. For the reason, there's no tests right? 
+
+09:57
+We've never submitted a test, I'm gonna submit a test for you. Okay, so I'm gonna do a new test, I'm gonna type in your minus number, so what I'm doing is I'm requesting a test on your sample. Spend's first chemical, I want to test. 
+
+10:11
+What do I wanna test it for I want to test it for the 445, which is kinematic viscosity. I want to test it at this facility. I want to test it at 40°. 
+
+10:23
+I'm estimated it's going to be 10 okay. So this is all input, this is the request or spouse of AR. 
+
+10:31
+Except everything, except for the minus number, where did that come from? Is that different than the sample number? 
+
+10:38
+No, sample numbers, minus. Number okay, okay, okay, got it right. This is how someone says, all right, I bought this chemical, I've got it into Midas, it's got this unique number. 
+
+10:47
+Now I'm gonna submit it for testing. Okay, actually, I want to submit it for two things I want to submit it for Cone, penetration, I'm going to submit it here. Whatever guys, I'm gonna get 2 tests for you. 
+
+11:04
+Get a test summary. The minus recommendation will say. I'm going to make new containers for the tests, so I have your parent container 0. 
+
+11:16
+I'm gonna generate containers 1 and 2, so I'm gonna take the big parent. Here is one chunk to test it for defort, 45 here is another chunk to test it for D 2 2 17. I have to put in a Jade number because someone's gotta pay for it. 
+
+11:31
+I gotta put a request, or I'm requesting it. Who's gonna own the containers, I'll put me up at me, we're gonna need a location where they are. They're in my lab cla 127. 
+
+11:44
+I'm going Crick to say, I gotta go home. Sorry, but we can go Reelz. Right, so I'm requesting these 2 tests. 
+
+11:51
+They're going to generate 2 new containers, I'm telling them where they are and who owns them. It automatically puts in the current amount because it knows how much is needed by the test. And this is all in the abstract section. 
+
+12:03
+All right, I'm going to submit A All right, be my test, all right, so we'll go back. We'll go back home and search your sample again. So remember before we what we see for for the test we saw 0 tests right 0 right? 
+
+12:19
+All right. So now Exactly right. So for one now, we have 3 containers before we only have container 0. 
+
+12:24
+Now we have container 01 and 2. We just generated them. It has the location I just put them at right La 127 if I go to test there's going to be 2 tests. 
+
+12:38
+Tsn 1 and 2, it tells me the containers that are being tested, which are the 2, the 2 containers I just generated, which is 1 and 2. It always starts as container 0 just, so you know, okay. And it's going to have all the information, so what is the information defort, 45D217, and they're pending, because I didn't put results in yet. 
+
+13:03
+So if you look at the results they're blank, we can go throughout entry results, so that's that's how The higher great, so I took your sample. All right again. I registered expenses chemical, I wanna get a tested for 2 tests, it generated new containers. 
+
+13:19
+So in lab, I'd physically make the new containers stick labels on them because they'd be containers, 1 and 2. These are the methods, right, these are the analytical test methods. I'm testing you for right, so I'm testing viscosity and coming penetration and the tsn, which is a unique number, meaning that tsn one for this sample was to test this method. 
+
+13:45
+Don't shat nope, nope. 
+
+13:50
+Yeah, and there's there's a lot more here, but you explained it well. All I'll have some questions about some of these details later on. Now 
+
+14:00
+Yeah, so you guys meet what you can do. What I would do is endeav, make a couple samples. At containers, click menus, just f*** around if you want to and then make a list of questions you know, like you said there's so many menus, there's container status there's size owner, you know what's the difference between this owner and that owner like it gets complicated. 
+
+14:23
+But again it'll take time and we'll just walk through it as, however, you know, we'll get through it eventually, yeah, you also don't have to know everything, right so yeah, it's up to you. 
+
+14:35
+Yeah, I want to know as much as I can. Hi All right, thanks for sticking around Aaron. You have a good day. 
+
+14:42
+No problem, you 2 cm. 
+
