@@ -1,0 +1,448 @@
+
+01:15
+Hey, Spencer, how are you? 
+
+01:20
+Hey, Keith, not doing well, how are you? 
+
+01:23
+Okay, now good, good. Good. 
+
+01:25
+Hey, can I start this zoom AI? 
+
+01:29
+Oh, sure. Yeah, no. 
+
+01:31
+Yeah, I haven't really used Haven't really used it in the past, but I'm just trying it out. 
+
+01:41
+I use it all the time when talking to technical folks and PhDs, because I often don't know what they're talking about. 
+
+01:50
+Is it helpful? Do you find it? 
+
+01:51
+Yeah, absolutely okay. Yeah, it will probably be so helpful in this meeting. Cause. 
+
+01:58
+It'll be more Interpersonal stuff, but potentially as a look back 
+
+02:06
+All right, so yeah, I think we're taking the time to meet. I just really wanted to have a one on my chat. I'm joining the group Claudius group effective yesterday and really just wanted to kind of take the time, take the opportunity to first of all, get to know each other. 
+
+02:29
+Yes, I think it's a great idea to do before you start working and get too far in an assignment rights and things for schedule. Yeah. 
+
+02:39
+Yeah, so a little bit about me, in terms of background I've been with the company for 13 years now or so. It started in characterization at Baytown at the B.Tech facility there, and then had a couple roles supporting customer application development and manufacturing, and then I had a role kind of Working with eccentric and lab managed to develop the existing product and roll it out to our technology sites. In Asia, Europe and here in the Houston area. 
+
+03:30
+And then more recently, I've been in the lcs group kind of doing AI scientists where so I guess I got pulled back because of the experience with lab damage. And that 
+
+03:42
+Yeah, you seem well suited, yeah? Yeah. Cool, yeah, myself, it'll be 16 years as a company in February my background as a Computer Science. 
+
+03:55
+So I was hired to do tennis software engineering. So most of my career's been in what we call business facing roles Vs like internal networking and email. That type of thing I'm more on the math science side, engineering side kind of building solutions for Most of my career has been within kind of the mtecker emriest and a lot of times so process control process design, that type of thing that I exist in our financial space too, an sap, but I would say more of my expertise is in the research and imtech space, which is why I'm here now and I haven't been technical for a very long time, but I'm now in a product manager today. 
+
+04:32
+So my job is capturing. Priorities and doing strategic direction for our customers. My customer is primarily product technology, so crystal wriggley's organization. 
+
+04:45
+So again, you'll work primarily with Austin, but I also own the data platform team, and I think you've met with Austin, so you probably share some of this, but our research data platform team kind of goes across all of research it. So if it's new, we're still kind of formed under the construct of Aurora thinking ahead. So any kind of data products or consolidation of data or analyzation of data will start there with our platform and then it will feed into my products which are Mat hub, which is materials hub. 
+
+05:17
+I don't know if you're familiar with that basically does animals. Analyzing and visualization of all our lms data, as well as some other places like Emory, and the miner does product formulations primarily for loobs, but they're expanding into other product categories. So also I think you told you that he will be your primary kind of interface and Claudia's team, but oftentimes we have kind of Dependencies on one another for you, it'll probably be data related, I would imagine. 
+
+05:49
+But No telling people think of all sorts of Things around here. 
+
+05:56
+Have future homes. 
+
+05:57
+That's right. But 
+
+05:59
+But so so you were talking, so tell me a little bit more about the data platform, because when I think of Liz, I mean it is essentially a repository for data, right? Like we're storing a whole bunch of data in these databases. So how is that different than how does that not fit into a data platform? 
+
+06:20
+Like, help me help me understand yeah. 
+
+06:23
+I think through the data platform is to enable more end use cases in terms of analysis and visualization. Yeah It will probably feed to the data platform. So I think y'all again, I'm not a data expert, but they call what you're describing more of you pick up the term. 
+
+06:45
+I think the consumption layer and then the data platform, which is a snowflake based data platform, is more on the digging. Deep here to remember, we have a data architect who we look to do all this. They do more of the analytical layer and some of the curate action curation layers. 
+
+07:07
+It's curation, okay, okay, okay. 
+
+07:08
+No, no, the I'm talking, more data, data, kind of data stages, you look it up, but anyways, yeah, so they do more curation and analytics on the platform layer versus The What you're talking about is more obtaining data, right? I don't know much about the living system that's not my scope, but I'm sure you can do some analysis there, but we're talking more, I think broader use cases. Deliver 0 for. 
+
+07:38
+Yeah, a little bit familiar. I mean, I'm familiar with Ed memory, and I'm a little bit familiar with Matt hunt, too, so I guess I guess the way you set it curation right where you're sort of bringing bringing different data sources together in a way that is Usable, according to the expectations in a sort of more abuser friendly way. Yes, generating the data, and then making those analytics more exposed to the end users. 
+
+08:09
+Yeah, they have some others. Let me put the center versus a chat. This is A Let me just grab this just from a pilot, but really There you are. 
+
+08:33
+This is some of the terms that they use. I'm going to put in our persistence of challenging They're going Yeah, some of what you're talking about is an ingestion Vs the raw data, and then what they do, there is curation, and they're really trying to enable use cases down-the-line. So a good example, I think I'm sure Claude's mentioned seeing the approxima. 
+
+08:58
+The while you're in job, the, if you look at that chart, the kind of ingestion or the source data is coming from our pilot plants or our labs and then they'll be curating in a data platform and kind of bringing it together to kind of do an end use case, which is, you know, comparing batches or whatever there might be, I think, that's that's the intention of the so yeah, bringing bringing data together for purpose, which would be to further analyze. And I gather insights about that. 
+
+09:33
+I see, so who do you primarily work with in Adidas orig? 
+
+09:40
+No one, no one Austin, Austin tells me when there's needs for data, and sometimes, I mean, we're in a lot of calls together, just because the overlap is pretty common. So usually what we'll not usually but an easy one on approximately, the kind of start with the ingestion or the source data, which could be a lab, it could be a pilot plan. It could be a manufacturing facility. 
+
+10:02
+And then it flows to the data platform, and then it flows to that hub to visualize. So if we're doing it right, you shouldn't really need to contact me too much. I would imagine Austin and his team We'll search out for the most part because most of what you're focusing on is limbs, correct? 
+
+10:23
+Yes, yeah, at least right now, as you say 
+
+10:26
+Yeah, yeah, yeah. 
+
+10:30
+Now, yeah, and I'm still trying to really wrap my head around the cfp approxima situation. 
+
+10:38
+We all are I've been going on for 6 months of them, but I know I'm relatively new, I've only been here. 34 minutes. 
+
+10:49
+Okay? So what? What do you think, okay? 
+
+10:53
+Well, can you give me your current level of understanding, but I guess is there a different like what is the difference between them other than the fact that there are two different business lives? 
+
+11:05
+CNBC has third party data, that's kind of the crux of there Because that's it, and tmb also has pilot plant data. Do you have the deck from the last Stewardship or governance, rather 
+
+11:20
+I could find I have a dad, I could share my screen, I have it up. 
+
+11:25
+It called November. 
+
+11:28
+It's called cfb artifact. 
+
+11:32
+Let me search to do the. I'm sure you've seen this one that I This is from this was Claudia's deck from the last meeting. Everything I know is in there is what I'm trying to say. 
+
+11:46
+Got right there. I think you've seen that If you want to open that or I can open it. 
+
+12:01
+I didn't see this one I think it was all. 
+
+12:04
+This is from our last meeting two weeks ago on basically, all the updates from potential covenants. 
+
+12:11
+Yeah, I think I saw like a derived point of this. 
+
+12:15
+There's, you know, and again I gave the updates on TV in proxima go. Yeah, these are the Yeah So everything I know is here since you go through them kind of explains where we are disciplined. Your name came up and even said, oh look, there's quite a few lab activities. 
+
+12:39
+We'll need some help here from claudi's team and what this is trying to highlight really is that. There's a lot going on outside of research. It pretty much all of this and we were getting a lot of complaints. 
+
+12:58
+I guess is the word from proxima saying, you guys aren't doing what you need to do. And we're like, well, look, we're here to help. We're partnering with you. 
+
+13:05
+But there's a lot of prerequisites to be done before we can actually give you your end use case, which is how I describe as getting data insights from their patches. So we were trying to highlight this, we're still struggling getting this populated from approxima, which is a big issue that I think Leadership levels are working through. If you don't know you need something and you don't know what else is going on. 
+
+13:29
+You can't really can't really help to the fullest, but there are some things where you're James, I think, and this is all in that email, Claudia situated, I think these 3 They're looking for y'all to kind of help out, guide them on best practices things like that. But this piece is also critical of this global upside. So this is outside of either of our scopes, and then where I come in these green ones. 
+
+13:57
+Each other is, you know, we will be kind of interacting Lucy, just from a yep. The data is ready to go. You guys can ingest it, but beyond that, I don't think we'll interact all that much. 
+
+14:10
+And so it sounds like if I could make a reference here. It sounds like you were getting some complaints from I was serving no matter 
+
+14:20
+Yeah, that's right. Yeah, yeah, it's gonna hurt me. 
+
+14:23
+And then, and then your your perspective as well, we can't really start these until we have, yes, we wrapped on it on 
+
+14:30
+That's right, yeah, okay, this is, and this had never been. And I made this table highlight this, and I think it really helped with Anita crystal, because they were getting it from the management level complaints and I clarified that look He can complain all he wants, but we need a lot of stuff for him to pull out of his head and connect the dots, because we get only owned so much right. We don't own these capabilities and global operations. 
+
+14:57
+And we're not at the site. Now you guys have a team now, and you guys can help partner with them, right? But at the time, this was kicked off none of this was formalized. 
+
+15:08
+Gotcha, and it prompts him as a brand new business unit. But And it's fine if you don't know this, I mean, I don't expect it to, I'm just kind of breakuping questions right now. Sure, sure, do you know? 
+
+15:19
+If they are, you said that CMP is third party and uh uh U. 
+
+15:29
+Yeah, it's like we bought them, and we bought them in separate stages. It seems like right, it sounds like for approximately, they were actually already manufacturing things, which is why you say you can see this, there's actually things being manufactured, so they want to go and like, grab different samples and analyze them whereas when we bought cnb's a little earlier, less mature of a company, so if you want to go to CMB, I can contrast with that, it can read this, but there's a identical side of here, they're a little bit earlier on, they're still trying to set up infrastructure both at a pilot plant, and I think this is another lab, they're just we bought them earlier in the maturity, I would say, they also have a larger third party component doing samples testing, so just it's kind of the same bringing data together, and then visualizing it. 
+
+16:21
+You'll see this looks very similar, right? The green, there's just a couple extra steps with different sites and types of data. But Conceptually. 
+
+16:32
+Gathering data together. From sources, which we don't own, we can help connect dots, right? And then digitalize, again, but a lot of working to be done on-site before it can be done. 
+
+16:45
+It looks like the imprise. 
+
+16:48
+I have some target deliveries. 
+
+16:50
+Yeah, again, I type that it was never confirmed. You can see this is kind of crucial here. Meeting with him on 1 day I believe I invited to that or I don't know if you should be but there is a meeting. 
+
+17:04
+Yeah. 
+
+17:05
+I don't think so. 
+
+17:06
+It's just a CMB kind of general chicken. Let me see She is lying. No, there's no Claudius on it so you can ask her if you want you there, but she's on it. 
+
+17:22
+She's at least she'll have a representative there. So yeah, different, but that to me, from it, pure ID view, it's similar. I'm sure if you ask someone from both these organisms, they're vastly different, but A few things in the data simply 
+
+17:42
+I wouldn't try. I mean From my perspective, which is very cold eyes, they look very similar as well, right? Okay, good shoe, new ventures or new. 
+
+17:54
+Business lines. Dad have a need for some sort of data, congestion and eventual curation process right now. What I I don't know how realistic year in 2026 is. 
+
+18:11
+Yeah, I agreed. We need conservation. 
+
+18:14
+We have. I mean, I just don't know what the scope is like. Do they have their own? 
+
+18:19
+Are they talking about testing and our existing labs? Third parties, third, party is always kind of A Yeah And then I thought I saw manufacturing, yeah, manufactur. 
+
+18:34
+So yeah, in my view, are you guys coming more is things and you know, on side of the lab where there's no business process or proper tooling in place. Kind of helping them get there again. I'm probably speaking out of turn because that's not my area. 
+
+18:52
+But for my where I sit, that's kind of how I view you guys helping, because I hear, you know, we don't have we have stuff in a random spreadsheet, or there's no business process that's formalized right? I think that's part of what you do. You're going to be helping with Claudia can help you clarify that, but I see a gap in at least for these 2 initiatives in that area. 
+
+19:18
+This is a random question, but So 2 questions first question, what does sink? I heard about seek recently. As E 
+
+19:32
+You are pronouncing correctly? What is that 
+
+19:35
+It is that is that kind of under your umbrella or is that 
+
+19:38
+No, that sounds essentially somewhere in. It's more when we think of seek on the manufacturing side. Let me remind myself that I didn't use it in a while. 
+
+19:51
+Yeah, it does time series data analyzation. Okay, so now from you basically layer that all like a historian. It's on world on top of historian. 
+
+20:05
+I don't know if that is either 
+
+20:07
+A historian is A The control system database to track history of activity on the control system. Okay. So on, a pile of plate, they'll have control system attached to plcs. 
+
+20:23
+The plcs are gathering data passing it to control system, and they're putting the data in a historian. 
+
+20:33
+I then seek as on top of that to visualize the tattoo. 
+
+20:36
+And that's my understanding. I'm not an expert in this stuff. I had assignments clearby, but Someone like you wrote it is 
+
+20:48
+Yes, yeah. 
+
+20:50
+An easy expert on that stuff from my pilot plans. He's in that Clinton. I met with him when I joined so he could teach me a little bit. 
+
+20:58
+I'll send you something he sent me, though, just an architecture diagram would help you. I find that I asked them the same question like, hey, how did this supposed to work? And the sequel's on there, let me show you and this is a very Clinton view. 
+
+21:16
+This will help you just to have I look at it from time to time. But you know, royal, she's trying to standardize all these processes will change this. Because, you know, Midas is a question mark and all of this is a question mark but I thought that was a nice kind of succinct view of how it's done or how it was done in Clinton. 
+
+21:39
+And my question was around Ladley, and if I didn't know what that was, I was like, can you tell me more about this, how it works, how we get it up into Into our lfore network, and I told you so 
+
+21:52
+So you mentioned Are you part of that? 
+
+21:59
+You know, I am and my data team. It's, you should just go to Aurora and read, but it is a large, large project. Basically, you know what, now he is, yes. 
+
+22:17
+The way I like to discourse someone describe it to me, is it's not only as a physical kind of Not only moves in consolidation of sites but also practices and Aurora as a digital whole phase, 2 of that, I think there are going to be combined originally, but it was even too large of a scope, so it's kind of standardizing all the lab practices globally. 
+
+22:39
+Okay? Yeah, for some reason, I thought that that was part of knowledge, because you can't, you can't actually 
+
+22:48
+Yeah, again, I'm relatively new, but someone told me that, and it makes sense to me, so I keep telling people that so yeah, it's It's kind of and it's still an earlier stages, since stage one of the project, I would say it underpins everything we do, because we don't want to make any drastic decisions that is contradictory to that project. Because that project will change everything. 
+
+23:12
+Gotcha. So your team, are you, does your team actually do coding and development work or whatever the world works? 
+
+23:22
+So that's all they do okay. Yeah, yeah, yeah, I actually owned a strategy and playing team as well, which is unrelated to this so they own Em memory and And streams, which is a work manager platform in intech, but yeah, all our teams are developers. Okay. 
+
+23:42
+Yeah, so in Aurora, the data platform team is where it'll come into play. They're doing a proof of concept right now on. Basically trying to get the Data Structures in place based on kind of they've been spending most of this year looking across all our different Lens systems and trying to get a standard definition and building a glossary to then build out the structure within snowflake to host future. 
+
+24:11
+Okay, it's a future tool which is undecided, but none of that can be done, until all the limbs decisions are made, right, a lot of the architectural business process decisions are made, so I'm kind of waving a little bit on hold, until that which is very comparable to this table you're sharing. You can see it's always starts with the limbs and all that business process, it's a very nice parallel to compare the 2, and then once all that's ready, my team can kind of take it, and then anyone can take it and make their use cases in there Yeah, so it's actually a nice way of it's the largest example of this. 
+
+24:52
+So when we were talking about tmd in proxima there saying, well, okay, lab vanish, we're fine with them taking on this, because we already had that tornhouse. But have they proposed using something different? They might have pushed back and said, no. 
+
+25:03
+Please don't do that. It's against photora is going to decide, I guess Latvia just on the running. I'm not sure. 
+
+25:11
+I do notice whatever yesterday 
+
+25:13
+Yeah, so anyways, you know, it's It's the shadow over everything that we need to remember it that is very important. 
+
+25:22
+Yeah, yeah, it's it's a lot That is really interesting. Now, I So you said you were part of the Aurora governance council or 
+
+25:39
+No. So when I when we go to this meeting this deck, this is called internal research, digital government. It's called interim, because after aura, it will be formalized, but jj the art, the business inter manager for Aurora is the fourth person on the council on the small sponsor list, whatever they're called. 
+
+25:59
+So. It's my manager, Craig woman, it's Anita hrystal, and it's jj, yeah, it's in here somewhere, right? It's in the backup, maybe. 
+
+26:08
+Then, I know I'm sorry to go back to The person that you use there It is actually it's in the beginning. I'm sorry for Keep going. I don't know where we are there. 
+
+26:24
+Oh here we go. Yeah, see sponsors. Yeah, so rural is a big big piece of this. 
+
+26:30
+So jj's there to make sure that we don't overstep or do something that's contradictory to the direction he's steering. 
+
+26:37
+If I say. And I forget what the yachron is, but there's this Very nice acronym, it's like Yeah, wait, don't know what's my dad. It's builds. 
+
+26:56
+It's like reuse by build. 
+
+27:03
+I want to talk about, but I don't know what's called. 
+
+27:05
+Yeah, so anyway, the point is, build is always last right. 
+
+27:10
+Yeah, Frank, the mobile I. 
+
+27:12
+I should have some of the it, but I'm wondering is that is that changing because with AI as just decoding 
+
+27:20
+Yeah, not that I've heard, I yes, yeah. 
+
+27:23
+It's so much easier now. 
+
+27:25
+Yep, yeah, no, no, no formal direction. Because when I was hired it was, we were building a lot of stuff, and then last, probably 10 years, we were going more of indur. I don't know. 
+
+27:38
+But I don't think it'll change that much only because we're not a software development company. I disagree. I used to love doing the work here. 
+
+27:49
+And a lot of people left, because we don't do that work anymore. But yeah, it's a fair point. It's actually very steep observation. 
+
+27:58
+So Okay, so we don't know, I guess any other when we will know. As far as what's going on with lens, I mean, this is a question, I can ask all of those people, and I assure you, I will. I'm just curious if you have any feel. 
+
+28:14
+I have no idea again I'm not on the lap side, so I stay out of it. I have no dog in that fight. 
+
+28:25
+So if I need access right to like data Like, if I'm if I ask to kind of support Project Ara, in some way looking at this limbs. One dream to roll them all future state and pulse of data, right? And that data is currently in Lab managed databases, minus databases may also be exposed in about Are you like? 
+
+29:03
+How can I get access to the snowflake backed data or the SQL databases that contain everything. 
+
+29:13
+Yeah, we'd have to talk to the argate architect Wang. He's right there to make sure What you need, you would be the best person to talk with. 
+
+29:23
+And his name is gone, and he's in your team. 
+
+29:27
+These are our business. Data and application architects, attorneys say when we say beat at that's them, we don't have a teeth technology, but they ensure that decisions we make Loss research, it are aligned with best practices in immat. And so forth. 
+
+29:52
+So Yeah, it's probably worth meeting with them. But Yeah, so I have a question for you who and your team. How many people on your team are doing the same job issue? 
+
+30:10
+What are because I don't know if that's a fair question, but are you the only person doing what you're doing, or they're so several of you in the same title. 
+
+30:21
+So I'm the only one, so I'm This title, I think, but To be honest with you Keith, I am still learning what I'm doing so. That's fair. I don't know. 
+
+30:37
+I don't know exactly what I was really doing. I think it's a good question. 
+
+30:43
+Because I have the same question for you. If and when there's a rainy day, I need, so I don't want to live support. And I usually always have a house, and I'm just kind of curious about And do you all have like? 
+
+30:56
+You have 3 sites, someone has 3 sides and split up like that, or is it? Yeah? So of course it 
+
+31:05
+It doesn't seem to be in that way. Exactly 
+
+31:08
+Yeah 
+
+31:09
+It seems like one person is kind of dedicated for etc. One person is seemingly dedicated for E tech and both of those people are Not the same lip system, it seems like there's a gap coming up soon with minus Frankly, I'm still trying to learn what all of the different lens systems there are, I think, there are a bunch of objectillary connections and applications. And yeah, I'm just, I'm still understanding. 
+
+31:45
+Fairness. 
+
+31:49
+Well, hey, I really appreciate you being Keith. My brother's and won't plug you. You won't be the first line of contact for anything, it's good to put a face to the name. 
+
+32:04
+I totally yeah. 
+
+32:06
+Open dialogue when things do pop-up. 
+
+32:08
+Yeah, yeah, absolutely. Thanks for schedule. You know, it just We find that it's easier to just have one person, an IQ go through. 
+
+32:15
+Oh I can get confusing, sometimes kind of the my comments around that we do the same for my side too. 
+
+32:23
+It sounds 
+
+32:25
+Cool next meeting and welcome. All right, yes, same, you boy. 
+
