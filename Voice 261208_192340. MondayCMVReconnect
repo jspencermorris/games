@@ -1,0 +1,440 @@
+Speaker 1 (01:00)
+Dear, every 
+
+Speaker 2 (01:01)
+Hello? 
+
+Speaker 3 (01:06)
+Hey, everybody. Like this is like a camera, so that's why you can't see 
+
+Speaker 2 (01:16)
+I think we have 
+
+Speaker 2 (01:31)
+Yeah, okay, let's give several minutes. Think keys when champagne. Accepted the invitation. 
+
+Speaker 2 (02:00)
+Um, first and sorry for lunchtime in Houston. And for those feel free to have your lunch during the meeting. If you want Yeah, so we have keys. 
+
+Speaker 2 (02:18)
+We should I think we have most people here and yeah, I'm not sure Austin will John or not? But I think let's start. Okay. 
+
+Speaker 2 (02:29)
+So first we have. We have several new people to join the meeting. It's like we have says from the project team, I afford the meeting to him like, I guess he's interested, and we have Spencer from gl team so maybe yeah, an Oscars already have some interaction with the people here right? 
+
+Speaker 2 (02:53)
+I'm not sure if you would still like to introduce a bit for yourself and then Spencer. 
+
+Speaker 3 (03:01)
+Sure, yeah, for 
+
+Speaker 4 (03:02)
+We hadn't crossed past, I'm an it delivery manager working with major growth venture projects, so we normally stand up in it enablement effort along with the capital project just to look after all of the systems readiness for operations and supply chain as well as all of the it infrastructure, needed for the new assets. So working a number of things for graphite and then also trying to work just the integration As a result of the acquisition last year and then the pilot plant needs have come up in the meantime as well. 
+
+Speaker 4 (03:36)
+So Trying to be that safety net 
+
+Speaker 2 (03:41)
+Yeah, thank you, Spencer. 
+
+Speaker 3 (03:45)
+Hey, everyone, I'm Spencer. I am joining as lib's ecosystem lead, so I'm working with Claudia in her group. I think I've shouted with a number of folks on the call. 
+
+Speaker 3 (04:02)
+If not, we'll be in context here and again apologize for not having my webcam on. I'm missing a webcam today, so looking forward to working with you guys. 
+
+Speaker 2 (04:15)
+Yeah, thank you. Hi Claudia thanks for joining. 
+
+Speaker 5 (04:20)
+Hey, hey, Johnny, for you and hello, to everybody else, I think you guys saw me last time and I'm trying to turn on my camera and there it is, so I think Most everybody on this phone call. We've had Sort of interaction, perhaps, but if not, I think, you will know that I am a recent ad to the digital and business enablement team. I am leading the team. 
+
+Speaker 5 (04:48)
+I'm the manager of the team. But you know, this team, we just stood it up, I guess a bit ago, but you know, we had been, I guess providing the service that this team was going to provide in some way shape or form in the past. So there were other players, but you know, pretty much similar sort of if you will. 
+
+Speaker 6 (05:10)
+So after 
+
+Speaker 5 (05:12)
+And so anyway, if I hadn't met anybody on the line, hello, and looking forward to continuing to work with you. 
+
+Speaker 2 (05:20)
+Thanks a lot. Yeah, so I think it's obvious for good meeting as actually, we have all the parties involved in this whole roof actually in this meeting today. So Let's start from the back. 
+
+Speaker 2 (05:39)
+I would just reconnect with a bit of background then we will go to the follow-up from last meeting. Okay, so I believe most of you all, see the charts I'm showing. Right, so we have been, I mean, this is kind of we had some information based on the truck developed by who I'm right. 
+
+Speaker 2 (06:05)
+So for the bottom I prepared we have talked about. This is mainly related to the pilot operations. So as this team is working, the pilot part right, then the bottom part is actually in the product data integration. 
+
+Speaker 2 (06:20)
+We are talking about, and we have we asked during the last meeting we had discussions about the whole floor and for the sub activities, like we have several follow arc from last meeting, mainly we'll go through the table and actually sex a lot for keys to generate the table for this flow, right? So the floor is just to reconnect. We have the data flow from pilot from SDC tag, and as well as both bad foot lab, which is part of emacs, and soots, happy laps. 
+
+Speaker 2 (06:58)
+So before I go to the follow-up, I'm not sure if you have any further questions about this. Okay, so we did go to the key photo app. We discussed the last time, so I'll start from the So for the very several for our first year, it's about the Patty data so Patty data, the first priority is about April and averon coinsel testing, so for this one, yes, we would like to check and align on the data template format with Abrams, so Patty, this part we had file. 
+
+Speaker 2 (07:39)
+At the pink to join the discussion with our key contact towards April and we go through the data, and I think the conclusion is currently all the data they are providing under a standard format. The only thing we need to do is in future we can ask the aid room to embed the patch ID into the name. Then it will be ready to for the as a standard report, so this will adjust to put a green The second key part I updated was both bad foot part data and Aro data. 
+
+Speaker 2 (08:13)
+Okay? This is about the flow of data from Bedford Park and the real supply, we take the average console as the main high priority to go to the target and get alignment. Like, what will be the way we would need to create for the data flow, leverage, or other way? 
+
+Speaker 2 (08:35)
+That's why, for this purpose, actually, we had a separate discussion with Claudia. And later also we had some discussion with revenues. So this is a part actually. 
+
+Speaker 2 (08:45)
+We would like to get alignment towards gl to see for this data. 4 masters from the bed for park. And one key message from a room, as the short-term solution is, their guidance is for us to go to lab vantage, or it's preferred to go to either way. 
+
+Speaker 2 (09:06)
+So this one, I'm quite yellow, but I think Claudia and Spencer can comment more about this part. 
+
+Speaker 6 (09:13)
+Yeah, I think, from my perspective, I think the one thing we need to follow-up on right is, and this is I just, I think, you know, our team is just warming, and Spencer just came into our team, literally like less than a week ago officially into our team, you know, less than a week ago I think from my perspective, what's going to be important is to understand when we break in third party data into lab vantage. Do we have things like, you know, data governance, do we have things like, you know, some sort of a minimum data, you know, quality requirements, you know, do we need to have some sort of a store, you know, authenticity, do we have, you know, how do we manage security and access and things of that nature, right? 
+
+Speaker 6 (10:05)
+I think would be important for me to understand but I think those were the things that I guess had a more detailed level that I'd like to understand how it's working today, I understand we have other integrations with third party data, but I think understanding, I guess if you will, our approach can understanding it. You know, do we do we have some minimum requirements? If you will to bring data into that advantage of that nature. 
+
+Speaker 6 (10:36)
+And if we do, you know, just the state of meetings requirements then you know, then we can we can we can move forward. And I think that's the information that Spencer was going to try and check-up on based on other third party data that we have in lab vantage. I don't suspect. 
+
+Speaker 6 (10:54)
+You've had yet the opportunity Spencer to look into that, but I want to leave you to comment on that. If you have 
+
+Speaker 3 (11:03)
+Yeah, I would say that I don't know if we have A defined. I would say, set of requirements for bringing in data of this nature. I'm still kind of learning the process. 
+
+Speaker 3 (11:16)
+My understanding is that there is solutions for bringing in third party laboratory data into advantage. So I think there are It is technically possible to do so. The structure around what that data looks like is not completely clear to me yet, right? 
+
+Speaker 3 (11:37)
+How does that Interface with our quality system, how does it interface with our data governance and master data process? I'm still looking into that. 
+
+Speaker 7 (11:50)
+So does it does that sound like like we would prefer to go to that vintage? Is that right? It's just that we need to figure out how exactly we get into that vantage. 
+
+Speaker 7 (12:01)
+The reason I'm asking is if we're not going to let vantage, then we need to have an alternative solution, right? But if we're determined to go to that vintage, then we don't have to worry about like alternative solution, we just need to figure out like what's the requirements to get into an advantage Like, you guys plunged happiness with like the data structure. If it's not the advantage, then what does that solution need? 
+
+Speaker 7 (12:24)
+I'm just trying to like, make sure we're not doing duplicate work. 
+
+Speaker 6 (12:29)
+And yeah, sure, I think the answer to that is, I think it depends, right. Unfortunately, we had gone with the assumption right? That because we had brought in other third party data into lab banchins that we should check that out and just make sure that we have, you know, as Spencer, well, put it the right way. 
+
+Speaker 6 (12:48)
+Right? Pictures in place to make sure that we're doing that correctly, right? Because why invent a new way, if we are already using, you know, an existing way, right? 
+
+Speaker 6 (12:57)
+I think that's that's kind of like we were trying to to use what we have. If you will. But you know, does you know, depending on what we discover could that open the door to do a different way, absolutely, we'd have to kind of chat about why the existing way is not the right answer, and then we can kind of figure out where do we go next? 
+
+Speaker 6 (13:16)
+But I think that's the thought. Process, as I understood it from previous discussions. 
+
+Speaker 7 (13:21)
+Got it. Because we're also having like discussion with fun, because like with the third party lap, they're currently sure employees, so we're trying to figure out, is there a process to get data from share point into data bricks, for example, so it sounds like we should still continue to, like, understand or at least scope, what that process might look like while we like finalize the say, which one is the best route is that the correct understanding I still have both left vantage way or share points through snowflakes, just to understand both routes, what's needed from the data side, as well as the process side and then we can make a final decision on which is the best round 
+
+Speaker 6 (14:00)
+Again, to be Frank, I mean, I think the question also is like where what way would be more advantageous, right? I think that's the other question that's going to come into play right? If we do have the right structures in place, and the advantage to bring in this data if it makes sense. 
+
+Speaker 6 (14:16)
+If we ever have the right guardrails as well, you know, why would we want to go that route Vs any other route, right? I mean, it does, it does? I would imagine from a technical standpoint, and I think our folks in I teach can validate that it would eliminate an integration point, you know, with another If you will, you know, system, right, which certainly would be advantageous. 
+
+Speaker 6 (14:42)
+But I think other than that, are there other advantages? I really honestly don't know, and I think that comes back to some of the research that Spencer's doing right in terms of like the guardrails around the data. Or what happens to it, you know, in lab vantage, you know, that sort of thing. 
+
+Speaker 7 (14:59)
+Yep, but just to yeah, from our preference perspective, going to that vintage, obviously would be the best because then once we migrate from like vantage to snowflakes, there's going to be a standard process Vs if we go to like third party lab, to share points to data to snowflakes. There's always going to be like that exception is difficult to keep tracks out. Yeah, if we can go through that vintage, that would obviously be the best scenario. 
+
+Speaker 6 (15:25)
+Yeah, and I'm sorry, Connie, if your expectation was in this meeting, we would have an answer for that. Yeah, we don't 
+
+Speaker 2 (15:33)
+Do you attack the Spencer? Last Friday I know it's no confirmed answer yet, but I still yeah, plan to have some meeting for us to on the same pace. And but as I mentioned earlier that because of the urgency of the whole workflow, I'm not sure what's if cloud year expensive, you have any rough timeline, like when we'll be able to get some alignment. 
+
+Speaker 3 (16:03)
+I think we can have some alignment as to whether or not this that lab damage is the right solution, certain why I would think by the end of this week, actually getting that that is another question, because again, I don't know what that process fully entails, I don't know how involved it is, or how difficult it is to get into laptop, so I can't really comment on actually getting it implemented into lab vantage. That's a bit of a different question that I can't not really well prepare to answer at this point. 
+
+Speaker 2 (16:36)
+Sure, things certainly. 
+
+Speaker 6 (16:41)
+No, I was just saying, fair enough, that's true, right? I mean, the implementation is very separate from the questions, I think that were being raised right now, I think we just want to strategically know this is the right solution. And then once that happens then we can kind of figure out what does it take to get? 
+
+Speaker 6 (16:53)
+It implemented, and what is that time estimate? Look like? 
+
+Speaker 7 (16:56)
+Yeah, then we're already very helpful because I think I mentioned all right, like putting it in a share point, and then just getting it out into a data product, at least for me. That's pretty fragile like if you move a share point or somebody have access that suddenly not as nice of a solution as if we go into that vintage 
+
+Speaker 6 (17:14)
+Now all that said, I mean, you guys are going to have to guide us. You know, on on what your project timing looks like, right? What have we made commitments on that sort of thing, right? 
+
+Speaker 6 (17:26)
+So that we also don't I run into an issue, right? I mean, in other words, if from a business standpoint, you know, we're losing money for because it's going to take us too long to implement the solution that we believe to be the right solution, then we have to have a conversation. 
+
+Speaker 2 (17:44)
+Yeah, yeah, so based on the situation of succumbing on holidays and people taking leave right, so I would set a regroup for us to have a regroup in the early January. Okay, then we can have discussion together about this, and hopefully at that moment until we can have clearly also like a goldel. Advantage or the other way, then I think we still have some time to, based on the one kill end of 1Q timeline, we still have enough time to implement this ways. 
+
+Speaker 6 (18:21)
+Yeah, yeah, it sounds good. And I think just because we have a meeting scheduled for next for next for next month, right? In January doesn't mean that we can't communicate via email right so if yeah, yeah, sure, you know, Spencer, finds out more information, I'm sure he'll be sending an email to this group and kind of letting you know what, he's discovered, you know, just so that everybody's in the know. 
+
+Speaker 2 (18:41)
+Sure, sure, that's perfect. Okay, thank you for this part of STC tech data. This is ongoing. 
+
+Speaker 2 (18:51)
+So we are still working on that. But there's no question mark for this part okay for the business data. Kentucky lab, these parties mainly says it's leading the conversation right so here in this workflow, we'll put like a me or put a light here, but I'm not sure says if you have any comment about this. 
+
+Speaker 2 (19:16)
+No. Okay. So we'd like to share a big update about this, or we can talk in future. 
+
+Speaker 4 (19:25)
+No, we can talk in the future. I'm not sure what you're asking right now, this person obviously, and I follow-up tag, so 
+
+Speaker 2 (19:32)
+Yeah, yeah, sure, sure. 
+
+Speaker 4 (19:34)
+I'm a little bit disoriented right now. 
+
+Speaker 2 (19:36)
+So thanks a lot, so sure it's basically like for us as product data integration, we mentioned like once pilot has confirmed flow. Like if it's confirmed, they will use levelantage or other way, then we'll need it help to connect some data with pilot to lab, right. But here we will leave. 
+
+Speaker 2 (19:57)
+Our sales team to update in future 
+
+Speaker 4 (20:03)
+You got you got some references there responsible, let's touch base offline Connie, because I'm not sure that implies that something else has been worked, or in process in parallel to some of the other things I've been working, I'm not sure what this is. 
+
+Speaker 8 (20:17)
+Seth I put those air, it was just the best guess about we were just trying to make this more clear for everybody. So don't don't take it too literally. It's gonna be updated to live document we're just trying to really highlight that global Ops. 
+
+Speaker 8 (20:28)
+It might have a role here. It turns a pilot plant. 
+
+Speaker 4 (20:36)
+Okay, let's talk off line Keith, because that's that's that's filtering me right now. 
+
+Speaker 6 (20:43)
+I'm not sure that 
+
+Speaker 2 (20:45)
+Yeah, so this is just reference information for the team, okay, for us to know the status of the pilot lab data. But we are not kind of steward or something to do with this pilot workflow, okay? 
+
+Speaker 6 (21:02)
+All back, said, right. I think what Seth is freaking up is a good point. What I'm going to say is this Seth, just to give you some background, you know, in all fairness, I don't think you've been part of this approach or process 
+
+Speaker 4 (21:14)
+By the order of a whole bunch of conversations around this so this seeming like it's a good parallel to that I'm lost. 
+
+Speaker 6 (21:20)
+Yeah, so this is this is kind of new, so what we're trying to do is part of the interim governance that we have for any changes to the, if you will research ecosystem, we've come up with this template where we can kind of log for our own internal purposes. Right to try and figure out good clues, what needs to be done for this to happen, and who's responsible for this, right, so I think keys took a stab at kind of laying this out for us just, you know, as the starting point, but I think your point is, you know, maybe we kind of need to look at this and kind of break it out, maybe a little bit differently, maybe things aren't quite stated here the way they need to be stated, and all that sort of thing. 
+
+Speaker 6 (22:00)
+So I think there is an opportunity even to be Frank geez, from for my team, right as I was talking to Spencer, last week, to kind of look at how this is kind of stated, and make sure that we are really clear on what is the action and who has the action, and then you know, there may be conversations that it' we need to have on why that team has the action and all that good stuff, right. I mean it's not just putting it on. Here right, but also there maybe have to be additional conversations to get alignment on, you know what we kind of if you will lay out here as the steps needed to complete this activity. 
+
+Speaker 6 (22:39)
+If it will 
+
+Speaker 8 (22:41)
+Like I was just trying to help this group get organized. I don't know anything, except to the pink, so make the top 4 rows or add more, make it your own, I was just trying to keep the group organized and move along, so no Seth, change it, delete it, do whatever you want. We're just trying to say in it, we can't do anything until quite a few things are done, and we're trying to understand what those things are done, hence the dependent activity of the second last column that was this main exercise. 
+
+Speaker 4 (23:08)
+Size here, yeah, and I think out in the same boat, right? So part of part of what's got me thrown a little bit as the global offside team, I couldn't tell if that was other other teams that already been engaged with some of this, because that's kind of outside of where I'm where I'm sitting if you go back to the flow chart Connie. So the One piece of this that I'm Aware of or somewhat involved with this the pilot plant to the dcs, we're working that with some of the site resources to try to get a historian put in place, you know again, DC's PhD aren't quite accurate, but if we consider that that database as a historian, we're working that The other part that's in question is the pilot lab data going to lab vantage, that was our A bit of an assumption or planning basis, just given that the commercial lab is not in place, we aren't expecting to have sample manager in that time frame in first-quarter next year if lab vantage was already being used in some way for graphite related data, we 
+
+Speaker 4 (24:15)
+were looking to leverage that in some way. To help the pilot plant earn some things last week that there's some other Requirements potentially around some of that lab data that we need to run the ground and really decide if lab advantage is the right solution, or if there's something else already in existence, kind of same thought process, but already in existence that we can leverage as a limb system for the pilot plan. That's a that's an open question right now. 
+
+Speaker 6 (24:46)
+Okay, and Connie, I don't know if the discretion that you all had with Jose's team was at all helpful in kind of Landing what the right approach should be from A If you will, systems and tools perspective 
+
+Speaker 2 (25:07)
+I had to offer which parts are Oh, how did Amir says? It's leading all of this conversation like-for-like montage? I'm not sure says, if anyone from a house cloudy's team, you need help from all 
+
+Speaker 6 (25:26)
+No. 
+
+Speaker 4 (25:27)
+It was part of the part of what I mentioned I didn't call you and team were in the conversation last week where we started talking about sort of the overlap with operations and the QA lab for the pilot and those kinds of things where their needs around some of that data were a little bit different. Than what you needed from a product standpoint, right? Yes. 
+
+Speaker 4 (25:46)
+Yes, that's what drove the question mark there that we still have to sort out. No, we haven't sorted that out since whenever that was middle issue of last week. 
+
+Speaker 6 (25:59)
+Yeah, yeah, yeah, yeah, and so maybe maybe I'm I was confused, I'm sorry, honey, so I had talked to Sydney. Who was obviously working, you know, the bracket pilot plant and she was asking, if you know, the the way that, you know, they were planning on on using the tools and systems was the right way and she wanted to learn more on our typical setup or pilot plants. I had asked her to check with Jose vego romance, who has some expertise and has been as some expertise on it, and that's why I had mentioned that so I don't know what the relationship is between what you're working on and what Sydney is working on. 
+
+Speaker 6 (26:51)
+But I know that both of you had engaged us, and so I was just trying to kind of bring that forward. 
+
+Speaker 2 (26:58)
+And now I got your point to sorry for the Sydney is the one for power plant, so I'm working more for the bottom plant, but in future we would like to integrate a bit of piloted data right? But for pilot operation as a great box I put here, this is all under pilot side like Sydney. Is the one okay? 
+
+Speaker 6 (27:22)
+Drink it. 
+
+Speaker 1 (27:23)
+Okay, but let's just say a cloud. But the Connie club made just make sure we're all clear because I don't set this work and hard to kind of tighten all this down. I mean they're really very related efforts here, right everything in red as well as what Sydney's looking to pull together to help a process and product connectivity and trending And then a portion of that lower box in red, right is what Connie's looking to pull together with all product data below that and so like the linchpin, if you would between the 2 efforts, I think ends up being the data coming out of that Kentucky pilot lab, and I think that's the challenging part of right setting, getting the right folk and capability together that we're able to get that data, where it needs to go. 
+
+Speaker 2 (28:09)
+No, yeah, of course, no. 
+
+Speaker 4 (28:10)
+Yeah, and I think really the linchpin mic is tying things up between the operational needs of the pilot plant and what y'all need from a data product. Graphite, product data. Because it's overlapping data in some ways. 
+
+Speaker 4 (28:29)
+But how are you, you know, how is that data being generated and captured. What I heard last week is that lavantage works for your purposes, right? Someone, what you're doing the lab data results today. 
+
+Speaker 4 (28:45)
+When that is coming out, when that's being generated by whatever pilot processes, the data output is what you need for your purposes, product development purposes. But heard that the linking of some of the data results and kind of how that has to get managed in my vantage may be a challenge from the operational aspect of the pilot unit and the lab there at the Kentucky set right? So that's the last piece is what I think comes back around to Isla vantage the right tool for that. 
+
+Speaker 4 (29:18)
+What else do we have available to us in the ExxonMobil ecosystem? 
+
+Speaker 2 (29:24)
+Yes, so there is 2 coppers here right for pilot operation. That's a top priority provers. This decided on which is the best way of course, everyone is only a choice, but it's not the confirmed thing, right? 
+
+Speaker 2 (29:38)
+The second purpose we're talking about is what I'm trying to do is for the integration of product data, which part of this will be from pilot, but it's not necessary to build advantage. We'll need to find a way to connect, right. Of course, we are walked together very closely with Sydney, but I'm just only saying for the top part of the loop address Sydney is the one lady and I was satisfied at the bottom. 
+
+Speaker 2 (30:05)
+We are like especially for the lab data. Therefore, some party this team is mainly working on, okay. 
+
+Speaker 1 (30:16)
+Yeah, it's just I was trying to want to go ahead, because I was the trying to see as members of your team, what Seth needs to kind of help address the Yeah, you know, she's looking for I just want to keep the efforts linked, you know, he's done a great job to try to put all on one page. Do we have the right? You know, can we capture the effort that's necessary for Seth us to find out in this group. 
+
+Speaker 4 (30:38)
+I mean, quite a certain book you're in sight. I think after the conversation last week, I think we have other Possibilities that we have to stress test some of what we talked about with the live vantage process. Or that's not Has likened to be the right answer, right? 
+
+Speaker 4 (30:57)
+It gets there from a data standpoint, but when you look at it from the day-to-day and trying to set everything up. I think that was the problem from the lab perspective and operations perspective, so I think I'm back to talking to like Sean Miller and Caleb, and some of the others that are going to be on the ground operating the pilot plant and seeing what other system options do we have is probably supported by other parts of emotarily. The research act to your mobile apps obstacles 
+
+Speaker 6 (31:30)
+Yeah, but this conversation by the way, guys has helped me. So thank you to the 3 of you. We're getting I mean, I was trying. 
+
+Speaker 6 (31:36)
+I was like, how are these related? Thank you 
+
+Speaker 2 (31:43)
+So I think for the bottom data applications part, we don't have any action yet, right? So 
+
+Speaker 8 (31:50)
+Yeah, those what I'm trying to represent guys is we can't do anything with our data products to enable the end solution and adhab, until the ones of are in place right now, we can start doing something in parallel, potentially, but what will really help me, Connie is getting the dates on here about when we can expect to be done. So I can plan my team's work. I can be planning 3 months chunks, so by February you think we'll have some of this stuff maybe we can start on on 5 through 8, right? 
+
+Speaker 8 (32:18)
+So that's what I would you could help me start putting some delivery dates that are, I mean, I see some here now, but from the discussion today, I don't know if in three weeks or two weeks, we're going to have all this done, which I see year in 26. So that would help me that that's. I'm just kind of waiting, and we'll stay in tune. 
+
+Speaker 2 (32:39)
+I would say, the first thing is, we are maybe several weeks to confirm. I mean, if life languages the right way, I would expect another several weeks to connect to the data. It's helped to create the activity in the limbs, right? 
+
+Speaker 2 (32:56)
+Then we need to have back for park and someone to input data to recognize this. I would expect several weeks at least 34 weeks. Based once we have done, we actually have, if we go through lung bunch, we will have some majority data coming from land manage the pilot, we'll cheat separately, right? 
+
+Speaker 2 (33:19)
+So for those actually, then we can think about how to Create for the data part, because these are 56 is actually yeah. Depending on the 1 to 34 year per year, right? First of all, we all, have hope we can have 1 to 3 at 10. 
+
+Speaker 2 (33:41)
+Data feed in I would expect at the early January early February as earnest. 
+
+Speaker 8 (33:48)
+Yeah, our next program acrement, which we plan for starts in the middle of February, so I'll plan to slate at least my data team to do some work then so that's good to know. But yeah, keep let's keep updated and synced up to make sure we're not gonna have delays. 
+
+Speaker 7 (34:02)
+So funny, would you expect the stc and B.Tech data to being advantage before the avion and the backboard data, since that's ongoing, already 
+
+Speaker 2 (34:12)
+So first, the stc depends already already 90% in system in limbs already. Okay, it had once we've talked a lot like if we can still catch the timeline for the before year end to create everything so basically I would say, currently, 90% of me tech testing var, so it's already in the testing mode in the limbs, so it's created in the limbs, but not in the production version like we are testing those once or testing finish, then you can quickly move those to the production, then the operator team can start using it. 
+
+Speaker 2 (34:49)
+So we were planning here, and I would say, we are seeing some delay, I hope we can have everything ready in January. I would say 
+
+Speaker 7 (34:59)
+Yes, it sounds like like at Ford and avy obvious, there are third parties right just once we finalize lap vintage, and getting them in there just to sort it out February might be maybe, but probably challenging. I mean Versus stc, and B.Tech sounds sounds like something that could be ready in February in that vintage. 
+
+Speaker 5 (35:20)
+Well, and let me ask this question, okay, so and educate me here this group, if you have this information so are we talking about configuring lab vantage to be able to do these, if you will tests, you know, related to this project. And that is what we're talking about in the third item. We're listening here, or are we actually talking about having that 
+
+Speaker 6 (35:50)
+The configuration in the system actually running some tests so that you have data and you can port some of that data. But what are we talking about with right here? 
+
+Speaker 3 (36:00)
+If I can try Coney and then you correct me if I'm wrong, but my understanding about item number three, here is essentially defining the test methods, the data surrounding those test methods. So what are the equipment that are being used to collect the data? What are the properties that are being measured et? 
+
+Speaker 3 (36:21)
+Cetera, and then the associated metadata, so we refer to that as master data, and my understanding is that this line 3 is essentially just defining those 20 or so tests and then configuring the master data in lab vantage. So that folks in the laboratory can actually like carry out that testing 
+
+Speaker 6 (36:47)
+Yeah, my concern right with that Spencer is What's the timing between having that master data configuration done? The folks actually running the tests in the laboratory. So that You know, Keith can then do number seven Cos. 
+
+Speaker 6 (37:09)
+If there's no data, then what is he going to? 
+
+Speaker 8 (37:13)
+Yeah, exactly Wilson. Yeah, that's all you're right, because we already have connections to snowflake to flat management, and we've seen it in the data's. 
+
+Speaker 2 (37:22)
+The correct. 
+
+Speaker 6 (37:24)
+So help me with that Tammy, I'm sorry, guys. I'm just, I'm a little bit slow. I don't know the business process, but I need help. 
+
+Speaker 5 (37:31)
+So 
+
+Speaker 2 (37:32)
+I'm trying to see if I understand correctly so far the ccb are currently they are all running, they are all run, simply testing it's all running. Okay, it's not like a we are creating new method. Okay methods are already there, so data already there the only difference is the S Tc is. 
+
+Speaker 2 (37:51)
+Already utilizing links for people like me called you to raise requests is to utilize links to raise requests and upload the data, check or data. For Beethoven majority of testing that we are still using offline system Excel or share point to transfer those data but testing already there. Okay, so once I in January, if we can have all the massive testing methods in big tech ready in links, we will encourage all people to start using links to raise requests and for operators to upload the data directly to limbs. 
+
+Speaker 2 (38:32)
+Therefore, the request to download the data from names to use the data rather than to use the offline Excel or share point. 
+
+Speaker 5 (38:41)
+Do you intend to put in the Excel or share point data into limbs once semester data? There's 
+
+Speaker 2 (38:48)
+No, we are not working, we are not targeting to feed the historical method into that into the links. We'll only start collecting the new data once the method ready in links. 
+
+Speaker 6 (39:02)
+So so do you mind 
+
+Speaker 5 (39:03)
+And Spencer's, taking a follow-up to understand When we're going to finish the configuration, the master data for I mean, whatever whatever B.Tech or stc master data is left because what I'm worried about it again, you know, the master data isn't going to be ready, let's pretend 
+
+Speaker 6 (39:23)
+I'm throwing this out there. 
+
+Speaker 5 (39:26)
+Mid January right or end of January, and then like, you know, that doesn't give the researchers test enough time to run their methods right and actually generate data so that Keith has something to work with. 
+
+Speaker 6 (39:41)
+What I'm worried about I mean, and again if I don't even worry about it, and you're telling me you're wrong, buddy or anything, that's soon that's fine. 
+
+Speaker 2 (39:49)
+Yeah, but I also thought Spencer that would be helpful for to work with his Zenia together to make this happen to be very honest, it's this law for big tech part to move all those metals to the names, so it'll be very helpful if expensive, can work together to make that happen. 
+
+Speaker 5 (40:11)
+Yeah, yeah, and center actually won't be doing the work right. But what I kind of even understand trying to understand is like, what does the timeline look like, right, how long is it going to take? What's left to be? 
+
+Speaker 5 (40:21)
+What has been done? What has 
+
+Speaker 6 (40:23)
+You know, and what will it take to finish the remainder of the work right? Because that will help us. Articulate, a good story that you guys right? 
+
+Speaker 6 (40:33)
+I'm not sure I understand the story right now. 
+
+Speaker 2 (40:36)
+Yes, that's correct. 
+
+Speaker 3 (40:38)
+And I got it. Yep, I will. I will follow-up and try to get that information and provide that clarity. 
+
+Speaker 2 (40:46)
+Okay, I think that's basically for today, so I will send another meeting in January. But meanwhile, just feel free to send email and to connect with me and always people, we need it, okay. 
+
+Speaker 6 (41:02)
+Thank you very much. Appreciate everybody helping out and collaborating partnering with us. 
+
+Speaker 2 (41:07)
+Thank you. Everyone. 
