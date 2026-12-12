@@ -1,0 +1,1478 @@
+Speaker 1 (00:05)
+Okay. That's that's part of the testing procedure, or that's a separate thing is that the prethickness measurement or the pretest thickness meas. 
+
+Speaker 2 (00:16)
+Yeah, but that would be done way before when samples were received. If I had received samples today, I don't know when I'm gonna actually receive testing. 
+
+Speaker 1 (00:28)
+Ah 
+
+Speaker 2 (00:29)
+I just record all the thickness rejoined inspection. I'll take the pictures, keep them in storage and when that particular business requirement comes out. That's when I use it. 
+
+Speaker 1 (00:42)
+Okay, so you're just want to make sure so 
+
+Speaker 2 (00:46)
+That can be done. 
+
+Speaker 1 (00:48)
+Yeah, I mean, I think it can be done. Do you need to record but you could record the thickness and upload the picture when it's tested too right even if you collect the data beforehand. So yeah, I think 
+
+Speaker 3 (01:07)
+More likelihood the chance of it getting lost on the folders if we don't have folder. 
+
+Speaker 1 (01:13)
+Okay, so then you could, you could create a test? I mean, like Aaron, we met with someone named Aaron Sadler earlier and he was kind of walking us through Midas, but you could, it just depends on how you set it up, how you would want to set it up because I think there's different. Workflows, you could use to Decide when and how you collect the data. 
+
+Speaker 2 (01:46)
+All the questions that you had, you can ask it to Sam for type of potential to the use and etc. 
+
+Speaker 1 (01:54)
+Okay, okay. 
+
+Speaker 2 (01:55)
+Don't really have the show. I'm a bit more inspired as sports lap management exercise. 
+
+Speaker 3 (02:02)
+I've used lab view only to order chemicals a few times I've ordered them when someone else does. I have not seen mine as yet. Okay, I know we're migrating all of our chemical inventory to minus. 
+
+Speaker 3 (02:14)
+I just haven't seen it. 
+
+Speaker 1 (02:16)
+Yeah, that's what I heard too I heard you guys used to use lab wear, and then now your day because that one's going away. They had like a whole migration thing, which is a huge deal, right? Yes, it's ongoing right now. 
+
+Speaker 1 (02:38)
+So And then those were going to go into Midas. So my thing is, I don't really know enough about These systems yet to really make a specific recommendation. But my thinking, my cold eyes thinking is like, well, if you guys are already getting trained up on using minus, which I don't know if you are like, that's an assumption. 
+
+Speaker 3 (03:06)
+How I don't know how 
+
+Speaker 1 (03:08)
+Yeah, yeah. 
+
+Speaker 3 (03:10)
+So right now there was a meeting to have those one person from each lab, go to the meeting so they could migrate all of our current chemical inventory to minus. So only one person from each lab knows how to use my training Tr. 
+
+Speaker 1 (03:25)
+Gotta. Yeah, yeah, I mean, I'm not, I'm not super surprised by that. That that's the chemical inventory stuff is like. 
+
+Speaker 1 (03:40)
+So is it chemicals only or is it also because I heard that you guys do you have like chemical storage? But then I also heard that you guys have like a lot of material storage too, which I don't know what the difference is. 
+
+Speaker 2 (03:55)
+I would categorize on our coding samples 
+
+Speaker 3 (03:59)
+I don't. We don't report those in anything other than 
+
+Speaker 1 (04:05)
+Okay, okay. Interesting, okay, well then, that 
+
+Speaker 3 (04:09)
+Some of our chemical samples that we get in from different vendors do not go into lab, wear or minus. 
+
+Speaker 1 (04:19)
+Wait, what's the difference? 
+
+Speaker 3 (04:20)
+Because it's a sample and not a chemical so we could. I don't know if it's still the same, but at last, I heard chemicals were something that we 
+
+Speaker 1 (04:31)
+Hey sashana, long time to see good. 
+
+Speaker 2 (04:36)
+I see. 
+
+Speaker 3 (04:38)
+Okay, we'll call there's something that we have to order and maintain the views on the regular samples or stuff that are sent in and aren't used by test based ones. I have a sample of small as like 5 Mills or a 100 Mills or 500 Mills, or in some cases, 10 l. 
+
+Speaker 1 (04:56)
+You just never know, could be anything. Yeah, okay? 
+
+Speaker 3 (05:00)
+And we get so many samples in it to be very hard for us to maintain Figure out what's being used. We win because we've never been very good at maintaining our 
+
+Speaker 1 (05:13)
+I think that's every sight. 
+
+Speaker 3 (05:16)
+I'm not trying to feel us into the bus, but we have not been fair. 
+
+Speaker 1 (05:19)
+I think it's just inherently difficult. Everything is inherently difficult, but Okay, so taking a step back so I just want to introduce, so I'm i'm coming into a new group, there's a brand new group I'm new in the new group I've been in the new group for a week, the new group has existed for a month. But what it ISIS called digital business enablement. 
+
+Speaker 1 (05:46)
+It's part of global lab Ops, and our whole thing is trying to prepare global this future Aurora thing, which I don't know if you guys have heard about 
+
+Speaker 4 (06:00)
+I heard. 
+
+Speaker 3 (06:01)
+I heard about 
+
+Speaker 1 (06:03)
+Why didn't he hear about it until a week ago? So basically, it's this massive whole corporation wide project to Make people speak the same language across different sites that's how I'm thinking of it, like, I don't. I mean, everybody's kind of doing their own thing and they're doing different things. 
+
+Speaker 1 (06:26)
+So they have to do their own thing, but communicate like being able to like talk in the same. Language is really important, so My team is kind of like working with the Aurora people to prepare for this future where they're trying to use fewer systems like fewer digital systems. So that like It's just easier for people to maintain, and like It's it's just like every site has their own system for doing things. 
+
+Speaker 1 (07:04)
+And and it makes it really difficult to know what's going on. So like, for example, Clinton, which is slowly being moving down to Houston, they use Midas for a lot of stuff, but then the Houston campus was using lab wear for a lot of stuff, which is also going away but then B.Tech was using lab bandage for a lot of stuff. And it like goes on and on and on. 
+
+Speaker 1 (07:33)
+So I got introduced to Vishaka, because there was a ask around making the data at Friendswood, more readily accessible and searchable, for folks in her group so that they could have clearer, like, you know, personnel transitions and just greater transparency of information. And so 
+
+Speaker 2 (08:05)
+Just a week later. 
+
+Speaker 1 (08:08)
+Just an anonym, metallics, part And so So my supervisor heard about this and talked with the Aurora people and they talked to me and it seems like what kind of the need is very similar to what is a limb so laboratory information management system which is like a general repository for storing information. Yes, it is a necessary evil sometimes. Yes, so a lot of laboratories historically have used one limbs Vs another limbs Vs like, I heard today. 
+
+Speaker 1 (08:54)
+I was talking to someone today in Bedford Park, which is another lab. We have, which I didn't know they exist until today. It's in Chicago. 
+
+Speaker 1 (09:04)
+It's in Chicago. 
+
+Speaker 4 (09:07)
+Oh, okay. 
+
+Speaker 1 (09:12)
+So they're using Lotus notes for their data storage. But The point is, like if we, if we have engineers who are like moving from like carbon materials to materials integrity, to whatever, it's harder on them, to like, learn a new system every single time and so yeah, it's all fun. But this is the purpose of this new organization, the digital engage or digital enablement organization that I'm just joining. 
+
+Speaker 1 (09:53)
+Is to help prepare? The broader organization for this future where we have fewer tools. And so the number one thing we want to hopefully try to do is at least not make new tools. 
+
+Speaker 1 (10:11)
+Use the existing tools that we have And so I know, I know, Vishaka, you've been working with HCL, is that what their name is? Hdl, and do they know about the HCL stuff? This, so do you do? 
+
+Speaker 1 (10:27)
+Do you want to explain like what that background is? 
+
+Speaker 2 (10:32)
+On high level, I was trying to Shift our data towards share more important, where we'll have all the sample numbering existing there that shares reserves the evaluation part and that make it accessible to all the non medicine members so that they have information, we don't revit any test in future, in case there are lack of personal changes, or If it's because it holdings, we just a lot of different products all the time, it's very difficult to dig up information on a particular product and different types that we conducted over time. 
+
+Speaker 2 (11:11)
+So it was just an easier way to make it a centralized view of everything, including sample number, because in progress that are shifts? Input information on all the observation review, so we don't have to 
+
+Speaker 1 (11:31)
+Emails, yeah, lab land. 
+
+Speaker 2 (11:39)
+So that was the idea I don't think Sean has seen the Indian version of it, but on high level. It's kind of seen What we were trying to achieve 
+
+Speaker 1 (11:53)
+Gotcha so basically you invented a libs, this is what a limbs is, so that's what we're trying to do. We're trying, like the reason I'm here is to try to understand like, is it is the need lens. If so, you know that the statement of work for HCL. 
+
+Speaker 1 (12:18)
+Is to begin is to begin working like this week? I think it was originally this week. Yeah, like to start now and develop this limbs like product by, you know, middle of next year, something March ish timeframe. 
+
+Speaker 1 (12:37)
+So So I'm asking like to to consider slowing down a little bit, and thinking about is that the only solution are there other ones we can look at like I mentioned, there are different limb systems that like be tech uses the campus uses the bet for park uses their own thing which is based on Lotus. Notes, apparently, but like Kant, ISIS it possible for us to use a different limbs that we already have rather than creating like a new one, because no matter what with this project Aurora. My understanding is that in 2028 2029, they are going to start moving all of the labs, and it probably will be later, because you know how everything slips, but they will probably move all the labs to one limbs. 
+
+Speaker 1 (13:38)
+I don't know what that limbs is. They don't know what that lens is, either nobody knows But what I can say is that if there's a large user base of one lens that one probably would float to the top, I would assume to minimize the amount of change So So if we do this, the portal then there will definitely be a migration in a couple years time frame to another lens, I'm thinking maybe let's explore other limbs options that are available, maybe slow down a little bit, and transition into one of the existing products. 
+
+Speaker 1 (14:26)
+So that's why I'm trying to understand like what like so use 
+
+Speaker 4 (14:31)
+2 limbs, instead of what she's 
+
+Speaker 1 (14:33)
+It develops what you're saying, that's the ask is to look at it. 
+
+Speaker 3 (14:39)
+I've never used any of the other lens, and I don't know if they do all of the things that I know this one is supposed to do. So that I have never, we've never used in it, like I was really excited about this because we never used anything like this so I could be like touchhead, and it generated or testsheet for us based on the samples, we click so and it made the start of the reward everything which was really awesome. I've never used them. 
+
+Speaker 4 (15:12)
+The only experience I have with lens is when it first first first rolled out, and I thought to just be honest that it was trash. And so, but that was the first go round of whims, you know, stuff. 
+
+Speaker 1 (15:25)
+So which one was that that was live advantage, or yes, okay. 
+
+Speaker 4 (15:30)
+First, when it fires fire st. 
+
+Speaker 1 (15:31)
+Yeah, and what walms I don't know if you've ever heard of walms walms was also a limbs, too. 
+
+Speaker 2 (15:38)
+So 
+
+Speaker 4 (15:39)
+Lab bandage, have a fun A little bit of experience with So I don't know exactly what it can and can't do I don't know how because, you know, I was over in the last of us. And so we dealt, we had Enterprise. 
+
+Speaker 1 (15:55)
+Which is also a limbs, those are also limbs. Yeah, so you can see why it's like 
+
+Speaker 4 (16:00)
+They can use less vanish for our stuff back there, we have a different one, but it did like with kashaka's stuff can do, and so It is nice, but and I just felt like limbs may be overkill, for what they want to do I mean not limbs, but lab manage, or whatever we want to. How I put it, I guess it's just a simplified version of this is all we need, and we don't need anything else extra, you know what I'm saying? And then that way it doesn't get cluttered with a bunch of non necessary. 
+
+Speaker 4 (16:38)
+Pictures 
+
+Speaker 3 (16:39)
+I can tell you that when I try to order chemicals on lab view. I get frustrated and give up because I don't understand how to use it. Extra stuff that says you have to do, and then go do it, and you don't need to do it. 
+
+Speaker 1 (16:53)
+And that those problems that you guys are talking about are the exact problems we're trying to not have like With project Aurora, we want like that is literally what I'm trying to do simplifies, like, give me a Google search box, give me notepad, like something really simple, is it going to be that simple note? That's the reality. But like Because every site has their own requirements, everybody has their own requirements. 
+
+Speaker 1 (17:25)
+So I mean, I'm not really here to sell, sell you guys on limbs that is a corporate mandate right through glo through through Rachel's organization, that's that's happening. The question is, like, what are you guys gonna do in the immediate term with the HCL stuff right? And so that's why I'm here to understand what the workflows are really 
+
+Speaker 3 (17:56)
+So even if only our lab coating juices it maxfit, it still has to move over to whatever they choose. Yeah. 
+
+Speaker 1 (18:05)
+Yes, eventually whenever that happens. 
+
+Speaker 4 (18:10)
+But can we just go ahead and use our stuff? In the meantime 
+
+Speaker 3 (18:14)
+So that way we have a good working base, and everything worked out and say, okay, we definitely like this. We don't like this, we need to add this. So when they do rewrite it. 
+
+Speaker 2 (18:24)
+These alternatives, instead of moving everything from our current location into the new photos that we are developing, if it invests the same time. I mean I love those and went off the system that suits best. Over there and whence, it would be easier for any future migration to just pick it up, because it's an existing system, otherwise, our data would be in a very different format than all other data somewhere. 
+
+Speaker 2 (18:54)
+With etc, we've been sorted out how to figure out the video part and everything we were thinking. Reconverting the coded price into some other efforts, like data migration etc. Translate, the different parts part is to I don't know whether we can fit into any of the systems actually That's a sustained, hopefully, hopefully that so on that gets picked up in the air. 
+
+Speaker 2 (19:26)
+It won't be something that's already there amazing for my passion. 
+
+Speaker 1 (19:33)
+And so, and so the 2 limbs that I had in mind were Midas and lab vantage. Mostly because those are the ones that are used in the Houston area. Now I think it's a very strong possibility that either or even both of those go away as well, it's definitely possible, but if they go away, because they're so widely used. 
+
+Speaker 1 (20:06)
+Anyway, they're gonna have like transformation tools from moving to whatever that is to whatever the other one is in, the future. The one ring to 
+
+Speaker 4 (20:19)
+I think is more user firmly out of mitochondria 
+
+Speaker 1 (20:24)
+I honestly don't know. I really can't say I think the question is, like, what are your workflows? And which one It meets it right which one meets the workflows. 
+
+Speaker 4 (20:40)
+That's why I was just asking, because I don't know much about Midas, but I just feel like black bandage may be a little too cumbersome with the features that it has for what it is that we want to do. Yeah, I mean, you know what I'm saying? Is it just may be a little overwhelming? 
+
+Speaker 4 (20:57)
+I don't know much about mar this, I've just seen a little bit of it when they were dealing with reconciliation for chemicals and stuff. So I'm gonna be just seeing a little bit of Midas, but oh So like And maybe I'm just being biased. The 5 minutes may be a little much 
+
+Speaker 1 (21:17)
+I will say that I've been talking with people at different technology sites over the past few days, and most of the people that I've talked to and I don't know if they're just telling this to me, because of whatever reason, but people have been saying lab, vantage has come. A long way, and they actually don't want to move away from it, they want to keep love in it. So I keep hearing Different things. 
+
+Speaker 4 (21:44)
+And I in the lc, I might be a little biased, because I haven't jacked with lapping engine in a wall. 
+
+Speaker 3 (21:49)
+No see how we've been seeing lap manage. I was thinking, lap. Do you 
+
+Speaker 4 (21:52)
+I'm very snow. The lab bandage is different. 
+
+Speaker 3 (21:56)
+I've never even seen that like literally, we've had lab doing that's it for very little bit of stuff. 
+
+Speaker 1 (22:05)
+Yeah, so I can't show you because I don't really have access to either of them like II don't have access to them. 
+
+Speaker 4 (22:12)
+Access anymore. The black vantage ahead of it. 
+
+Speaker 1 (22:19)
+But I am curious, so I have some questions. So What kinds of testings do you guys do and like, what kinds of results do you guys generate? In the non metallics lab 
+
+Speaker 2 (22:34)
+I don't do technical, and then it just loses Okay, so you can translate it better. 
+
+Speaker 3 (22:42)
+We do, let's see your weather testing. 
+
+Speaker 1 (22:46)
+Yeah, the time was. It's So what are we talking about? Is it like a piece of metal? 
+
+Speaker 1 (22:55)
+Like what are the samples? 
+
+Speaker 3 (22:56)
+Okay, well, they're all pieces of metal, either rectangular or 
+
+Speaker 1 (23:00)
+Okay. 
+
+Speaker 3 (23:02)
+Put them through, hell in one machine or put them through hell. In another 
+
+Speaker 1 (23:05)
+Okay, basically. 
+
+Speaker 3 (23:07)
+And then we see who May or may not win in the end based on Post test analysis we have like 6 or 7 categories that we check for on every sample after we get done testing them. 
+
+Speaker 1 (23:20)
+So you pictured 
+
+Speaker 3 (23:21)
+No no number four. Right after testing and then right after doing our post test analysis 
+
+Speaker 1 (23:29)
+And so, so you get like, we'll just say 7 samples, and then there's like, what 7 7 samples of one material that you test in seven different ways, or how does it work? 
+
+Speaker 2 (23:43)
+Each maternal was very different, so each matter lock would have a coating on top of it. It would be different coating from different vendors, so That's one sample, and what broader qualification for us. There would be replicates of exact same samples, 12345, but the product qualification would be one for all of them. 
+
+Speaker 1 (24:08)
+Okay, for all 5 replicates. 
+
+Speaker 2 (24:11)
+One fighter pickers, it would be just one, because, according to industry standard, 3 of them have to pass all the list to actually sit there quiet. And then this is one test. What's happened out of a test? 
+
+Speaker 2 (24:28)
+So almost for one of the tests we have around ready for samples or 24 different products being tested. 
+
+Speaker 1 (24:38)
+Hmm, 24 different products per A test but what is the difference? I thought me understand product. 
+
+Speaker 4 (24:50)
+According to why a Sam, like one sample has like these mini batches to this one. 
+
+Speaker 1 (25:00)
+Okay, so there's like, well like you're trying to qualify, like an alloy or something right? Or what is it the coating 
+
+Speaker 3 (25:10)
+So this is my 
+
+Speaker 2 (25:12)
+That's coding is excellent forward. 
+
+Speaker 3 (25:14)
+So this is my test, it's the box. I'm gonna have 24 samples in that box. And out of those 24, these 3 are the same batch. 
+
+Speaker 3 (25:26)
+These 3 are the same batch, and so on. 
+
+Speaker 1 (25:30)
+Okay. 
+
+Speaker 2 (25:31)
+That's one. 
+
+Speaker 3 (25:32)
+That's one test. What's 24 individual samples, but 
+
+Speaker 2 (25:41)
+Raj has to go through all the lists that we saw talking blistering. Addition, visual inspection etc et cetera, each batch has to go through all of them to actually get a status of modified. 
+
+Speaker 1 (25:57)
+Okay, so that's why I said so it's like a sequential set of tests that you're applying to a triplicate of samples and you have 8 triplicates for a given product okay for a given test for a given test for a given test. 
+
+Speaker 2 (26:21)
+This one would be second product. This one would be third product. 
+
+Speaker 1 (26:27)
+And then so you have 8 products per test. Basically and then you're trying to qualify one product out of those 8 
+
+Speaker 2 (26:40)
+Go through qualification and began depending on the result of pass or fear, only 3 can be qualified out of it. 4 can be qualified out of it. 5 can be qualified out of it. 
+
+Speaker 2 (26:51)
+There's no right number of how many are the winners? So 
+
+Speaker 3 (26:59)
+They passed the post test analysis of all Each batch passes and all of them pass. Let's say 2 out of the 3 and that one batch pass, and that third one fails, then the whole test fails, and we can't qualify that one. 
+
+Speaker 2 (27:16)
+But once the CS automobile is done, this information is released to all the sites across whatever has the status of qualified from my team, they can use it in that service, they would need additional approval from us. In more information, whether they can use it or not. In the end, once they see the list, it's all commercial talks. 
+
+Speaker 2 (27:45)
+Which one is the cheapest of that? 
+
+Speaker 1 (27:48)
+But the practical problem is that, in theory, they can use any, but they have to keep going through you because they don't, they can't find the data, right? Which is what limb solves. So 
+
+Speaker 4 (28:02)
+This is laugh vintage. 
+
+Speaker 3 (28:04)
+But it would be for let's say her to go okay, let me go to the limb and type in the name of the product and go okay, it's qualified Vs her going what you did through on the test sheets, see Qualified, this one onest of all, and if we have, how bad did it fail? Or did it pass? So now she can just type it in and go okay, it passed or failed, or we haven't even tested that one, please move on to 
+
+Speaker 2 (28:30)
+Because there are like 4 more engineers just like me. It just me who knows the lab in folk, but The site and projects can reach out to either of us to find our information right now, scientists reaching out to me to find out answer, which is perfectly fine, but they are also reaching out to them, to find answer and they are reaching out to me again to find answer. 
+
+Speaker 1 (28:55)
+Yeah, because that's not very sustainable in the long-term. 
+
+Speaker 2 (28:59)
+That I know information for the last 6 
+
+Speaker 1 (29:01)
+Exactly. 
+
+Speaker 2 (29:02)
+If you're asking me last year's information, I probably don't know, there are times when I reach out to and do you think this information is in the landfolder? In the 
+
+Speaker 1 (29:12)
+But I want to go back to this because I still I need to make sure that I this is very important. So You have, and is this always the way it is 24? We'll say samples to a test. 
+
+Speaker 3 (29:25)
+Particular tests, you see 
+
+Speaker 2 (29:26)
+First, yes, and there are around 15 different tests that we are 
+
+Speaker 1 (29:32)
+Okay, so some of them could have 2 samples prototest. Okay, and let's just stick with this one. So this one has 24 samples for this test. 
+
+Speaker 1 (29:49)
+There are 8 triplicate measurements being done. For a different product right? What is the difference between each of those 8 products? 
+
+Speaker 2 (30:01)
+It's just the formulation. 
+
+Speaker 1 (30:03)
+Okay, it's the coding formulation. 
+
+Speaker 2 (30:06)
+Yes, it can either be a formulation of the holding. It can be success of the coating, or it can be how the samples were prepared. 
+
+Speaker 1 (30:14)
+Got it. 
+
+Speaker 2 (30:15)
+Can be different ways or features on how the coding was applied. But it depends on the program that we are in red. 
+
+Speaker 1 (30:23)
+But that's why I'm confused, why does this test always have 24, because maybe you're only interested in like the thickness and not 
+
+Speaker 2 (30:32)
+1024, we can only run up to 24, yeah, that's yes, so that's equivalent limitation for us. And Be complete 24, and then we start another 24, we all we have like A 
+
+Speaker 1 (30:46)
+So it's really, it's really just, it's not really that the test intrinsically requires 24 samples or eight batches. It's really just A Auto sampling like a high-throughput solution so that you can test more quickly. Is that true? 
+
+Speaker 1 (31:10)
+That equipment for it's an equipment thing, right? Okay, I got it. 
+
+Speaker 2 (31:15)
+Can only go up to 24 Max to test 
+
+Speaker 1 (31:21)
+Okay. 
+
+Speaker 2 (31:22)
+I've called one. You should say. 
+
+Speaker 1 (31:24)
+Yeah, no, that that is what I was asking. So okay, so you've got and then for this one, they're running triplicate, and Maybe maybe if 2 of them pass, then it's a pass, maybe some of them require 3 to pass who knows it could be different every time I think I understand and so How many tests are we talking? Like, how how many tests in the non metallics lab do you Type of test or number of test. 
+
+Speaker 1 (32:00)
+Like, oh, the types of tests Around 50 okay. 
+
+Speaker 2 (32:07)
+That have a standardized template. A customized test that we run, but that's pretty much depends on how things are when as a customized us. That means there's no industry standard, it's more of an evaluation based on what the store has a business from 
+
+Speaker 1 (32:26)
+Okay. And so, what are the results look like? Are they like? 
+
+Speaker 1 (32:34)
+The past fail, are they like A number, are they like Description. 
+
+Speaker 2 (32:45)
+So in haunted, Alex, everything 6070% is dependent on visual inspection. Individual inspections and would look at this favorite sample and data by how much percentage is damaged, trusted, discolored, crack and etc et cetera, so it's more of a visual inspection, so it would be a text character. 
+
+Speaker 1 (33:13)
+Okay. 
+
+Speaker 2 (33:13)
+And some of it also has numeric venues. So she right now reports out all of this information back to it. I advise the word. 
+
+Speaker 2 (33:26)
+Is this number good for a particular service for not? And once I knew that, I didn't mind whether it's okay to use one of the not. That number would be one thing to a grand answer. 
+
+Speaker 2 (33:40)
+That number would mean another thing to X to you, or uncon, it would change depending on and that's where I was asking if there's a way to ride out of food. Break it so that I can determine the one in front of it. Because that's more of an engineering judgment to nearby the person Make it accessible to a particular asset. 
+
+Speaker 2 (34:09)
+But not for a while. Got it. Sophie, I would say Victoria inspection, some of it also has Numbers, some of it just says yes or no so holiday detected. 
+
+Speaker 2 (34:25)
+Yes, which means defense, were detected in the sample after the test. Pictures 
+
+Speaker 1 (34:39)
+So for the pictures, that's like File, right. For The visual, the Yes, no, pass, fail. The kind of Inspections that you're doing, I guess you said numbers too. 
+
+Speaker 1 (35:03)
+Sometimes for all of those ones, except for the pictures, are those data, like, are those files or areas that 
+
+Speaker 3 (35:11)
+With multiple tabs like, if I ran 24 samples that are going to be doing, they're not 24 tabs. 
+
+Speaker 1 (35:18)
+Okay? And I could have 
+
+Speaker 3 (35:20)
+I'd have 2 4 6 8 10 pictures minimum per tap. 
+
+Speaker 1 (35:28)
+Okay, along with the way 
+
+Speaker 3 (35:29)
+All of the numerical and 
+
+Speaker 2 (35:32)
+More written temperature? 
+
+Speaker 1 (35:35)
+I see. But you're not attaching, like other than the pictures. You're not attaching like a text file or a csb file. 
+
+Speaker 1 (35:44)
+You're putting it all on the xl file, okay, got it. 
+
+Speaker 3 (35:48)
+And I don't know, do you ever take the Excel file and attach it to anything or do anything else to it or now? 
+
+Speaker 2 (35:54)
+No, I've converted into lesser information. 
+
+Speaker 1 (36:00)
+Okay. 
+
+Speaker 2 (36:01)
+Things that Do not concern them is what was the number in the test. They do not understand that. 
+
+Speaker 1 (36:10)
+Gotcha. And You said you said you're using Midas, but only for chemical inventory, not for sample inventory right? Okay, so my knowledge 
+
+Speaker 3 (36:26)
+We just started. 
+
+Speaker 1 (36:28)
+Yeah, I mean you are going to be like migrating there. Yeah. 
+
+Speaker 1 (36:44)
+Can you send me like An example of the Excel file that's what she's pulling up for you, oh okay. 
+
+Speaker 3 (36:54)
+Like I saw a flash up 
+
+Speaker 2 (36:56)
+Which one has the definition for the It isn't what happened to the world today. I have real arts in which violence does have the information, and then I go back and come to the product, the information, right? 
+
+Speaker 1 (37:17)
+So What Aaron showed us earlier today. Was Midas, and with Midas, based on what he showed me, it would be like, you wouldn't be Working with Excel files anymore, right? Sam would directly put in. 
+
+Speaker 1 (37:41)
+Each of those into Midas Whereas with latinge, you could just upload the Excel file as well. So yeah. 
+
+Speaker 3 (38:05)
+I figure out where it is. 
+
+Speaker 3 (38:25)
+I always dropped the data combined. That's fine. 
+
+Speaker 3 (38:38)
+I guess one of the ones that you're 
+
+Speaker 2 (38:47)
+So The 24 samples that we were talking about This would be one of the examples. This particular product type and sample has all this information. Let me assume it's This is a pretty test picture. 
+
+Speaker 2 (39:11)
+These are the postest features over here. This is the assessment numbers that were inputed in lab, and that's the information of interest rate card. 
+
+Speaker 1 (39:25)
+What does that mean the assessment of drugs? 
+
+Speaker 3 (39:28)
+So we had to do actual measurements with a rubber, an old year ruler, and so we write individual measurements down, and then it does a calculation, and she cares about the calculated number at the end. 
+
+Speaker 1 (39:42)
+I see Garcia. So this is like it, this is like data that this is, you would need to capture, like 1519, all of those I should okay? 
+
+Speaker 2 (39:54)
+And then this is another subset of the same information, so this would be one So, these are, this is another one. And so These are also the results that get accounted in my review. And once I have all the highlighted boxes available with me. 
+
+Speaker 2 (40:18)
+Then, I start reviewing it. These are additional information techniques to get recorded as part of addition test. So one test, sorry, one sample of one test would have this. 
+
+Speaker 2 (40:34)
+All information 
+
+Speaker 1 (40:37)
+This M0001A. This is Quantum material one sample, one sample Okay? So 
+
+Speaker 2 (40:51)
+The second sample of the same 
+
+Speaker 1 (40:54)
+I got, you know, but what I don't understand is I thought there were 3 maybe this one just doesn't have 3. 
+
+Speaker 2 (41:02)
+So 123. 
+
+Speaker 3 (41:07)
+So these 3 top 
+
+Speaker 2 (41:09)
+Are the same sort of 
+
+Speaker 3 (41:11)
+These 3 tabs are another batch. These 3 tabs are another batch all the way through, okay? 
+
+Speaker 1 (41:18)
+I see. So then To qualify it. 
+
+Speaker 2 (41:25)
+They have to pass 
+
+Speaker 1 (41:26)
+You have to, you have to look at like, we'll just say the first 3 tabs, and then you have to decide, like, oh, this is qualified. 
+
+Speaker 3 (41:34)
+This is within a specific parameter, and these specific parameters that she can say 
+
+Speaker 1 (41:40)
+Okay. 
+
+Speaker 2 (41:43)
+I am - 001 - a has an actual product name. This is just the sample that we gave it, so the actual name would be. India has been to reinforce for example, so people are looking for the IP 2340 information. 
+
+Speaker 3 (42:07)
+So that number has to be tied back to the actual 
+
+Speaker 1 (42:11)
+Yes 
+
+Speaker 3 (42:11)
+Keep lying tested in the lab. We don't know in the lab. She's like, okay. 
+
+Speaker 3 (42:16)
+These samples showed up labeled us this through this 
+
+Speaker 1 (42:20)
+Is it a requirement that you not know what it is? Like I 
+
+Speaker 2 (42:26)
+Keep it transparent like as unburged, as it can be just them, but we still try to keep it separate, mainly because we also have Multiple external visitors to lab external visitors include vendors That 2 suppliers, the samples okay, and awareness low the element of Samp. 
+
+Speaker 1 (42:52)
+But they want to know the secret sauce, yeah? 
+
+Speaker 2 (42:55)
+And how they feel actually solved It used to get so tricky in the beginning that we started sample, adding at different ID to them so that even if someone is visiting the lab 
+
+Speaker 1 (43:06)
+They don't get yeah, okay. 
+
+Speaker 3 (43:09)
+And then if they ask any of us, we can honestly say we Don 't know. I just can't be like, are you? Sure we can be like? 
+
+Speaker 3 (43:15)
+No, really, we don't know. 
+
+Speaker 1 (43:17)
+Yeah Okay, I feel like I mean, based on there might be something that I haven't seen, but based on what you just described to me, and explained to me, this does seem like something that either lab bandage or Midas could do the trick. There is the thing that Shawna was alluding to and then Aaron was alluding to earlier, which is that it doesn't, it's not free, right? It doesn't just magically happen like this does require. 
+
+Speaker 1 (44:00)
+Expertise in the laboratory to have like. Like there would need to be someone to champion like oh I understand like I someone would need to be able to have expertise about whatever that limb system is, to put it to create, like, whatever this test is called evaluation of weathering test. Yeah, weathering so The sme for weathering and then put it into whatever the limbs solution is and to understand the limbs well enough to be able to say, oh for weathering, we need 9 measurements for scribe, and we need pull off tests, and we need and pull off test is numeric, right? 
+
+Speaker 1 (44:49)
+And 
+
+Speaker 3 (44:50)
+So as in your writing, the stuff, when I'm telling you what we need or I need to know everything. 
+
+Speaker 1 (44:57)
+It would need to be someone in the lab needs to have, because I mean, it can be a partnership with your team as well. But I'm 
+
+Speaker 3 (45:08)
+In between the limbs and the data. So I'm asking if it needs to be a person in the lab who can write the limbs program. 
+
+Speaker 1 (45:16)
+It's not programming, it's just 
+
+Speaker 3 (45:18)
+Programming, but I mean yeah. 
+
+Speaker 1 (45:19)
+App yes, there needs to be someone in the lab who 
+
+Speaker 3 (45:23)
+My lap knows how to work. Either one of the program 
+
+Speaker 1 (45:26)
+Yes, and right. Of course, because well, yeah, because you 're not using it so we would have like my team, I guess, or maybe it Someone would have a responsibility to like train people in the lab to develop that expertise, right? 
+
+Speaker 3 (45:49)
+If we don't have an upheaval to do 
+
+Speaker 2 (45:52)
+And we don't have any favorite gap. 
+
+Speaker 3 (45:54)
+Don't kind of travel, sit out. It's because we don't have the manpower to do that. 
+
+Speaker 1 (46:01)
+Yeah But how can they do it? How can they possibly know that those are a replicate measurements of scribe, unless someone tells them 
+
+Speaker 3 (46:11)
+She had a big, huge leading beforehand and had stuff made to tell them what to put in there so that 
+
+Speaker 2 (46:19)
+I will drink extra water to actually teach them what it is okay, what I do in time etc. 
+
+Speaker 1 (46:27)
+Yeah, and maybe okay, that would be unique. So in all of the other labs that I'm familiar with. That wouldn't work. 
+
+Speaker 1 (46:42)
+There needs like, maybe maybe it would work for your lab. I don't know, but in all of the other labs, there's just like technical details that like some outside it person even in consultation with your maybe your whole group. I don't know they're not actually Experts in the tests necessarily, so it hasn't worked anywhere else, maybe it could work, I don't know But I would say, maybe, if that's if they really are confident that they can do that, I wonder if the So W could be adjusted to Configure one of the limb systems itself. 
+
+Speaker 2 (47:27)
+Yeah, I was thinking that while we were discussing it 
+
+Speaker 1 (47:32)
+Like what Aaron was showing 
+
+Speaker 2 (47:34)
+Find out most way from my department, they allowed. Boy Lennon, view of me and then Coming into the store. I'll look at the point to F. 
+
+Speaker 1 (47:47)
+Right? 
+
+Speaker 2 (47:49)
+Until that was actually What it is in the lab and then that goes on to it. Um, Ford. Sometimes. 
+
+Speaker 2 (48:03)
+Still, the bedding, because we just initially, we had some commitment, but we just lost another person in the en medallics lab. So now we are down to her only 
+
+Speaker 1 (48:16)
+Oh, well, my God. 
+
+Speaker 3 (48:19)
+So I have half of my time in the lab, and then half of my time doing it. Oh, yeah? So yeah? 
+
+Speaker 2 (48:24)
+Natural areas again depending on her fbe. 
+
+Speaker 1 (48:28)
+So yeah, I get again. 
+
+Speaker 2 (48:29)
+I cannot commit anything on her because that's not my idea. 
+
+Speaker 1 (48:32)
+Yeah, there's all. That's already a deficit. It sounds like that sounds fun. 
+
+Speaker 2 (48:46)
+But I like the idea, but I don't know how that would work if I get modified. There's a sort of juicing xl would have to launch the system one figure, it would migrate the data as well. We would do the previews of sport checks or previews, some of the information and what uploaded? 
+
+Speaker 1 (49:09)
+I would say it would need to, you would wanna be careful about that. Because again, like With the live vantage example, they did try that initially, and like it caused so much confusion and rework, like you really do need lab, expertise and ownership of like The lab tells you what they're providing you right like If somebody just gets it, what are especially if they don't have background knowledge, what are they supposed to do with that? How are they going to know? 
+
+Speaker 1 (49:41)
+How are they going to really know? So I would that, that's a caution. 
+
+Speaker 2 (49:46)
+There still needs to be done by someone who can also it Can data migration data by someone else? Because I don't think I can get fps for both of them. 
+
+Speaker 1 (49:57)
+Yeah, well, I would say you can't migrate data to somewhere unless you have that already defined, so that has to happen even before data migration probably So Yeah Anyway, that that's just My thinking. But as far as I mean, what you showed me That can definitely go in Midas, or it can go in lab, manage. 
+
+Speaker 3 (50:34)
+I know for our sight, nobody here has Britney put together anything in any of those kind of programs we're told. Okay, here's lab view, water chemicals. This is how you do it, and that's it. 
+
+Speaker 3 (50:48)
+Yep, so I don't know, like we have people who write our programs for us to use. But I don't know if that's the same thing as what you're talking about. 
+
+Speaker 1 (50:59)
+It's a little different, and I wish you got maybe I should have invited you to that meeting with Aaron earlier because he did kind of like walk through what it looks like and stuff. I can't do it justice, but The simple idea of what a limbs ISIS you define, you define the test method in limbs. What was that one called again, testing whether testing, so you define this is whether. 
+
+Speaker 1 (51:32)
+And then you say with whether we have 9 measurements of scribe, and you have in their numeric, and you have one measurement of I forgot what the other ones are you have all of those other nine or whatever, however, many number of measurements, and then that's what the test is. 
+
+Speaker 2 (51:53)
+In this language, setting up a trash sheet template, I would require our ftes. That's what the configuration part made like this is how it should be. This is this is required that's required. 
+
+Speaker 2 (52:11)
+There needs to be 9 measure exports and etc, right? So setting up a sheet template start to end is what would need That needs to be defined before we take some help to my retreat, so that particular configuration would have to be learned by so interesting. It is 
+
+Speaker 1 (52:40)
+Well, well, I mean 
+
+Speaker 2 (52:43)
+For this time, but in future, we keep on adding new 
+
+Speaker 1 (52:52)
+Longer term, I think there would need to be lab ownership, shorter term. Could someone else facilitate the migration? Maybe, but you would still need the partnership with the lab like they really should have. 
+
+Speaker 1 (53:06)
+It's their data, right like they should have control. So, but yeah, like I said with lab, this is lab damage with lab damage. I think what you could do is just upload the Excel file itself, and then the data would get parsed into Different data into the database with minus. 
+
+Speaker 1 (53:30)
+I think you would need to individually put the data in for each of those things which is 
+
+Speaker 4 (53:34)
+Oh, and then keen, I'll see AI was not sharing it on 
+
+Speaker 3 (53:46)
+And that's not the way you use that's 
+
+Speaker 4 (53:49)
+Lab vantage is the one that I that's why I say I still have access to it. We react G. 
+
+Speaker 4 (54:24)
+This is my, this is just the play minus, but it's that's what they had playing around in so we didn't Jack anything of But it's kind of the same, right. It has all the requests and blends and Stock room stuff, and Political services. We'll have the intention that has all the same kind of stuff. 
+
+Speaker 4 (54:49)
+Logistics samples storage instruments. 
+
+Speaker 1 (54:56)
+Yeah, so 
+
+Speaker 4 (54:58)
+Extra? Like I don't know, I guess, like I said, I'm being 3. 
+
+Speaker 3 (55:03)
+Our engineers have always written their own. Yeah, and each test sheet is always different. 
+
+Speaker 1 (55:09)
+I'm like for all 
+
+Speaker 3 (55:10)
+All of our the other half of the lab I work in every test, like the bones of it are the same, but every step can be very Change to very specific parameters for each individual test. So they've always just said, okay, build out a test sheet, gave it to us. We Grant it within their parameters, and then we filled out a weight sheet happens, it took pictures. 
+
+Speaker 3 (55:36)
+So And that's how it's been, that's how we've started with the non metallics part of the act too, because we just kind of kind. And she's trying to up the game of phenomenal side to make it easier on all of us involved because of the amount of samples that we run on the nomadallic side Vs the metallic side is like tenfold. Because when they run 24 samples of tests, we can only run like 4 samples a test, and so it makes it much way easier to process that data and what is needed from that data Vs this data is totally way less as well. 
+
+Speaker 3 (56:19)
+So it always made it simpler to just Do it that way. 
+
+Speaker 1 (56:24)
+But it's not that 
+
+Speaker 3 (56:28)
+Which is why I was very excited about this. 
+
+Speaker 1 (56:30)
+Yeah, and I mean, I think the goal is the right 
+
+Speaker 3 (56:33)
+We're probably why none of us have ever learned that 
+
+Speaker 1 (56:35)
+Yeah, but the goal is the right one, because it's the data. It belongs to ExxonMobil corporation. So like the person in 10 years, who none of us know. 
+
+Speaker 1 (56:48)
+They need to be able to come in and like use the data because they have some different job to do, right, like it has to. So Standardizing, it is kind of important that is a part of it. I would say, that's a big part of what it is. 
+
+Speaker 2 (57:09)
+We cannot search anything on 
+
+Speaker 3 (57:11)
+No, I'm saying for the 
+
+Speaker 2 (57:19)
+That's why. David Norman and Michael wanted this one to progress so that they had improved similarly for the corrosion lab on 
+
+Speaker 1 (57:29)
+Okay, and this is that is what concerns me, because it's If, in 2 years, project Aurora comes, and they say everybody has to use lab damage. Then, that's a lot of like the work, it's a lot of work. Yeah it's a lot of rework. 
+
+Speaker 3 (57:50)
+Personally, perfectly, John. He is very good at this, he's very good at Excel's, he's probably worked in this being, and the sampling group before, but he's 6 months. 
+
+Speaker 1 (58:06)
+Well, good for him. Yeah 
+
+Speaker 2 (58:14)
+He designed to use markets 
+
+Speaker 1 (58:17)
+Or live bandage and 
+
+Speaker 2 (58:20)
+I need more F. Committed from my department. 
+
+Speaker 1 (58:29)
+I don't 
+
+Speaker 2 (58:31)
+Get out on my department. 
+
+Speaker 1 (58:32)
+Yeah, yeah. 
+
+Speaker 3 (58:32)
+I love swim so I can't ask anything of them because they're like down to just her right now. 
+
+Speaker 1 (58:41)
+I think. I mean, what was the vision for the portal you, just? What would you have to do? 
+
+Speaker 1 (58:49)
+What would you the lab, like? What would you be doing differently? 
+
+Speaker 3 (58:54)
+My understanding end game is she'd be like, okay, after we've received our samples and put them in the database, it would automatically give us members for them. It would correlate everything to what she needed correlated, and then I should be like, I need a weather test for him and it's either the standard or that standard? So I click a button, and it makes the test sheet and tells me all the steps that are involved in it. 
+
+Speaker 3 (59:18)
+And then all the data that they need to be collected at, and then I fill it out, and then she has it at her 
+
+Speaker 1 (59:28)
+So, but how would your workflow change in the lab? 
+
+Speaker 2 (59:35)
+Right now we are sending all of this while 
+
+Speaker 1 (59:39)
+Okay. 
+
+Speaker 2 (59:41)
+I send list of samples to be tested to sample She finds out all the samples from the story. I know that the inspection is done I dropped the desk shield I sent the deshield. They would set up that as complete attacks. 
+
+Speaker 2 (59:59)
+And then once the test starts running after 3 or 6 months on, the information is recorded back, she'll send me another email saying that everything's completed, I'll go review it. Ask her to either rebalance some of the parameters that Would not expect it just to reconcile once that is done that. I take that information market as good by failed past etc after that. 
+
+Speaker 2 (01:00:31)
+She gets involved at the very end when I'm producing the report 
+
+Speaker 1 (01:00:40)
+Look at someone so 
+
+Speaker 2 (01:00:41)
+I dropped the official record poll. At least the important products say this is the product. This is the information, this is qualified this qualified. 
+
+Speaker 2 (01:00:52)
+She gets a copy of it because she actually Okay, so she doesn't know what happens today. 
+
+Speaker 1 (01:01:06)
+So right now, a lot of the communication This is what I'm asking for this is what the samples are. These are where the samples are. This is the status of the testing this is the result of the testing. 
+
+Speaker 1 (01:01:22)
+This is the approval of the testing a lot of that communication is happening over email basically is what it sounds like okay, in zoom, okay? And so what would change with the portal is What exactly what part of that would change with the portal 
+
+Speaker 2 (01:01:42)
+I do not have to send her any of the day ships separately. I just would send her a note saying the samples this test the standard. 
+
+Speaker 1 (01:01:53)
+Okay, so so, but from from your perspective, what would change? What would what you would change is, rather than getting an email, you would be interfacing with information from the portal right. And like, this is the sample you need to test, does it tell you where it is? 
+
+Speaker 1 (01:02:14)
+You might still 
+
+Speaker 3 (01:02:17)
+Right, we let her know where we started at like, we have a drawing stone. 
+
+Speaker 1 (01:02:22)
+Okay. 
+
+Speaker 3 (01:02:23)
+When we go, it's here and 
+
+Speaker 1 (01:02:26)
+So that would be that information would be like, metadata attached to it. Yeah, it sounds like a limbs, it sounds like a limb. 
+
+Speaker 2 (01:02:34)
+It is, yeah, it is in a court limbs it's 
+
+Speaker 4 (01:02:37)
+Yeah, yeah, I mean it is that But I feel like it's just it's specific for Yes, situation Vs being something that everybody can use to utilize. You know what I'm saying? 
+
+Speaker 1 (01:02:54)
+Yeah, which is 
+
+Speaker 3 (01:02:56)
+Versus I don't know, are those searchable? 
+
+Speaker 4 (01:02:59)
+You can 
+
+Speaker 2 (01:03:00)
+I like, I think so. Yeah. 
+
+Speaker 3 (01:03:03)
+Okay, I'm like 
+
+Speaker 2 (01:03:03)
+Generated? 
+
+Speaker 4 (01:03:04)
+Yeah, social samples test containers request you can. There's a search bar there lens is the same way you can search. 
+
+Speaker 1 (01:03:14)
+But so that is, that's that is my concern, because my like they said Spencer, like project Aurora is happening. The whole point of project Aurora is to like Basically get down to one limbs is what they told me, and that's not happening now. I don't know when that's gonna happen. 
+
+Speaker 1 (01:03:33)
+I don't even know if it really will happen. But that's what they told me, but this would be like another limbs, basically So, and I feel like in 2 years, if that that's the decision that's made The work that you're doing to like, learn how to interact with the portal and everything and Use it is, it's going to there's going to be like another exact iteration, almost 
+
+Speaker 4 (01:04:04)
+But is it worth it in the interim, though, is, I feel like it's a legit question to ask. You know what I mean, like, yeah, there have to be some rework later, and I'm just playing double advocate on it. I mean, because they're gonna be the ones that are going to interface, I'll probably look and see who's doing what that kind of thing, but as far as actually happening to utilize the system and stuff like that. 
+
+Speaker 4 (01:04:26)
+It'll be, you know, the guys in the lab that will do that. But I guess I'm just kind of looking at it from the other side too okay, well, yeah, there's gonna be this rework later, when Aurora does, whatever it's gonna do and mandate, we do, whatever that we have to do, but will that time between now and then have been utilized? You know, they've been beneficial for us just in the interim, you know, to have to have this. 
+
+Speaker 4 (01:04:56)
+Or Like I don't know, I don't know 
+
+Speaker 1 (01:05:00)
+I don't know either. 
+
+Speaker 3 (01:05:01)
+I have, by the end of March, if we so supposedly by the end of March right by the timeline that was given to us from HCL, and you're proposing to slow it down to see who could do something else. That's where it would be longer before we had it available. 
+
+Speaker 1 (01:05:18)
+I'm hoping we pick her, I don't. I don't know if it would be longer. I'm just saying slow. 
+
+Speaker 3 (01:05:22)
+The fact that we have possibly not enough ft to put towards this I don't want it to get stopped because of the fte problem. If that's a fair state 
+
+Speaker 1 (01:05:36)
+Yeah, I think I think the question is it's not slowing it down to slow it down. It's slowing it down to really answer the question, what is the right solution? That's the question that I'm trying to slow down and ask another question, what is the quality situation like at francewood? 
+
+Speaker 1 (01:05:58)
+Like do you guys work with diams G pqms? Do you have sqcs, so p's test methods? 
+
+Speaker 4 (01:06:06)
+What sqcs and stuff? Because everything's like, super low, it 
+
+Speaker 1 (01:06:10)
+Okay. Oh, everything is low risk. 
+
+Speaker 4 (01:06:13)
+Yeah, we don't have any medium in my room doesn't have any. 
+
+Speaker 3 (01:06:18)
+Lots of activities. Nothing goes 
+
+Speaker 4 (01:06:20)
+Out to yeah, we don't 
+
+Speaker 3 (01:06:22)
+That's the business unit itself, and then they have their own parameters, they have to go through for their etps type stuff before they're allowed to even release it past business. 
+
+Speaker 1 (01:06:34)
+That's good. Yeah. 
+
+Speaker 4 (01:06:36)
+So it's not going anywhere. 
+
+Speaker 2 (01:06:38)
+We do all the dat. 
+
+Speaker 1 (01:06:40)
+Okay. Yeah, that's the other area where complexity can arise with limbs is if there's like, if there's a quality group that I mean, I'm sure there is a quality system. But 
+
+Speaker 3 (01:06:55)
+Everyone and they're starting To realize, since we are not a production area that Hardly, maybe 5% of what they want us to do is like able to be. 
+
+Speaker 4 (01:07:11)
+I guess we're more we're more make than. I mean, you know what I'm saying like, it's hard, but yeah, so that's why it's not considered. 
+
+Speaker 1 (01:07:23)
+It's although, okay, that's good. Yeah, that 
+
+Speaker 4 (01:07:27)
+I know that makes your job please. 
+
+Speaker 1 (01:07:29)
+I think it makes everybody's job easier. It can get crazy. 
+
+Speaker 4 (01:07:33)
+Nothing's going out, okay. Um. 
+
+Speaker 1 (01:07:39)
+But do you have a contact like on the diams team? 
+
+Speaker 4 (01:07:43)
+Side and trend working with 
+
+Speaker 1 (01:07:44)
+Oh, okay, yeah? Okay, let's get Yeah, II trust both of them to keep it manageable. So that's good. 
+
+Speaker 1 (01:07:58)
+Yeah, so I feel like I don't know I'm not seeing any Specific thing that is that makes me Really question like Midas or lavanish, like it seems like Either of them could work. So if there, if And just so you guys know next Tuesday, there's an Aurora interim governance meeting, and they wanted me to like preview them on what's going on, I think they would have ultimate, because they know, like I don't go to those meetings, they know what's going on in the future, or I hope. They do. 
+
+Speaker 1 (01:08:48)
+So I think they would have the ultimate recommendation for like. This is what we recommend the difficulty is that we actually have a faster deadline by tomorrow, right pretty much because of the sow. Yeah, so we need to 
+
+Speaker 2 (01:09:07)
+I stopped it. They've caused, as we ever mentioned, we'll probably To fight again with other practice next year to actually get funds to do anything. Right if he is much more easier, I don't know it. 
+
+Speaker 1 (01:09:47)
+Yeah I mean, like, I said, the difficulty with limbs is like defining, this would be map, the stuff you were showing this like master data, right? Like, what's the name of the test? What it sounds like it's all low risk, which is good. 
+
+Speaker 1 (01:10:01)
+What's the risk level? What are the properties that are being measured? How many replic, how many replicate measurements are you doing? 
+
+Speaker 1 (01:10:10)
+It sounds like you Yeah, that's one piece. And typically I mean, actually, that sheet seemed pretty organized, so maybe it's not too difficult to define that in as master data in a limb system. Then, there's the other part which is actually using it. 
+
+Speaker 1 (01:10:32)
+So this would be like you would need to register this is the batch that is, whatever. I don't know what it is, but this is the batch that needs to be tested. This is the name, the name of it. 
+
+Speaker 1 (01:10:45)
+You know, this is what it is. Here's where it is. And then you would need to, as a user and Aaron was showing this earlier. 
+
+Speaker 1 (01:10:55)
+You would assign like this batch needs this test and that test and that test. Send it off and then there's more work because you would need to go into the system and look at it and say, oh There's a request to test this new batch and to do these new tests, and then populating the data, which sometimes could be just uploading an Excel file, sometimes it could be like, literally typing out every number depends on the limbs and closing it out, so there's like, but you would have to do that with the portal. 
+
+Speaker 1 (01:11:28)
+Anyway, you would have to interact with something anyway. That's what the limbs is. 
+
+Speaker 2 (01:11:37)
+I just struggling with it. 
+
+Speaker 3 (01:11:39)
+I kind of feel like since we have the funding, even if we pick lap advantage or -, like you said, either one of them might not be pick. 
+
+Speaker 1 (01:11:51)
+But either one could be picked too 
+
+Speaker 3 (01:11:53)
+I like moved forward with what we're doing, and then, whenever we have to convert it Uber, we cross that bridge when we get there, and if that means having to do the rework, I'll have a better understanding of what's needed, what's not needed her new person would be here, would have a better understanding of everything to be able to help. We might have more people in the lab in general, to understand how to use a software to where maybe we could do it ourselves in the lab. 
+
+Speaker 1 (01:12:21)
+Yeah, but my problem with that is, if it's, if we're adding another limbs that completely, that's a no go, like, we can't. That's why I'm trying to understand like, is this, is this somehow not eliminous. But so far, I'm not seeing like, I'm not seeing a reason why we can't do this with an existing lens, because again, like the whole point of project Aurora is like Stop the craziness like, bring it in to one eventually. 
+
+Speaker 3 (01:12:53)
+And we can't just say, okay, what we've already given them money wise, turn around, give to something else that's not allowed the business wise in general. 
+
+Speaker 2 (01:13:04)
+When's a bill is issued? If I'm forgotten, no friends are not going to get until I pay the voice. But the part is The boe was not like technically just advanced. 
+
+Speaker 2 (01:13:20)
+The po was divided into 2 funds that I picked 60 to 060 next year. With the budget Because it was coming out of departments, money, not exactly a business unit paying here, so it was more of A 
+
+Speaker 1 (01:13:40)
+It's like an earmarking thing, right like 
+
+Speaker 3 (01:13:43)
+She understands other things. She just Just based on your home, like you get it like you've been there, you know, more of that aspect of things that I do. 
+
+Speaker 1 (01:13:52)
+I think they were the way that they were able to do it is like they were able to earmark money for for this year to front load front, load the work half of the work for this year. Yeah, that's that's basically what it is. 
+
+Speaker 3 (01:14:09)
+And then we I promise the money next year, so it could just be done in the water technically, after that. So 
+
+Speaker 2 (01:14:17)
+This one now okay, I have so next year there would be other priorities fighting for the same money to the sciences. Because I have canceled my so next year 6 months 0 as well. This is 0 as well. 
+
+Speaker 2 (01:14:32)
+So now I have to fight with other prides too, so then we are not guaranteed. That 
+
+Speaker 4 (01:14:42)
+That everybody finds more yeah. 
+
+Speaker 3 (01:14:46)
+I've ever paid for that type of stuff when it's for one lap only, and not for everyone, what do you mean like, since it's just for recoding lap? And it wouldn't be used for all the labs. 
+
+Speaker 2 (01:15:01)
+I still think, you know from the Because I 
+
+Speaker 3 (01:15:05)
+I know what I'm saying if nobody have her own Ellip, a whatever you just said, money. 
+
+Speaker 4 (01:15:12)
+It's, it's one big bucket. 
+
+Speaker 3 (01:15:13)
+But oh, for everyone, it's not just the lap side and 
+
+Speaker 4 (01:15:17)
+So they have their own, they have their own stuff, we have our own stuff. 
+
+Speaker 3 (01:15:22)
+That's what I'm saying to you, if she couldn't find money because we'd find money. 
+
+Speaker 1 (01:15:27)
+You would 
+
+Speaker 4 (01:15:27)
+But that's the way it's the same, it's the same thing, right? So it's still a fight for with other. 
+
+Speaker 3 (01:15:33)
+It's Natalie wins right now. 
+
+Speaker 4 (01:15:35)
+And yeah, so there's going to be stuff that's going to be like 
+
+Speaker 1 (01:15:38)
+And this is Nally limbs, is Nally, it's all nowy. 
+
+Speaker 3 (01:15:42)
+So we're not part of Mallie, so we get pushed down further too. Because what I'm saying, it's like they're Anything for a specific earmarked Malley project would have higher priority than a historic lab that's already here. So we would have a less shot at the morning next year if it came out of our budget, then a brand new, then a lab coming down from Clinton, who would need that same money for the project for their lab 
+
+Speaker 1 (01:16:14)
+For the portal. Yeah, I think that would have to come through. The business funding mechanism for limbs that would come through glo, it would come through glo and like that would have like that's like that's not a capital thing that's just like, that's not a new capability that's like a baseline capability. 
+
+Speaker 3 (01:16:39)
+New Orleans as the business unites site 
+
+Speaker 1 (01:16:43)
+Yeah Yes, that is the idea is that they would be able to access it all all of the data, but I mean. 
+
+Speaker 4 (01:16:56)
+This might be a dumb question. Is there A Simplified, laugh pintage, or it's just still the one, the one thing that everybody utilizes. 
+
+Speaker 1 (01:17:12)
+Every site has their own sets of configurations, and some sites are more complicated. 
+
+Speaker 4 (01:17:21)
+If we let's say we just use lab. And as an example, if we went that route, could we get our own simplified? Verge, and I get 
+
+Speaker 1 (01:17:31)
+It wouldn't be a different version, it would be the same version, but what I would, if you did, regardless of what you did, I would say, make it as simple as 
+
+Speaker 4 (01:17:43)
+That's why I'm asking, because I feel like the way it is that I like I said, I might be biased, is too much. For what? We want to go, and so it could be some simplified. 
+
+Speaker 4 (01:17:59)
+You know, I mean I'm just 
+
+Speaker 2 (01:18:06)
+Yeah, all question needs to be asked. 
+
+Speaker 1 (01:18:09)
+Yeah, I think 
+
+Speaker 2 (01:18:11)
+That's what I'm saying, of course, the questions that 
+
+Speaker 4 (01:18:14)
+I guess like I said, I get what you're saying, but at the same time I'm I'm just kind of like in the interim. Why can't we use it in the interim? Until her decision is made later down the road. 
+
+Speaker 4 (01:18:29)
+Whatever that is, why can't we just do 
+
+Speaker 2 (01:18:32)
+It's studios, so we are going, oh yeah. 
+
+Speaker 4 (01:18:36)
+I know and I understand why they were being like nah. But at the same time, it's like, okay. 
+
+Speaker 1 (01:18:52)
+Yeah 
+
+Speaker 3 (01:18:53)
+Because we're still practice scenario for our environment in general. So we've never used to And if it can work for us 
+
+Speaker 1 (01:19:00)
+Well, that's what 
+
+Speaker 3 (01:19:01)
+I do it for the corrosion side and maybe the closure inside 
+
+Speaker 1 (01:19:07)
+Yeah, and that, that's that would be a reason for them to 
+
+Speaker 3 (01:19:13)
+In general, so let's work on building it in that situation, and the one that they choose overall after they have a couple years of runtime, and no matter what they may or may not have to completely rework it 
+
+Speaker 1 (01:19:28)
+Yeah, I mean, I think Yeah No, I mean, to me, it makes sense too, like, full disclosure, like, in 10 years like, I want to be able to mine this data and do like Machine Learning and data, science and stuff. So I want, I do want access to it, like, I think everyone should have access to it. No matter what you want to do like, you should be able to look at it. 
+
+Speaker 1 (01:20:02)
+So the concern is like How do we minimize the chances of like migration after migration after migration and like? Yeah, that's pretty much it 
+
+Speaker 3 (01:20:15)
+I feel like no matter what we say, we're going to have migration 
+
+Speaker 4 (01:20:19)
+I was just about to say that is 
+
+Speaker 3 (01:20:22)
+I change everything every 2 to 5 years on every time. This is the last one that we're changing. 
+
+Speaker 1 (01:20:29)
+But I for this one, and I totally a 100% agree with you, and I actually heard it with limbs too several times but for this one I actually kind of do believe it like, I really do think. There's going to be a single corporate limbs, which Yeah, that would be a dream because then any like The role you're moving into or like, if you're moving to Friendswood, or if you're moving to B.Tech or whatever, like it's the same system, and we don't have to keep like. Spinning the wheels. 
+
+Speaker 1 (01:21:07)
+So that's the idea anyway. The question is, what do we do? About So W? 
+
+Speaker 1 (01:21:18)
+And What do we do about Lynn? So we have a discussion tomorrow with yassenia, and she's going to demonstrate Latin, and you saw Midas today. Did you like? 
+
+Speaker 1 (01:21:31)
+What are your thoughts like from your perspective? Is there anything missing? 
+
+Speaker 2 (01:21:40)
+So there might be some things that the whole points and etc, which I think I didn't already mentioned that if you want, you then actually draft the work to that way, create 4 points after wherever we are creating or stopping the data before it goes out and etc. So My question is just how do I Yeah It's okay to cancel the PO or modify it and et. Cetera. 
+
+Speaker 2 (01:22:15)
+Let's see, I somehow get the FDA. Make the configurations change it. And exactly. 
+
+Speaker 2 (01:22:23)
+I don't know who could do that. Because I don't have any promising Yeah 
+
+Speaker 1 (01:22:33)
+That's the that's the historical data you want to be migrated. 
+
+Speaker 2 (01:22:37)
+Otherwise, there's no use of creating new data somewhere when my old data is not so driven. 
+
+Speaker 1 (01:22:45)
+So with that Because I thought you showed that spreadsheet, and it had, like all of those different tabs, and each tab had a bunch of data and some images, and it seemed very highly structured. But I thought, I also heard that like It changes every once in a while. The template change has changed. 
+
+Speaker 2 (01:23:07)
+Temple black changes with respect to temperatures pressures, fluids etc. So those parameters do change for us. Every district 
+
+Speaker 1 (01:23:20)
+But historically, I mean, like you said, they were 5 years of data. Is it for that test, and for those conditions, is it always the same format like in that xl? 
+
+Speaker 4 (01:23:31)
+Her, if it's, I think it's changing depending on who's sending it, you know? Yeah, that's why what you're saying is there's not one just standardized template. That's being used is what you're asking 
+
+Speaker 1 (01:23:46)
+I think yes that is Because that's the thing, it's like I mean they will have to deal with the same right problem. 
+
+Speaker 4 (01:23:55)
+I feel like it hasn't been that much of an issue right now, just because it's just hard. 
+
+Speaker 1 (01:23:59)
+Yeah, yeah, you know 
+
+Speaker 4 (01:24:01)
+So 
+
+Speaker 2 (01:24:02)
+That's why people are 
+
+Speaker 4 (01:24:04)
+That's right before the thing that 
+
+Speaker 2 (01:24:07)
+The new polls, certain things from that, yeah, and then no one in future is sort of that thing. Because I contact my previous person like 5 times a quarter. Hey Bixby reminder, because I still don't know what the working for 2 and a 1/2 years, some of the data analysis is. 
+
+Speaker 3 (01:24:32)
+And she'll still store, reach out to me, and be like, hey, drop me the land because she has to go and dig through it, to find it, to tell her where it's at, and she doesn't have the land bookmarked anywhere. So she'll be like, hey, I need the lamb quick, and then she'll find what she needs to let her know where it's at 
+
+Speaker 1 (01:24:48)
+Yeah, I believe it happened. 
+
+Speaker 2 (01:24:52)
+We're just awaiting. It's because it's just 2 of us who are trying to manage it now. As we build a food data, I just want to get calm in the 
+
+Speaker 1 (01:25:02)
+Yeah, yeah, when you have a limbs, I mean, that the portal idea is a limbs that that solves it, because then you have like, then you're starting to establish permanence, like this is like the culture 
+
+Speaker 2 (01:25:18)
+When I set up the limbs next year, it was extraordinary, not going to happen this year. The confederation and actually getting the data migrated. I do not have enough commitment to Get fundings to get the data migrated. 
+
+Speaker 2 (01:25:34)
+If I have data available at 2 locations. We are at the same place from where we started in terms of business Val. Justification time actually draft the end 
+
+Speaker 1 (01:25:48)
+Yeah, like 
+
+Speaker 2 (01:25:49)
+Moving onwards, yeah, it would be better, but still, the part where someone has to reach out to whatever. Yeah That was my main visit justification to get the money That I'll complete this before my rule is changed. It was, it doesn't have the reach of the yeah. 
+
+Speaker 2 (01:26:17)
+I get your vision, but I'm struggling with how to manage. Actually meet me. 
+
+Speaker 1 (01:26:23)
+It's the timelines that makes it difficult right, like Because it's not my vision, it's just like pretty standard, like it is the standard thing, it's just the time the timeline is what makes it difficult. Yeah Well, let's let's meet with yassinia tomorrow. Let her demonstrate I would suggest that you watch those videos that kind of give you a preview of how it works. 
+
+Speaker 1 (01:27:04)
+And I um. I can talk with My manager as well and see what her vision was. Friendswood was on the radar with the project Aurora, if they they've talked about it because you guys aren't using any limbs at all like in any of the labs. 
+
+Speaker 1 (01:27:32)
+Right? 
+
+Speaker 4 (01:27:32)
+Not for us, not 
+
+Speaker 3 (01:27:35)
+The only group that might be would be the umbrell. Brottle. Yeah, I don't remember unless they do inflows, shirt. 
+
+Speaker 4 (01:27:44)
+I don't know. 
+
+Speaker 3 (01:27:45)
+When I worked in closurance, we did not use the lump system. I don't know if they do not ease a little system or not anymore because I feel like it was like. Well I don't know, sleep at empor and then Floors in order which modeling programs, which you just said they're not searchable. 
+
+Speaker 1 (01:28:03)
+Can you just check if you're not sure, can you check with whoever the contact would be just because if I mean, that would be the best situation. And if you guys are already if the side is already using something we would just build it out. 
+
+Speaker 4 (01:28:21)
+The best one I was like, I don't see who don't 
+
+Speaker 3 (01:28:31)
+I feel like they probably still go through 
+
+Speaker 1 (01:28:36)
+Yeah, it's not. I mean, it's not uncommon. 
+
+Speaker 3 (01:28:49)
+He really knew we existed in the lake 2 years ago. 
+
+Speaker 1 (01:28:56)
+Explain time. Yeah, I just want to I just want to make sure like whatever the solution ISIS the right solution I want to minimize the amount of rework if possible. And Even if it's not on like the perfect timeline. 
+
+Speaker 1 (01:29:22)
+Figure out a sustainable solution. With partnership between everyone to make sure that like the data is like, it's a corporate asset. And it should be treated as such as they say. 
+
+Speaker 3 (01:29:41)
+But in general, all the laps have somebody who knows As far as you know. 
+
+Speaker 1 (01:29:49)
+I don't know, I would say every site has some expertise, yes. That uses a lens, yeah? 
+
+Speaker 3 (01:29:58)
+I got shooting another activity. Another friend 
+
+Speaker 4 (01:30:06)
+Children, they use any kind of limbs or advantage or markets or anything else similar. 
+
+Speaker 1 (01:30:23)
+So I'm not sure. Is there any more information to collect any stress testing? They have plenty of fired items from their side. 
+
+Speaker 1 (01:30:58)
+I'm gonna check with the project Aurora contact that I have and see what he says if he has like Some recommendation or whatever He kind of punched it to me, but I'll see what he says, and then we'll like, we'll meet with her and check out the other ones and don't buy it. 
+
+Speaker 2 (01:31:32)
+What's the finite? I either have to approve it quite sorry, declining. 
+
+Speaker 1 (01:31:40)
+And there's no way you can wait until after Tuesday. 
+
+Speaker 2 (01:31:43)
+I think that's the Voiceless is discovered me it's just takes a wonder. Okay, your procurement should have a shot to take it. 
+
+Speaker 1 (01:32:03)
+Yeah, I feel like if it were like a month earlier, honestly I think we could have, if we had worked really hard, we could have gotten something into some solution, and then they would have had time to like, do the migration at least, but it's just a really hard timeline. It's the holidays. I can't wait. 
+
+Speaker 1 (01:32:40)
+It sounds good. 
+
+Speaker 4 (01:32:48)
+12, Spencer was good to see you. 
+
+Speaker 1 (01:32:51)
+Yeah, it was good seeing you. 
+
+Speaker 2 (01:32:55)
+Thank you so much popular. Got a piece of friends who 
+
+Speaker 1 (01:33:03)
+Uh, oh. 
+
+Speaker 4 (01:33:07)
+Yeah, it went forever as far about that. 
+
+Speaker 3 (01:33:12)
+That is, India has to come back down. 
+
+Speaker 4 (01:33:13)
+That's right. 
+
+Speaker 2 (01:33:15)
+And then he got introduced to friend. 
+
+Speaker 1 (01:33:17)
+I know I know the way now now you can't take it back, but yeah, I would love. I would love a tour at some point for sure. 
+
+Speaker 4 (01:33:42)
+Make sure the boys are shutting. 
