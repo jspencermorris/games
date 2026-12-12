@@ -1,0 +1,548 @@
+Speaker 1 (00:11)
+Good. 
+
+Speaker 2 (00:14)
+You're gonna skew. 
+
+Speaker 1 (00:15)
+Yes, I've got it. 
+
+Speaker 2 (00:22)
+If I'm all right well, thank you guys for joining the meeting, I just wanted to walk through you both to kind of align on some of the options for kind of your data needs, and specifically like the foundational needs for getting data, potentially into a limb system. So my understanding is that there's really potentially like 5 data streams. First one is a data that is being generated A heritage, I guess emacs site, which is called Bedford Park, and that site's been generating data, so my understanding has not been going to any limbs, but you would like to essentially capture it so that it can be visualized and combined in dashboards into map. 
+
+Speaker 2 (01:07)
+And then same thing for A third party lab called everyon. And that same thing for B.Tech and stc, I guess your transitioning testing to those technology sites so that it can be done kind of at those locations as well, and then I think there's a fifth site, which is A Plants that might open up in Kentucky in sometime in 2028, which is not the immediate ask. Is that right, honey? 
+
+Speaker 2 (01:34)
+Okay, so I think we have, we have a pretty good handle on the stc data getting into laviadage, as well as the B.Tech data getting into lavage, but really where the questions are still remaining is around the third party avreon, as well as the Bedford Park. And so I just kind of wanted to chat, you guys to walk through what the options are there. I know you guys have both worked together kind of before on Stir party data, getting into that advantage so that you can both have some kind of background and knowledge about how I want you to go, and so I just kind of want to walk through the different options for both Bedford and Bedford Park and the third park. 
+
+Speaker 2 (02:17)
+Now, so let's start with the third party lap, because that one, there's my understanding is there's just one test point cell, and you guys are both familiar with that process, so can you walk me through, like, what would it take to get this avion point, sound test into lab, manage as a third party lab, and and Why would that be the right decision? Why might that not be the right decision? I don't I guess you guess any. 
+
+Speaker 3 (02:47)
+Okay, so if you want to get it into my ban. Creating the third cardiacity, for that lap, the same as other third party maps that have been created before, but I think we need to review that if does That's something we were going to review with trunk, right? 
+
+Speaker 2 (03:12)
+So Trent is AI correct me, if I'm wrong, is any of I believe he is a quality advisor in the like, he's a history of like quality expert of the data quality, like the process around processes around generating data, and ensuring that it's like appropriately cataloged based on its risk. Level. 
+
+Speaker 3 (03:33)
+Yeah, so the reason why I said that is if there's somewhere that third party lab dat. That's the official repository other than left bandage, then Possible to save it there and then pulled it into it to So you could pull the data from matter You wouldn't have to have it in that bandage. If you wanted in that bandage, then, yes, we can create an activity, and put it in there, you could either Judgment or with departure as we've discussed before, so that I think those would be the options. 
+
+Speaker 2 (04:05)
+And that would look like if I can just modify the slide that I'm showing, rather than having the third party lab. Go to a share point, it would be like going to I think what I saw the other day is this would be like some sort of data breaks location, so maybe actually it would go to a share point. 
+
+Speaker 1 (04:22)
+What's the location for that? 
+
+Speaker 2 (04:24)
+It's not set, it's done I think part of that is what? That was his name Seth yesterday was talking about that. The alternative would be supporting it to math hub via something called data breaks. 
+
+Speaker 1 (04:39)
+Taylor Griggs, okay, that's these data bricks Vs the data. And the snowflake of these we're talking about what's the difference here? 
+
+Speaker 2 (04:48)
+So data bricks is, I can show you what it looks like because I happen to have it up here. 
+
+Speaker 1 (04:53)
+Is this something I mean? If that's the choice, I think it's also working right, it's fine. It's okay. 
+
+Speaker 1 (04:57)
+So you have a clear guideline for it. It's like, okay, this is a choice we recommend then it can solve the gift. 
+
+Speaker 2 (05:02)
+Yeah, I mean, I'm not saying I would recommend that my my kind of colonized perspective is that I would say, get it into a lab image, because then it can be available with other data, right? It is laboratory data. So that would be my hold. 
+
+Speaker 2 (05:18)
+I've recommendation, but data ricks itself is it is a whole virtual environment that has final systems, and it has linkages to repositories, and you can connect it to compute clusters, and you can do a lot of things with it. You can run code, front data bricks, so it's a way of like connecting everything together. It's really more like a platform for data transformation rather than data storage. 
+
+Speaker 1 (05:49)
+Business, I write, we are okay for solutions, no matter go to marijuana. You don't go to database as long as I can line like that solution. You can just confuse the flag one which has said, if we decide to go, technically, it's not difficult to create a message, they're right, so it's more about the since then I went to I can wish it's the way you should go based on maybe some assessment to you need to do. 
+
+Speaker 2 (06:13)
+Upon it so you seem to be familiar with the third party thing, so how would it work like with the third with averyon email you padf or something, and then you would upload it to limbs, how would it work in practice? 
+
+Speaker 1 (06:24)
+So first gives the azenia's path right asenio created a message in links and the creator the holiday will be passing out on this right based on the standard formatively provide. Then, once this is ready, names for the April 1 week could be the one to raise requests and upload the different names like I raise the request for what I did for this testing item then a rebound will send me the all user sharepoint currently a use sharepoint to share the results with us, which will be 2 documents here one is kind of Excel formed with like some data we get to passing out the other one is something like a clear, something like attachment. 
+
+Speaker 1 (06:57)
+We then we can upload the post documents to links, then it's already right. 
+
+Speaker 2 (07:03)
+So in your workflow, you as a requestor would also be responsible for uploading the document into Lim. 
+
+Speaker 1 (07:10)
+Yes, as, of course, a pathway. Yes, not for that, but I want to talk about everyone. 
+
+Speaker 2 (07:13)
+Just for Avery yes, okay. That is clear to me, so then I guess housing. The only question for Arian is we would need to check with trend, I guess and then confirm that it is okay to store third party lap data in my advantage is that the check that we need to make with him. 
+
+Speaker 3 (07:29)
+No, the check would have been if we were going to buy Tesla advantage. Because, like, currently, we're storing third party data, in advantage, it's been that way since the rollout. We've had the third party activities, and previously where there were just attach Created parcer, so the data would be easily accessible to the requestor I just create the activity and label everywhere that I can, that it's third party. 
+
+Speaker 2 (07:53)
+And 
+
+Speaker 1 (07:55)
+This is happening as a choice. True, but I want to take all like they have 
+
+Speaker 2 (07:59)
+Yeah, and kind of with this being like, do you know the risk level like, is this high risk data? Is it median? Low? 
+
+Speaker 1 (08:05)
+Currently, as Laura is the phone we've wrong, but we are working with asset. The cartel advisor to qualify this console data as meteorist, but we haven't finished yet currently taking it as low risk. 
+
+Speaker 2 (08:15)
+Okay, so you're working with assault, so I think Assad would be the quality contact, we would probably want to be aligned with in that case, since you're already working on some of that. 
+
+Speaker 1 (08:23)
+Yeah, yeah, you can't check with him. He's helping us to qualify over in coincidence, media risk okay. 
+
+Speaker 2 (08:31)
+I'm taking to notes. Okay, Connie, can you can you work with the assistant so my and I do want to check with Assad one more time, but based on what I'm hearing from both of you, it sounds like we should pursue like we should just do what you said, Connie, right? Step 1, create the method in lab damage. 
+
+Speaker 2 (08:53)
+Step 2, create the partner in lab vantage and then step 3, you know, once you get the data, you would upload it to lab damage, and then it would be parsed, and then automatically flow through existing pipelines to get to that hub. So that seems like pretty straightforward to me, do you guys agree? 
+
+Speaker 1 (09:07)
+Technically, yes, this is a way I go quickly. Okay. 
+
+Speaker 2 (09:10)
+Great, so let's let's go with that for our working recommendation for everyone, and I will check with Assad on that, just to make sure, but that seems like the way to go. So what would you need to say yeah, to start making that happen? 
+
+Speaker 3 (09:23)
+Yesterday information, the data sheet It's kind of like the same the same For the intertech, one 
+
+Speaker 1 (09:29)
+I know, I know I'll find I know those what's looking for. 
+
+Speaker 3 (09:33)
+Yes, yeah, yeah, yes, just kind of very good about providing them ups. 
+
+Speaker 1 (09:37)
+And yeah, so I actually already have that I'll just go to ask the border information, but Pennsylvania will help to confirm this to rewrite shareh. 
+
+Speaker 2 (09:45)
+I agree, and I think Connie, just fyi, there's like a meeting on Tuesday with the interim governance council. So based on our discussion today, I'm going to recommend we just go with lapantinage. Now they may have some different feeling because they know about Aurora, but I strongly feel like based on talking to you guys today, and assuming that assign doesn't say anything different really. 
+
+Speaker 2 (10:05)
+That just seems you've been doing it already like that makes sense to me, so I would strongly encourage me to go that route. For everyone. 
+
+Speaker 1 (10:12)
+We actually have a lot of data, but quite so, if from area it's the most kind of urgent top part now for us to connect right. So based on our data set project, I think it will be very realistic to go through like when for this one onest. Meanwhile, especially, I guess you still need to help. 
+
+Speaker 1 (10:27)
+Like, what's the other choice? I don't know if the data break or for other society lab data to feed 
+
+Speaker 2 (10:32)
+Yeah, I would say, if we can, if we can validate this approach with the intergovernments team for avrion, for the coin cell testing, then I would say, if that's probably like a strong precedent for them, that going forward. Like other third party data could go through the same process. And get it to lab advantage, just as we're describing today for coinsail. 
+
+Speaker 2 (10:49)
+But we'll see I'll ask him about that. By the Tuesday meeting, but thanks for it for letting me know that other ones could be coming up after this one. So now let's talk about Bedford Park, that Bedford Park seems like in some ways, simpler in some ways, more complicated. 
+
+Speaker 2 (11:03)
+So I guess it's an actual ExxonMobil owned site, right? And there are, how many, how many people are working there in the lab county? Do you have any idea? 
+
+Speaker 1 (11:16)
+Chicago Iowa, but basically there's 23 people are the key focal contact for us. So like I would say they will be the main one to help us upload the data if we create the message there like 2 reasons. 
+
+Speaker 2 (11:33)
+Or some of these people 
+
+Speaker 1 (11:35)
+The most important levels can also advisor is called the David, who Hu is the most name, David research that David, the yep, the so this will be, I think he will be the focal point to upload the data and do all these things, but we also have several other people, but I think he will be the focal. 
+
+Speaker 2 (11:54)
+I know it says he's outside of our organization. 
+
+Speaker 1 (11:58)
+Yes, so they have yes T right. So a lot of people in that side under X are under similar situations like they have a 100% Em, but for the immune system, all these are not integrated. So it's still like things. 
+
+Speaker 2 (12:12)
+Does he Does he have like a lab land you know, he has a lab land account or anything like that. 
+
+Speaker 1 (12:17)
+I used to interact with it's a long time ago I checked with The owner before ever 
+
+Speaker 3 (12:26)
+Yes, right now, right? 
+
+Speaker 1 (12:27)
+I gave so Irani helped me check the systems under these 2 guys, with one of the other one, and he think they have successful advantage. After that, I asked the David to try, but I don't think he said, we cannot open access like to lavage, then I talk to them again, and he thinks it should be no issue to open success and for people to use the lab lancage system in their computer-based on, like we also have contractors or these using right, but he said he needs a double-check on this, so I have a doctor the final response from the yet you may also have check has I don't think I think technically I should work. 
+
+Speaker 2 (12:58)
+Yeah, we can check into that. I'm just curious like where he sits in the organization. 
+
+Speaker 1 (13:03)
+Because organizations, I think they are under emacs, it's not always 
+
+Speaker 2 (13:07)
+It's not just different, it's okay. The reason I'm asking is because like our scope is global lab operations right glo, which are ExxonMobil. Right, and so I don't know if this counts. 
+
+Speaker 1 (13:21)
+Currently, I don't think they are in the jail, they are under emails, and emacs are underwear. I don't know, bcs, Em as a solution, the Em, the psp, maybe I don't know actually, but I don't think they're under the jail. 
+
+Speaker 2 (13:34)
+But what's going to happen to the site bed for park, like, is it going to do you think it's going to be around for a while? Do you think it's going to go away? 
+
+Speaker 1 (13:40)
+We had to mention this level of close and kind of middle late of 28 okay in 28, this level start operating, and then little movements has been to Kentucky kentucky as a site for image site that they are built, pilot and commercial unit. Where else I knew that the fairy 
+
+Speaker 2 (13:58)
+Culture and where is Bedford Park? Is that in Kentucky? 
+
+Speaker 1 (14:01)
+I thought this one is actually in the 12 years around Chicago, somewhere near Chicago, all the way I never been there. I think it's close to Chicago. If you have to make sure that it' 
+
+Speaker 3 (14:12)
+Fight, visit coming, so you can go visit Chicago. 
+
+Speaker 1 (14:14)
+You know, I used to plan, but I now I think they control the people to visit all those like, because the emails people have ever visiting something like that. Yeah, yeah, so it's interesting in Chicago. So the emails supergraph, right? 
+
+Speaker 1 (14:29)
+They have to run siting in the Bethel Park, mainly only I think 2030 people for the last side they call research center, then they have the unit, the manufacturing site, including Kentucky, and now we are building the whole first agv one and a pilot and a lab in Kentucky. 
+
+Speaker 2 (14:45)
+You said there were 20 or 30 people at Bedford Park. 
+
+Speaker 1 (14:47)
+That's a number that you have to mention, but I'm not sure the people who are we are having all the interfaces that 23 persons, only the rest of the I don't live in their operators. I'm not familiar with 
+
+Speaker 2 (14:58)
+Yeah, I mean I do think since this is a so I don't know about this one, but if we did, if we were able like Evan suggested to be able to get them into black image, I suspect I suspect there would need to be like some really close collaboration, and maybe even some training involved, yes and you know, we would need to think about that to get them up to speed on how to use that image. 
+
+Speaker 1 (15:19)
+Yes, we are in 
+
+Speaker 2 (15:20)
+Yeah In addition to so okay, let's suppose that they can't go into that image, like Evan said, and let's suppose that Anita agrees, okay, even though they're new next, we are okay with getting them to advantage. How would it work for them to say young? Would that be a new site? 
+
+Speaker 2 (15:37)
+Would that be a new yes? 
+
+Speaker 1 (15:40)
+We have to be a new site. Can we treat them like so happy similar things in super pack and do like what we did for fossil packets in myself, rather than create a new science. 
+
+Speaker 3 (15:51)
+A very similar so, yeah, so it would take it's just a it is a little bit of extra work, but then it'll well If you wanted to treat them as a third party lab where they sent you the data. And you uploaded, then we can create them as a third party lab if you want to treat them as For them to be able to upload data and have access to lab bandage, then we are we Create their site in all of that, and they would be just like any other site that has access to that edge. 
+
+Speaker 1 (16:22)
+Oh, okay, then what else we need to do? If we want to attempt to change the upload data besides the one, the somewhere you need to do in the links, right? Besides, what else we need to get any approval or something like that. 
+
+Speaker 3 (16:36)
+We would need to talk to the quality department to see if the same quality rules apply to them. So Qualifications equipment, oh, gosh. Where, you know, whatever the risk level is, if they need to comply with that with diams. 
+
+Speaker 3 (16:55)
+We need to find out from the Good rules, we need to follow. And then we can create the activities according to those rul. 
+
+Speaker 1 (17:02)
+So first, these will be lower status. Second There's messages, the point is that we actually want to avoid those to spend too much time on the LGBT comms, these kind of things, right? So yeah, at least to talk to party advisor to say like. 
+
+Speaker 1 (17:18)
+I mean, if there is a way like we don't get those assessments as there are rulers today, they don't have a very simple one, as we treat them as lowers the data. And as we send you to create the new science on avantage otherwise all, if this cannot meet the only way we can go something similar to a room, okay, we can also accept that, I mean, if that's a choice like me or someone in our team who raised the question here, to be the one, upload data, we close, accept that, okay. 
+
+Speaker 3 (17:44)
+We can find out because there are going to be treated like Exxon employees, right Exxon contractors or 
+
+Speaker 1 (17:49)
+Okay? So 
+
+Speaker 3 (17:52)
+This is just an idea of We can Create their activities as Activities, and they wait. 
+
+Speaker 1 (18:02)
+Yes, happy middle. There's no difference for them and elsewhere. You can f****** then they can still upload the data because they can upload sale with us right? 
+
+Speaker 3 (18:10)
+Okay, then we may not be able to treat them as third partys. 
+
+Speaker 1 (18:14)
+Yeah, that's a problem. 
+
+Speaker 3 (18:18)
+That if we owned it, then Spencer, if we owned it, then we're going to have to create You can double-check with the quality team, but I doubt that they're going to If we own it, because then we own all of the quality aspect Kind of certify it that you're following, you know. 
+
+Speaker 2 (18:36)
+But they're at a different email address. 
+
+Speaker 3 (18:41)
+No email address counts. But as fast the quality department, I mean, if they may, it may be like a likes of counties, right? We were something like that, I worked for innovation, and we were Exxon. 
+
+Speaker 3 (18:56)
+We worked on employees, but you know, we had to sign You know, I engage in different things like that, and we were kind of in a sense 
+
+Speaker 2 (19:06)
+They were also those innovation. People were collecting data at a technology site, which had a quality team supporting them. So I was taking, like, yeah, I feel like we should check with the quality team because if they're not actively supporting this site, then 
+
+Speaker 3 (19:20)
+Yeah, no, we're going to raise progress, but we do have progress. 
+
+Speaker 2 (19:24)
+Yeah, it just depends like it would be great if we could treat them like a third party, because then we could do the exact same process as we were talking about with everyone, right? The real difference would be, they would have to have access to lab damage, and we can double-check with lava or with eviden. On that and then they would need to log in and upload the data through faa or something. 
+
+Speaker 2 (19:40)
+But that should be easy, I guess they would have to accept the, they would have to be trained on that vantage still. 
+
+Speaker 3 (19:48)
+He's like, yeah, but either way, they're going to need to be trained right? But I think what the question here is the master data sale, if we're going to be allowed to treat the master party or if we're going to have to treat them as another site. How many chests? 
+
+Speaker 3 (20:06)
+How big is the 
+
+Speaker 1 (20:08)
+So we put 4 messages right? Yeah, just 4 T, that's why we're like to create the quickly monthly drugs and spend too much time to get another way, right plus we have tracted the associated. They are using for report data, basically, they are using one standard associated to report all these calc. 
+
+Speaker 1 (20:22)
+So and it's time to it will be not difficult to present, you know, to create something right, because they're only modified bits in the sheet, then yeah, so it's more into the geologic. I mean, Spencer's side like a small passor so okay, for us to do this, or that's right. 
+
+Speaker 3 (20:39)
+So yes, Michael, I think that's going to be Once we get that information and Connie has all the master data, then we can start working on that. No, where does this photo the CMB priority? 
+
+Speaker 1 (20:52)
+You're meeting like a big hack. Yeah, so it would be Similar, maybe for 
+
+Speaker 3 (21:00)
+So well, actually, these will probably be done quicker. If everything is already developed. We had played because the biggest roadblock that I have right now with the CMB activities. 
+
+Speaker 3 (21:12)
+So I have activities and acceptance, but I'm just waiting for the lap, to tell me that So so that's a that's what I'm what's holding me up. I think we must retreat through you husband. It's already, it's already, yeah, so 
+
+Speaker 2 (21:33)
+Yeah, that is a tricky thing. If there's if the test is still in development, how do you? How do you get into that advantage? 
+
+Speaker 2 (21:37)
+It's not there yet. 
+
+Speaker 3 (21:38)
+You work some of these activities 5 times you know, and I mean we delivered them. It pursuers everything, and then they change it, just like the tga. I'm actually working on the mapping, running right? 
+
+Speaker 2 (21:52)
+So I'm looking at a massage calendar, it looks like he is out of town or out of the office at least this week. But I kind of would like to reach out to him Connie, since you've already been working here on the average on qualification for media risk. D. 
+
+Speaker 1 (22:03)
+But these are two different requests, right? I'm not sure that you have to go to oz. 
+
+Speaker 2 (22:07)
+I don't, I don't, maybe we could talk. Yeah, yeah, yeah, in the interest of time. Yeah, I was just hoping we could sit aside when already have a little bit of Conte. 
+
+Speaker 3 (22:18)
+Yeah, yeah, absolutely. 
+
+Speaker 2 (22:19)
+Now maybe I can pull it into this meeting. I'll tell you great. 
+
+Speaker 2 (22:40)
+Yeah, he is going to join, so I'm going to invite him in, okay. Maybe we can deal both of these down pretty well right now. 
+
+Speaker 2 (22:59)
+Hey, trick. Hello? 
+
+Speaker 4 (23:03)
+I don't get a track and meet with her yesterday. 
+
+Speaker 2 (23:05)
+Nonprofit at all, thank you so much for joining me right now, so giving want to give you a little bit background, so Connie, here is working with the CFB team to basically start doing some analysis on data from a bunch of different sources, right? Hopefully you can see my screen, and we're talking about a couple of things here, but I think most importantly is this one Bedford Park. So the background here is that there is a company, emags, I think, is what it's called, who we're creating these graphic materials, and they were recently acquired by ExxonMobil, and so they have this Bedford Park laboratory location, which is sitting just outside of Chicago, and they've been generating data for subtile, Connie and her team are asking to ingest their data into lab, manage or limbs solution so that it can be piped forward and sliced and diced to combined with other data sources that are eventually visualized in that hub. 
+
+Speaker 2 (24:02)
+And so there are these 4 test methods that the CMB team is interested in. Kind of structuring into land manage. And we're talking about two different approaches to doing this. 
+
+Speaker 2 (24:13)
+So the first approach is, and this is assumed, and both of these assume that these folks are able to access lab damage, because they are like if you can see my screen, they have this at X level windows. Yeah, so yeah, so they're external, but apparently their ex on mobile employees. So that's an open question. 
+
+Speaker 2 (24:31)
+But this is an ExxonMobil acquired site for park that's producing data, and so the 2 options that seem to be available are option. Number one is Treat them as a third party vap. And my understanding from speaking with yassini and kanye, is that Third, party laboratory data is already being adjusted into lab damage, and this would just require like, creating some activities. 
+
+Speaker 2 (24:58)
+And then we would still need to train the Bedford Park people. Personnel to upload the data Using my energy, so they would still need to like interact with lab damage, have access to that system, upload the data on everything. If we want this third party lab route and the second option would be treating Bedford Park as like a new site, and then this would involve creating new site and land vantage new. 
+
+Speaker 2 (25:24)
+Work areas as well as right. These two things And so we're really not sure which of these makes sense, especially from a quality perspective, because it's kind of a weird Gray area that none of us have seen before, where it is an ExxonMobil site. We think, but we are suspicious if they're, you know, if they have historically followed the quality practices like do they have sqc do they have low high medium risk qualifications, cognitive mentioned that the data are all low risk. 
+
+Speaker 2 (25:54)
+But yeah, we're just wondering what you think about this. If you've seen anything like this. 
+
+Speaker 4 (25:58)
+We haven't really seen anything like this, but my first question is, when you music treat it as a third party lab and direct my understanding. The third party labs are a singular activity, but there's no parcel metadata associated with it right. There's no scalars to find things like that is are you still intending to create those in the scenario one 
+
+Speaker 3 (26:14)
+Yes, they can be parched as long as we have the tablet. It can be coursed as long as we get the files from them. 
+
+Speaker 4 (26:25)
+Okay, so the activity is the third party activity is you would create would be similar to number two. You just wouldn't be defining a site. So to speak. 
+
+Speaker 3 (26:31)
+Correct? Well. The psych would be defined as a third party lab and some identifier for the 
+
+Speaker 2 (26:42)
+Okay. So I think in terms of creating activities, yeah, they could have parcers, there's a solution to parse third third party laptop, but a big difference would be they wouldn't need qualification or certifications right can't. 
+
+Speaker 4 (26:53)
+To be a part of us right When do you need the answer by, because I may want to consult with our global quality team to see just so we're urbanizing how the best passport, I mean, I have to tell you, I'm leaning personally, and leaning toward number two, if they're going to continue to generate data, but I recognize that, you know, not being in this quality system can cause issues. 
+
+Speaker 2 (27:13)
+I think that is another important nuance is that they won't be creating data past 2028, shut down, 2028. 
+
+Speaker 4 (27:21)
+Yeah, I mean, for short-term stuff like that, you kind of shifted men in tour number one. But if you want, you know, a better long-term solution, I got to bring it up in our team. I only trouble number one, because it's the simplest it fits what we do now, but if we in the future, you know, we're going to be using my advantage they or I know project or word things like that. 
+
+Speaker 4 (27:39)
+But number two May make sense as well. It just depends on if we plan to see more things like this out in the future. Well, so I know there's been a lot of work right to get lavenge to the point where you can parse it to bring it into, you know, this whole project you've got outlined here in the name of trade, so having distinct site metadata tied to it, maybe helpful right for helping sort it in the future. 
+
+Speaker 4 (27:59)
+So I mean, number two does make sense from a perspective. Yeah, I'm thinking more from a data actually standpoint that the call you had to be honest, what are like some of those sense from a data quality or from a data architecture standpoint, is probably the best option, and then we can kind of figure out how we handle it on a quality side. It may just be adding a quality flag that says, you know third party or something like that, instead of limiting your eye. 
+
+Speaker 4 (28:21)
+If that makes sense makes it 
+
+Speaker 3 (28:24)
+On the data risk. Yeah, okay, I understand what you're saying, so, because normally I label everywhere The elder cardilapso and their TV description and the instrument and all that, but if we put a flag on the data risk, the low medium, what is it a high critical? 
+
+Speaker 4 (28:39)
+That's kind of why I wanted to talk to our team about. Because even third party lab data, it generally has a risk associated with it. So alternatively, is it possible to add a flag that just says third party lab? 
+
+Speaker 4 (28:48)
+So I'd be flagged as a tpl, and then the database would be low. As you indicated, you know, that's how it would fall. That would probably be the cleanest solution, but I don't want to overcomplicate your We do have a third party left flag in that banishment. 
+
+Speaker 3 (29:02)
+It's hard to request the activ. 
+
+Speaker 4 (29:04)
+So there's an actual flag type to this is a third party Trinity. 
+
+Speaker 3 (29:07)
+Yes, that's what what II And the activities and part of like in the technique 
+
+Speaker 2 (29:17)
+Do you want to show each man? 
+
+Speaker 3 (29:18)
+Yeah, let me see if I have anything that I can share right now. I don't know what I'll do any shirts. 
+
+Speaker 3 (29:37)
+So currently what I do when I create a third party. It's like here. And when I They put this descriptor here, and in the name of the activity 
+
+Speaker 4 (29:56)
+That's okay, so there's additional 5 factor rather than just the name refix, of tpl. Yeah 
+
+Speaker 3 (30:00)
+And for location, I also And you're, you know, third party lab, whatever, it may be. So yeah. Cherry's over, like, if 
+
+Speaker 4 (30:14)
+You said all of the data risk is low, like guaranteed, or is there potential for any elevated? You may prefer for this data. 
+
+Speaker 1 (30:25)
+I think as to me, it's right. 
+
+Speaker 4 (30:26)
+I'm asking for familiar with the data generated. I heard that it was low spent very mentioned, but we were sure about that. And that's the question. 
+
+Speaker 1 (30:31)
+Well, for therefore, part of the forecasting measure the years we confirmed it will be low, and we will keep it as low, we are not going to do anything, then, for everyone has been concerned right? That's a real third party, which is currently it's low, but we have intended to make it middle risk, okay. 
+
+Speaker 2 (30:45)
+But that's a that is a real third party lab. 
+
+Speaker 3 (30:48)
+Yeah, so that one is easy, but this other one. Yeah 
+
+Speaker 4 (30:51)
+Yeah, so so from our perspective and our process, right, we qualify the lab like you mentioned. And after that qualification, what happened, you know, qualifies it for a certain risk level. And after that, it's sort of up to the data requested what they're going to do with it, so they get back to meeting risk, but we don't really have any, you know, there's no colic controls from our side that we see, we just ask them those qualifying questions about their assistant that uses from this perspective. 
+
+Speaker 4 (31:13)
+It sounds like I mean We could qualify, I mean, we own them, but we could sort of I said we own them, but, you know, we had qualified them as a third party lab, and have that evidence to back it up. And then they could be whatever, you know, tp on the system, but they're still part of like the third party. Lab, because they're not really Yeah, I don't say a problem, any rattle. 
+
+Speaker 4 (31:30)
+Honestly, I think go with the pathetics of the sense for now, and I'll let you know additional details, but it kind of sounds like you can pick a technically sound decision. 
+
+Speaker 2 (31:38)
+Yeah, we need to make a recommendation by. I think Monday is recommended. Yeah, so pretty so 
+
+Speaker 4 (31:43)
+Let me retire to my team today. And I'll try to get you an answer too. 
+
+Speaker 2 (31:46)
+Giuseff, if there's, if there's a if there's a strong preference, one way or the other that we get to know that sounds good, but it's good to know that potentially both can work. 
+
+Speaker 4 (31:54)
+Yeah, it's betrick. Park was the name of L. 
+
+Speaker 1 (31:57)
+That's a problem. Yes 
+
+Speaker 4 (31:58)
+Okay, all right, you'll know as soon as I get some kind of feedback more team. 
+
+Speaker 1 (32:03)
+Thank you, that's very helpful. 
+
+Speaker 2 (32:09)
+Okay? So Just any based on, based on what treasure said, seems like both could be an option. What would your and education, but like, especially essenia, I'm looking to you. 
+
+Speaker 2 (32:20)
+What would your preference be the path of least resistance that Trump was kind of alluding to there, okay? 
+
+Speaker 3 (32:26)
+The easiest way would be to create Very low. That might be litinate me. 
+
+Speaker 1 (32:36)
+Wait here. Let me look at 
+
+Speaker 3 (32:39)
+I'll be able to recycle a work area, a generic third party lab work area trying to remember it. But so far, I've created them for 
+
+Speaker 2 (32:52)
+Yeah, I mean, that seems like that would be easier too, because you don't have to worry about, like the training burden would be lower too on them, right? You don't have to train them like, here are the qualifications module of lab damage. Here's how you have to like, certify each other, you know? 
+
+Speaker 2 (33:05)
+They wouldn't have to accept the they wouldn't have to have a cue or a backlog, right? It would be a little bit more. Straightforward. 
+
+Speaker 2 (33:13)
+For you, Connie. Because I mean, you sound like, you know, the difference between submitting to B.Tech Vs the third party process. Now with the advantage with the B.Tech work area is that the analysts go in and they accept right like you create the request, but then they accept it. 
+
+Speaker 2 (33:28)
+And There's like a turnaround time clock. I think that's mainly the big difference here. 
+
+Speaker 1 (33:34)
+But basically I was playing like a basket of my understanding is no matter which way like we forget for our money, we ask the bed for power people to upload data, it should work right no matter how they upload like what we are doing for somebody or they upload like our analyst, right? It should work right. 
+
+Speaker 2 (33:48)
+Yeah, I think so. 
+
+Speaker 1 (33:50)
+Yeah 
+
+Speaker 3 (33:50)
+Because yeah, it should, because what we would do is We could either put their names in like if they're qualified well. No, we can't do that because they have not before. Leaving openers from like a third regular third product 
+
+Speaker 1 (34:05)
+Yeah, it's a bit different, but it's just the training or something, right? We can make it happen at all times that it's confirmed the language where we go, right. 
+
+Speaker 3 (34:15)
+Yeah, as long as he says, we can do it, then we can just start working. 
+
+Speaker 2 (34:19)
+And how does that work? Because we can talk about that with the qualifications. What they need, I'm just not as familiar with what they need to have like their methods documented in some way, or is it pretty? 
+
+Speaker 2 (34:30)
+Is that easy for that to do if they're not fully embedded into the GPT on Samsung met? 
+
+Speaker 3 (34:36)
+So for 3rd party labs, we don't have methods. Right, so they're not qualified. So when I create the activity II do not select the analysts be required. 
+
+Speaker 3 (34:59)
+Guidelines, right? But for 3rd party laps, it doesn't I removed that. So 
+
+Speaker 2 (35:07)
+Basically for where they're treated, but if they were treated as a new site, because it sounds like that's still something trench is checking with his team. 
+
+Speaker 3 (35:13)
+Yet, if they're treated as a new site, but they are still treated as a third party, right if they're treated as a as We can still remove the restriction. Okay, wonderful 
+
+Speaker 2 (35:32)
+Great, I think we have pretty good path forward. Yeah, based on the discussion today, it seems like the baseline recommendation for both everyone and beverk is third party lab solution. We'll see what trend comes up with if that contradicts anything, and I will also check with eviden on making sure that there are no access related problems for better print people, and then I'll make that recommendation pending that additional information and that we should have a final resolution Connie. 
+
+Speaker 2 (35:57)
+By Tuesday, I'm thinking 
+
+Speaker 1 (35:58)
+That's great. Okay, okay, make sure you're okay. By the way. 
