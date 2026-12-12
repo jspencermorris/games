@@ -1,0 +1,338 @@
+Speaker 1 (01:06)
+I connect to this room, okay. 
+
+Speaker 1 (01:54)
+How's it going here? So yeah, I'm here. 
+
+Speaker 2 (02:10)
+I'm Michael and the integrity. Core engineering in terms of material selection for projects, sites, research and et, cetera, and along with that, I'm also part of Lab engineer, so I work with friendship lab very closely. To get the test done. 
+
+Speaker 2 (02:39)
+Both the business requirements and review the results to make sure they are qualified disqualified good to use recommendation based. And exploring a portal that's how I got connected with the Spencer, to actually record all my data at a single location and make it more searchable. 
+
+Speaker 3 (03:06)
+Yes Yeah, I'm there and I'm the medium of mite has but handed it over to the Spencer and I'm sure he let you know I have like a couple years of experience with while I was a researcher for like 7 years, so I used -, and then I've been on the Midas team for about a year and a 1/2, so 
+
+Speaker 2 (03:26)
+As spending, you 
+
+Speaker 1 (03:29)
+So the reason I wanted to bring you guys together is because as Vishaka mentioned, she's been exploring creating a portal for interacting with Friendswood, for creating requests, testing requests and their non metallic slab, which is where we are today, by the way and doing testing in the Friendswood complex right now. We're gonna talk with some people in a little bit, but right now, my understanding is that the friends would cite is not really using any limb solution, except for potentially using Midas, for inventory purposes, is what it seems so if it's true that mitas, it's already being used for inventory at the Friendswood site, then, to me, it makes a lot of sense to explore using Midas for analytical testing as well, since that's the other major workflow that they're doing at the site. 
+
+Speaker 1 (04:47)
+So that's why I was hoping Aaron, you could kind of just briefly chat about what Midas can do. And maybe Vishaka, you can kind of stress test it and see if this is potentially the right solution for your needs. Does that make sense? 
+
+Speaker 3 (05:09)
+Yeah, sure, and I think Spence, you've said you showed her some videos, and how to give her an overview of might is already or 
+
+Speaker 1 (05:16)
+Yeah, I gave her an overview yesterday. II shared a video I don't think she's had time to review that one yet. 
+
+Speaker 3 (05:28)
+So I mean, it sounds like you need to register samples have an inventory, intimate analytical test. Is that correct? 
+
+Speaker 2 (05:38)
+Yes, part of it. So overall, what I was looking for was definitely the inventory part that's fairly straightforward. The second part that comes into picture is actually the testing, so my initial plan was to follow workflow, where I would raise the request on testing a particular product, and in my lab, every product is a unique product. 
+
+Speaker 2 (06:08)
+So there are no like a reputative qualitative testing or quality testing. It's more of a product performance. The review of everything so every sample would have a different conclusion on it. 
+
+Speaker 2 (06:25)
+So my view was to actually Me raising a request saying these are the samples of xyz product name. To be tested under this type of test at this conditions and once I initiate that request, it would then go to lab engineers, sorry, lab techs, and then they would fill in the data of pretest information, which would be inspection, mainly visual other qualitative, quantitative type of inspections, the test runs, usually in non metallic slab. From some of them are one month, some of them are more 6 months duration, a couple of them even go up to years, like 2 years of exposure, 3 years of exposure like that, and after the test is done, they would have other parameters to be evaluated according to the type of test, and that information is spilled by the lab engineers sorry, lab techs again and then the lab techs submit the test sheet back to me, I go through the results review, it, make sure that that's Technically correct all of that information. 
+
+Speaker 2 (07:47)
+If there's any suspicious inputs, then I make Then, redo some of the inspection data, and once everything is done I go through the information according to industry standard. And once that information is reviewed, a particular product is determined whether it's qualified or disqualified per some. I also or amp all of this industry standards. 
+
+Speaker 2 (08:16)
+There's another process after that, which I don't think we can collaborate in the portal, but it's another part of it is also writing a report and circulating it manually today. So I wanted to change that into making like a searchable option so that anyone can just say okay, product a is good. To use for this service, according to my final comments on the test sheet. 
+
+Speaker 3 (08:47)
+Can you give any so Midas, has analytical testing? Minus has stationary testing What can you give an example of the type of test you're looking at? Um, yesdm tests, are these just, you know, customized tests for the metallurgy group at 
+
+Speaker 2 (09:09)
+I was so most of them, I think we can classify them. Into template. A standardized template, so there would be around probably 20 to 30 standardized templates or different type of tests that we are running today, we do conduct customized test, but those frequency for those tests would be Maybe once or 
+
+Speaker 3 (09:41)
+Like your most common test, can you give me an example of what that is? Is it like the density of a material like 
+
+Speaker 2 (09:47)
+It's like Let me join the meeting, and I'll show you an example of Dasha template, so I can Talk through about what items that we look at. So the most frequent test that I conduct is The weathering test. It's like it has exposure of salt spraying and then exposure of UV on top of it so that would be the most common test I run in my lab there are up to 24 different type of samples exposed at a time we don't repeat any products, so once those 24 samples are tested. 
+
+Speaker 2 (10:33)
+There would be new 24 samples that get tested. 
+
+Speaker 3 (10:38)
+Now you are asking, what is the you keep saying tested? I'm just trying to understand like, what is the test? 
+
+Speaker 2 (10:45)
+Yeah, I'm just trying to open up a bed. 
+
+Speaker 2 (11:00)
+So When I say weathering test, it would have review of visual inspection in it audacious test blistering rusting cracking, flaking chalking. There's no like standard quality parameters like density, or its velocity viscosity. We don't have all of those parameters evaluated in this lab. 
+
+Speaker 2 (11:28)
+This is more. Performance evaluation type of Paramount 
+
+Speaker 3 (11:35)
+4628 is that is that is that the chalking task itself? 
+
+Speaker 2 (11:38)
+Yes That's inspection technique for ISO. If you are looking just for the complete test standard, it would be amptm, 21612. 
+
+Speaker 1 (11:54)
+So if I understand correctly, this amp is an industry standard for a suite of tests that need to be performed using ISO methods, but the methods themselves seems like cracking is itself a test method, or at least what I would think of as being a test method and then there would be some results or set of results associated with it, and then there's some qualification process that you do afterward when you're reviewing all of the results to say yes, this passes or is within some sort of specification of the result. 
+
+Speaker 1 (12:32)
+Yeah 
+
+Speaker 2 (12:33)
+That would be the right summary. 
+
+Speaker 1 (12:37)
+So then I think Aaron, the way I'm thinking of this is like each of those rows, 2526 etc, those would be I'm thinking Midas. Tests. But yeah, what are your, what do you think? 
+
+Speaker 3 (13:00)
+They would either be what so it's like For example, if I were to do Let's just say you were the test called gas analysis standard gas analysis 123 right, and it looks for methane and propane, methane, methane, and propane would be the results components, but the test would be standard gas analysis so I guess or this this could either be one test and the result components are addition, value blistering rusting cracking, or this is a template that has multiple tests in the template. I don't know which one it is, but and so there are many analytical methods that I multiple were those components. 
+
+Speaker 3 (13:45)
+But for example, if I wanted to have a template where I measured the viscosity and density viscosity intensity are two different tests, so I'm not sure what this would go under. But If you follow the way I'm saying like, is this one test that always has these results or have you chosen to combine, you know, eight different tests into one template. 
+
+Speaker 2 (14:07)
+This is one test, which requires all this evaluation to Complete the evaluation. 
+
+Speaker 3 (14:16)
+Okay, so I think the text would be like, for example, amp tm, 21612 and then in that test, we'll have all of these results components that would be had to be entered each time. The test was submitted on the sample that sound 
+
+Speaker 2 (14:32)
+Yeah 
+
+Speaker 3 (14:34)
+I mean. I think this could work in my It would take work right. Someone would have to set up all the tests and might is because I don't think these types of tests are available like, you know, it's called analytical tests. 
+
+Speaker 3 (14:55)
+So most of what we do are asm testing for Her liquid solids. I guess this is more materials metallurgy. I don't think there's any reason why we can't have it in minus. 
+
+Speaker 3 (15:11)
+You know, as long as the results components, you know, our numbers and letters, he can add them. It would take someone effort to learn. And you know, we have SMEs, and we have people too help, but if it doesn't be an effort I don't see any reason why this couldn't work about this. 
+
+Speaker 3 (15:31)
+I do want to caution that Minus is maybe likely going away. And I'll use the round number a couple years I mean, I think it has plans to migrate and to the next solution, whatever that is to product Gerard, but I just wouldn't want you to spend 6 months getting this set up and then 6 months later, they say, hey, you can't use it anymore. But So was that said, I think that you might as can fulfill all your needs? 
+
+Speaker 3 (16:04)
+They won't write reports or anything like that for you, but I mean it will have the data, it will collect the data, you could export the data you can, you know, you can export the metrics, it won't have any interpretation for you, though. 
+
+Speaker 2 (16:21)
+Would that give me an option to at least review the results and market as So over here at the bottom, I have a tab of freezers. So over here I mark it as okay. This particular sample number one is qualified for use at any site up to temperature 20C. 
+
+Speaker 2 (16:46)
+So can a third person look up sample number one and get this results and comments stab available to them. 
+
+Speaker 3 (16:56)
+Yeah, if you go on, I can share my screen, I can show you something. 
+
+Speaker 1 (17:00)
+And I was gonna ask, can you maybe send some populated data like that spreadsheet with actual representative data of actual samples that were tested? Maybe just to understand what it looks like. 
+
+Speaker 3 (17:18)
+Just as an example This is not my sample, but What you can see in tests is that I can view the allegory go for the sample. So you'll see all of these tests that were run, some of them were pending me, and they haven't completed yet. Some have been canceled, some have been completed. 
+
+Speaker 3 (17:43)
+So, for example The standard test method for bowling range was completed. It shows you all the results components of this. One method B6352 to 1 method has, you know, a 123 results components. 
+
+Speaker 3 (18:00)
+It also has a file attachment And you can do this, you can export it So if we had your test, like whatever that was, and the 12345, it would look like this, except your result's components would say, robstein, currently. When we're and then they would have the values. Our values can be unique. 
+
+Speaker 3 (18:26)
+Okay, so that would be, it wouldn't have to be set up or once it's set up, the read, people can submit test requests. I was eager to have an actual person running the test and would have to be trained on mites to printed the results. And once it entered the results, they would be in Midas available to anyone. 
+
+Speaker 2 (18:46)
+Okay. 
+
+Speaker 3 (18:47)
+I have no issue with having free. You know, free text as a result component so And you can see here, there's a remark 
+
+Speaker 1 (18:59)
+Yeah, so you could like, add a remark that says qualified for whatever the So That would be like metadata sampled metadata, but I do think I do think seeing an example of what the actual data looks like would help like, determine what, you know what that would look like, if it were set up in Midas, or something else, I do want to mention that because what Aaron said about mit is potentially going away in a couple years is a good point as well. And I'm thinking what I heard is that Friendswood is already using Midas, for inventory purposes. 
+
+Speaker 1 (19:50)
+So in my mind if that's true, then it might actually It might actually make like any of these limb systems could go away, we just don't know, but if if half of it's already done like the inventory piece, then that might like, and the sight is already like trained to use Midas for inventory purposes. Then we might already be like, we'll say 15% of the way there versus 
+
+Speaker 2 (20:20)
+We're transferring from land in the air, right? 
+
+Speaker 1 (20:25)
+But do you know anything about that area? 
+
+Speaker 3 (20:30)
+Inventory and that stuff is easy and that you learn it. And you're done, the hard part will be, I don't know how many tests you'll have, but you'll have to set that up. I mean, and I could kind of an expensure hasn't seen this either. 
+
+Speaker 3 (20:47)
+Let me show you this, or you guys walk home with someone else. 
+
+Speaker 1 (20:50)
+Yeah, show. SHOW. Show It. 
+
+Speaker 3 (20:55)
+I'm unimposed, and he's like a state burden, so I could mess up up. If I go to apple here, analytical master data. There's all these different results and points. 
+
+Speaker 3 (21:06)
+So let's just say it's rusting. You can see there's 5% rust time and I rust. I don't see rusting. 
+
+Speaker 3 (21:17)
+Russ tests, restaurantity, all right, so you can either use an existing one or we can add a new one. So for example, I will add a new one, I'm gonna call it rusty description. I had a new one called whatever crack Okay, you can see here. 
+
+Speaker 3 (21:41)
+This rejoiced component already exists, so we don't need head crack. So we have 2 results in one because I don't have to add that so what we would do here in mathematical management is we'd add a new message. And I'll just I won't do the R$, I'll just call it BG for your initials test part. 
+
+Speaker 3 (22:01)
+I'll make it active. We would probably have your own facility. We do that later. 
+
+Speaker 3 (22:12)
+You have a new friend with testing facility for meddling, so what we're going to do is we're going to add it, we're going to call it B GM for your initials and metal or D. How do you say you name sorry? 
+
+Speaker 1 (22:28)
+Zavishaka. 
+
+Speaker 2 (22:30)
+That's the one yeah, it's only one in 
+
+Speaker 3 (22:38)
+So active, we've So you now have your own facility being tested. Obviously, this requires technicians and operations support equipment, you know, the real stuff. All right, so you have your own test facility now we're going to go back to the method that I just made, which is vij test one. 
+
+Speaker 3 (23:05)
+And I'm going to add your facility I'm gonna add results, components, Taiwanese. 
+
+Speaker 3 (23:26)
+It's a measure, so whatever percent and resting it can do is I don't You can make them optional. You can add a remark. Let's go back. 
+
+Speaker 3 (23:50)
+We have your I would go to your Facility Mexican group that runs it. You make it active. The test runner again. 
+
+Speaker 3 (24:03)
+If I'm going too fast, this is fingers out I can't remember as it takes 10 days on the 1 g. If you won't put any load of them, it's okay. So we now have the method set up. 
+
+Speaker 1 (24:28)
+And one questionnaire, because I think what I saw before was that Vishaka, you had like pre information that had to be populated, and then post test information that had to be populated. Can you give an example? 
+
+Speaker 2 (24:42)
+So like thick thickness for a sample, it changes from prayers to posters, so I'll have two different thickness readings before the start of test. And after the 
+
+Speaker 1 (24:55)
+But those could just be results of the test itself, like pretest thickness, post test, thick. 
+
+Speaker 2 (25:02)
+Free test information would be inspected and noted now and then post tests would be also noted down because it's relative, so you wouldn't know how much you have degraded a sample Uber time. 
+
+Speaker 1 (25:15)
+10? 
+
+Speaker 3 (25:17)
+Those would be results in points right? So before the test, you would enter a thickness. Right? 
+
+Speaker 3 (25:21)
+So like, for example, we could just add that as 3 tests So So I believe that we still need posts that there will still be components. 
+
+Speaker 3 (26:16)
+It doesn't matter now. 
+
+Speaker 1 (26:18)
+Okay, that, that's pretty, I mean, what do you think? Bishaka? Do you think that that could potentially be meet your needs? 
+
+Speaker 2 (26:26)
+Probably. But we would have to just set it off that way. 
+
+Speaker 1 (26:30)
+Right? Yeah, to Aaron's point I think you would need someone and either your group or probably the friends would lab to have some expertise about how to do all of this, and you know, set it all up in everything. 
+
+Speaker 3 (26:47)
+You want, you know, you would want a like, I probably a supervisor with a lead technician to I probably weren't with the analytic sme, which is Michelle Warren, he would probably just respond to see this and you know, I would meet lungs twice, whatever long it takes to learn Midas, you're gonna have to do this for you know, every method and you know, the more results components, the more methods you know it will. There's no doubt it will take time. And yeah. 
+
+Speaker 3 (27:21)
+So Anyway, so we have a method right? So once in just so you can see what you can do is now you can cement for the method so I can actually submit this now for that message. I called it B. 
+
+Speaker 3 (27:41)
+D. So it's only available at your facility. I asked for how 
+
+Speaker 1 (27:53)
+So this would be juvishaka, submitting the sample for testing here at Friendswood, that's what he's showing. 
+
+Speaker 2 (28:00)
+And then they would input in results and Is there a way that I get notified when the test is completed to review the results? 
+
+Speaker 3 (28:11)
+You get notified when it's submitted and completed, you get an automated email. If they're yeah, and then you would go to Midas to leave the results. I mean, the email will have information also, but yeah, so you would get 
+
+Speaker 2 (28:25)
+And is there a way to create a like hold point? When they submit the results so that they are not accessible to everyone, unless I have reviewed it or approved, it is there a way to create a whole point in it or does it like once it's submitted, it's available for surgery. 
+
+Speaker 3 (28:49)
+Not in Midas, I mean, once the analytical technician submits it and completes it. It's available to everyone. Yeah, that's not a feature. 
+
+Speaker 3 (29:02)
+I mean, you could have a workflow, where before the technician submitted the device, they email you to hey, can you check this first and then that's more of a workflow rather than a limbs function? But Currently, I might just, it's a pel, it's not 
+
+Speaker 2 (29:18)
+Okay. So someday I 
+
+Speaker 3 (29:21)
+Difficult projects, and my justice is more for a Spencer, that does limit, like, if you're part of a project, only serve people to see it. So that's only that only works for blanks. So like, if you're an F1 motorsports, and you assign it to a project, like you'll see. 
+
+Speaker 3 (29:39)
+Private management, you'll see these projects like there are certain people that are in this group, I can't see it, because I'm not part of the group and I don't have the access, right so, but this wouldn't help you, because it's not available for Alaska. It's okay. That was one of that was a request you guys. 
+
+Speaker 3 (29:59)
+Can we make projects available more universally, but with Aurora, where there was not a plant? 
+
+Speaker 1 (30:10)
+Yeah Okay. 
+
+Speaker 3 (30:15)
+So if you want to, just, you guys have more timer now. 
+
+Speaker 2 (30:20)
+Oh, I actually have to jump onto a call. Sorry, but this was really helpful. I do understand it a bit about mine as 
+
+Speaker 1 (30:35)
+I think I think the key Vishaka would be identify if there are any any like critical pieces of your workflow that I haven't mentioned. Aaron didn't mention you haven't really seen yet, maybe especially after you review the videos and then we can talk through those just to make sure that those are possible to accommodate and then Aaron, do you think, are there any like videos? I mean, what you showed was just pretty much A lot of it right like creating the test submitting the tests etc viewing the test results, but are there any videos that maybe are available to watch offline? 
+
+Speaker 3 (31:16)
+I don't know of any videos alright. 
+
+Speaker 1 (31:19)
+No, that's that's fine now. Yeah? 
+
+Speaker 3 (31:23)
+I mean, this is where I think the technician would end up the result so you can see showing you had a comment second comment about values, right? Where you'll what you'll see is that like now when I search your attack like that sample Again, this is why you would do if this is what would be in a training between the sme and What I do and whatever else but you can see that 
+
+Speaker 3 (32:03)
+Right here is, here's the test right here. You can see cracking with Here are your results because you would be able to see 5 in 61 comment 2 comments I like it is versatile to I think Your piece and you could attach about too many if you had an attached picture or something like if you can do that. 
+
+Speaker 2 (32:25)
+Yeah 
+
+Speaker 1 (32:29)
+Great. Thanks a lot for showing that Aaron. I really appreciate it, and then hey, real quick, totally aside, but that set of information that I mentioned to you, that Claudia was interested in, it's actually not information she just wants to meet with you. 
+
+Speaker 1 (32:49)
+So I'm gonna set up a meeting probably for Monday for an hour. And then I think she really just wants to know, like she just wants to talk about Midas, like, I think it's just an informal discussion. She's gonna ask you things like what kind of like who are the users who are the main user groups like what kind of sites like a lot of the same kind of questions. 
+
+Speaker 1 (33:10)
+I've been asking you, I think she just wants to meet you as well. 
+
+Speaker 3 (33:14)
+Yeah, sure, at this time we and I do too much digits. 
+
+Speaker 1 (33:18)
+Yeah, I know I know. 
+
+Speaker 3 (33:22)
+So I hope this is helpful and you know, either. I mean, obviously spent or reading like every day, but if you have more questions I think once you guys set up, it would work, it would take some lightwork to, you know, the screens I just basically did you would have to do that for every method and you'd have to teach people how to do it. And then you actually need the actual equipment and technicians to learn it. 
+
+Speaker 3 (33:45)
+So you know it would definitely take some time after, but there's nothing that I think needs to change in my case which is good. 
+
+Speaker 2 (33:54)
+Thank you so much. 
+
+Speaker 1 (33:56)
+I think Sarah. And by Or should I stay? Yeah? 
