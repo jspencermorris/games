@@ -1,0 +1,530 @@
+Speaker 1 (00:11)
+Hello? 
+
+Speaker 2 (00:16)
+Hey, Spencer, how are you? 
+
+Speaker 1 (00:19)
+Good. Oh my, so many things It is non-stop. 
+
+Speaker 2 (00:29)
+Yeah, I was just in a meeting that I thought I didn't need to be in there, but I attended just in case and I was right I didn't need to be in there. I'm gonna tell Vanessa that I don't need to be invited to those because child would include me in random meetings, just in case people needed information. But now I don't think I need to do that anymore. 
+
+Speaker 2 (00:55)
+But anyway. 
+
+Speaker 1 (00:59)
+It's I. 
+
+Speaker 2 (01:01)
+Claria has a lot of knowledge that She's very good, so 
+
+Speaker 1 (01:09)
+Yeah, speaking of there is a meeting with Connie. From 12 to 1 regroup, for CMB data strategy looks like it's mostly IP people Keith Rye, do you know him? No Keith ride Mike. 
+
+Speaker 1 (01:29)
+Rish. Next year, charming. Claudios are Now Playing. 
+
+Speaker 1 (01:39)
+David hedge. One hey, luck Lynn Austin hall, the level 
+
+Speaker 2 (01:51)
+I wonder what their that's about. I don't know. Well. 
+
+Speaker 1 (01:58)
+Here, let me show you something. Because this is what? Connie chok. 
+
+Speaker 1 (02:07)
+I don't know if you've seen this before. 
+
+Speaker 2 (03:02)
+Yes, well, I see a meeting and by meeting scheduled. Oh, yeah? I've seen this, yeah? 
+
+Speaker 1 (03:16)
+This is what she was showing you, so she was saying If I can change the color So she was saying This The pilot plan. Is it going to start till 28? 
+
+Speaker 2 (03:41)
+And 
+
+Speaker 1 (03:43)
+And this is the same thing, I think the pilot planet. This starts in 28. She's, I guess there's someone in stc, who's been collecting master data for testing an stc that's getting into lap in which And she's been working with you to do the same at B.Tech for those approximately 15 activities you mentioned. 
+
+Speaker 1 (04:11)
+And then she said at Bedford Park, this is the actor actual lab that they've been working in for years. And so this is like a fully functional lab where they have 4 test activities. I need to so that these are like now, ExxonMobil, folks And in principle, they can Maybe smart energy might be a little sight, they might need a new work area, they might need 4 activities, and then the associated equipment and everything added there, and then there's this third party. 
+
+Speaker 1 (04:52)
+I'm like, which I think is avreon. And then there's just one test that comes there, which is called coin cell. It's not consistent with what you know. 
+
+Speaker 2 (05:08)
+No, I had. I had not heard any of this. The only stuff that I know was from intertech and And the other 15 activities this, but for park and this other stuff that's either new, or it hasn't been, it had not been shared with me before that I can remember so, but it seems to me that the Bedford Park, if they're established activities already, and they're Exxon people, we can create a work area for them, and it's only 4, so that shouldn't be a lot. 
+
+Speaker 2 (05:48)
+You know Unless they're like very complex data sheets, but 
+
+Speaker 1 (05:55)
+If they're homeless, the parsing workout, who does that, and what is the process 
+
+Speaker 2 (06:00)
+I do the master data for them. II kind of vet the the data sheets and stuff. And I sent them to navine and bargave, and they create the parsers and I validate them, and then I you know, let the users validate, if they want, if not, then I push everything, you know I do. 
+
+Speaker 2 (06:25)
+Create the activity in production and we push the The parse are over to production navine, and them put it in production, and then I validate it before I release it. 
+
+Speaker 1 (06:40)
+It's okay. So you're really handling a lot, because Yeah, you're if I can just add this what you're doing. Because you are Basically. 
+
+Speaker 1 (07:01)
+I'm just going to say coordinating between the Business And My personal If the technologists for example You are I would say. Working? Liquid waste month or so to define Collect the monster data. 
+
+Speaker 1 (07:42)
+And I would say, it's even more than that. The full set of like, I would even say, activity definition. Plus Mr data. 
+
+Speaker 1 (07:57)
+So maybe the activity definition comes up here, actually Just find And collect all of the master data. So that's everything Parameters probably handling a lot of the coordination for qualifications. Is that true is that even I think still 
+
+Speaker 2 (08:34)
+Yeah, like what I've been doing with the new areas and acceptance. I I qualify the sme that I'm working with, I do their qualifications and then for production. I have their lab manager do it, but in acceptance, he'll be doing it. 
+
+Speaker 1 (08:55)
+Okay. And then you're coordinating with the lab personnel and just say Developers to Developed to create the parsec's And then on top of that, you are validating everything I think I was there. Yes So that is a lot And then the problem I see with that is that if anyone, whether it's like someone in the business or My advantage. 
+
+Speaker 1 (09:48)
+That personnel or infrastructure Or anyone involved in that process has some sort of rework. You're coordinating with everyone else on their behalf. 
+
+Speaker 2 (10:02)
+Yeah, yep, yep. And that's been the situation with cnb. 
+
+Speaker 1 (10:13)
+As you explained, this Yeah I just wonder if that's really sustainable. 
+
+Speaker 2 (10:31)
+And no I mean, I've been doing it because I've had to, but it, I honestly I don't even know anymore. I've been doing it so long, but just like, having all this, like pretty much everything that vanished, when if no one else can do it, I've had to step in and take care of it. And I mean, it doesn't matter what area, what part it is, I've had to deal with it, because, you know, people are waiting for stuff. 
+
+Speaker 2 (11:03)
+So that's, that's how it's been. I know Claudia said she was gonna look at things and see if how things are gonna change, but for the meantime, yeah, that's I'm just, I'm just gonna keep doing it because we can't let things Kind of sit. 
+
+Speaker 1 (11:24)
+Yeah I don't know what I agree. I just wonder like. It just seems like if any piece in that chain that's broken, then It kind of ended up being 
+
+Speaker 2 (11:42)
+I get blamed such a yeah. I get black. 
+
+Speaker 1 (11:46)
+That's 
+
+Speaker 2 (11:48)
+No, it's true, because people they may not say directly me, but they'll say the lab bandage team or the lab bandage, didn't deliver or because that's what happened with this art situation. That he just kept saying, instead of saying we're changing the methods we're developing methods, you know, that's why they're not delivered. He kept saying that lab bandage has not. 
+
+Speaker 2 (12:16)
+It has not finalized the activities So That's why we had a meeting about it. But do I didn't attend so 
+
+Speaker 1 (12:30)
+Okay, well, I haven't heard anything specifically about that. But I do think I mean, I talked to Connie yesterday. I think she's really hoping to make Some more progress. 
+
+Speaker 1 (12:46)
+I think she said by the before the end of the year. 
+
+Speaker 2 (12:50)
+That's not very long because I'm i'm gonna be leaving at mid-december. I'm taking the last two weeks off. 
+
+Speaker 1 (13:00)
+Spell. 
+
+Speaker 2 (13:01)
+So they need to give me, you know, all the stuff she knows what to provide, so because I already created a bunch for her, and she was the most reliable one with the, you know. That provided the information that I needed. A final information 
+
+Speaker 1 (13:22)
+She's seeing pretty good. 
+
+Speaker 2 (13:23)
+Yeah, so and she was really good with the with the intake form. She ran, she really liked it and was using it quite well actually. So 
+
+Speaker 1 (13:36)
+So I'm thinking In terms of prioritization, if we can Her life and the rest and I wouldn't have completed it, but basically 
+
+Speaker 2 (14:00)
+In progress. 
+
+Speaker 1 (14:02)
+In progress, but mostly, you know, they're in acceptance, right? 
+
+Speaker 2 (14:06)
+Yeah, they're in acceptance, and they're awaiting approval from them. 
+
+Speaker 1 (14:11)
+Central bank and the list of acceptance defined Master data. And then I guess my push approval. For publication into production That seems like That seems like a good one. 
+
+Speaker 1 (14:37)
+Because then you know We will have deliveried those 5 or whatever. And before the end of the year So that one seems like the lowest hanging fruit, and then I would say beyond that like, maybe ask them to clarify as You pick a number that like a few etiquette activities. 
+
+Speaker 2 (15:09)
+Wait, so the first one where the provider list of that Those are the B.Tech activities. 
+
+Speaker 1 (15:18)
+Yeah, but I mean Yes Anytime. I'm at this, these would be like the in progress. The ones that are not In acceptance, yeah, there's still 
+
+Speaker 2 (15:39)
+Okay, so those those wouldn't be in progress. Those would be like not started or something like that. Because the ones that acceptance I would consider in progress. 
+
+Speaker 1 (15:50)
+Yeah Ideally like if we can work with like one person like one analyst. 
+
+Speaker 2 (16:03)
+Proactivity. 
+
+Speaker 1 (16:05)
+I would say, just for all of them. 
+
+Speaker 2 (16:08)
+Well, that's that's the problem that I've run into, though, because they keep sending art An art cannot provide me the information that I ask for to save his life, and I mean, I'm not trying to be mean, but I have asked them directly like for parsing. There were some data sheets that had The cells were labeled the same, and I asked him Which cell did I need to pull the data from, you know, row and column give me Rowan column. And he sends me A screenshot of the method So I replied back with a screenshot of the actual data sheet and asked him to circle the cell That I needed to pull the data from He sends me back a response, telling me that a certain parameter was the one that they needed. 
+
+Speaker 2 (17:18)
+But this other parameter was used in the calculation. So I had to recycle back again, and just say, please just circle the cell. It took 4 × 4 him to just circle a sail, so I knew which data which cell needed to the data pulled from And that has happened with so many activities that It's on, it turns into a lot 
+
+Speaker 1 (17:53)
+I feel like 
+
+Speaker 2 (17:55)
+So if they, if they use someone else that can actually follow directions, or answer a question. Then, yes, one contact would be perfect. But if they keep using art, it's not working. 
+
+Speaker 1 (18:13)
+That we can't control who they're going to nominate. 
+
+Speaker 2 (18:18)
+Exactly. 
+
+Speaker 1 (18:21)
+I mean, maybe maybe the better Strategy with him with certain people would be like rather than doing it over email, getting them into a room. Doing it real-time. 
+
+Speaker 2 (18:38)
+Done that. But he would not answer, because he had to go back to the Lab person. 
+
+Speaker 1 (18:46)
+Well then, pull in the lab person. 
+
+Speaker 2 (18:49)
+Exactly, and that's what I've asked for so now I'm talking to the lab personnel. 
+
+Speaker 1 (19:00)
+Is there are there like a couple of activities where there's one lab person who's responsible 
+
+Speaker 2 (19:09)
+Yeah, and those are the ones that I've that though, okay. 
+
+Speaker 1 (19:14)
+So 
+
+Speaker 2 (19:14)
+So here's the situation with that, remember the ones that I showed you, the 2 that were in dark green, that were ready for production. Okay, the lap person is Judy, the lap person is Judy, you okay? And she let me open that fire again. 
+
+Speaker 2 (19:53)
+So these right here These 2 Mohammed, they were ready for production. I met with Judy Yu, she gave me, she sent me their data. She I got the parsures made everything validated, everything's ready. 
+
+Speaker 2 (20:15)
+For production, then Stephanie markson markinson. She is, I guess a researcher or something. She comes back and says that she doesn't want the data sheet to say, you know, she wanted to change the parameters. 
+
+Speaker 2 (20:37)
+So now I have to go back to change the activities. And update the parameters, which means we have to change the mapping. To change the parcels. 
+
+Speaker 2 (20:53)
+So that's, that's what's going on with this area is that you talk to one person and they give you the information that they think is final, and then somebody comes back looks at it and says, oh no, that's not what we need. We need this. So That's what's taking these so long because I've delivered like specifically, these 2 activities. 
+
+Speaker 2 (21:18)
+This is the fifth time delivering them. 
+
+Speaker 1 (21:21)
+And these were on my that list that I said the first one right provide them with a list of B.Tech acceptance to find so these would be on that list. 
+
+Speaker 2 (21:32)
+Yes, they would be. I mean they should be because I've worked. These are the ones that art gave me the information without checking with the sme twice. 
+
+Speaker 2 (21:45)
+And then the third time when I said, look, we can't be doing this. I need the sme. That's when they started include, he started including other people. 
+
+Speaker 2 (21:57)
+But now it seems like there's too many people involved, because they keep changing it from one person to the other. That's the problem with this whole thing. 
+
+Speaker 1 (22:18)
+Yeah, I mean Hi, I feel very strongly that we should try to focus on the 5 that are green, the 5 bright green ones. In rowa or Colome Bay Because that way we can Right? If she's at I think she was expecting all of it to be delivered by the end of the year. 
+
+Speaker 1 (22:55)
+Right, so we need to find a way to get her something. 
+
+Speaker 2 (23:00)
+I mean, we can. I can deliver these with what I have. That's not a problem, but if they come back and change it, then it's not delivered anyway. 
+
+Speaker 2 (23:09)
+Right? Like like these right here This one Olivia told me she I actually, I didn't change that I need to These 2 here, she put them on hold, because they're in development. It's not what they they thought that they were going to use. 
+
+Speaker 2 (23:35)
+So she told she just sent me. An email let me see if I can. 
+
+Speaker 1 (23:47)
+Yeah, but just focusing on the green ones, right? 
+
+Speaker 2 (23:52)
+This is the green ones. Say. 
+
+Speaker 1 (24:00)
+Well, I want to yellow. 
+
+Speaker 2 (24:02)
+Well, I just changed it to yellow right now. 
+
+Speaker 1 (24:06)
+Oh, I mean the darker green ones. I thought it was lighter green. 
+
+Speaker 2 (24:15)
+Yeah, okay, so these they should be light green. Because I have to go back And change the parameters again I had delivered these. These were ready for production but they came back here. 
+
+Speaker 2 (24:34)
+Let me Let me show you. What is her name? I mean 
+
+Speaker 2 (25:14)
+Here it is. Is it possible to change sea? So On all of these 
+
+Speaker 1 (25:25)
+Whatever you're showing you 
+
+Speaker 2 (25:27)
+I'll Don it okay, now. Let me stop sharing this. Where is the 
+
+Speaker 1 (25:37)
+Oh, I'm 
+
+Speaker 2 (25:49)
+It's just so weird and Just not sharing my Okay, is this sharing my email now? 
+
+Speaker 1 (25:59)
+Yes 
+
+Speaker 2 (26:00)
+So see these were Parsons are done. Everything was complete ready for production. And then She decided that she wants to change that seek. 
+
+Speaker 2 (26:15)
+Judy had already approved A It was ready to go. Stephanie markson comes in and says, no, she wants to change the parameters. So this is what I've been dealing with. 
+
+Speaker 2 (26:36)
+With this group, we do all the work, everything's ready to roll, and They come back and do this. So now I have to go back. Change the master data. 
+
+Speaker 2 (26:47)
+We have to change the mapping. Possibly the parts are depending on how they created it. 
+
+Speaker 1 (27:02)
+What you're saying here, what do you think would be? If the goal is to deliver like It's just 5 activities before the Before everybody goes on vacation, what do you think would be the most likely way to succeed? 
+
+Speaker 2 (27:23)
+Get them to stop changing what their a** is. 
+
+Speaker 1 (27:28)
+So like put everybody in Virginia, email chain or 
+
+Speaker 2 (27:38)
+Honestly, there 
+
+Speaker 1 (27:40)
+What do you think? 
+
+Speaker 2 (27:42)
+Will unfortunately the + 1 management. He has contributed to some of this confusion. Because what they did is they stopped providing me information and put together their own share point and their own spreadsheet to work outside of lavantche. 
+
+Speaker 2 (28:03)
+That's why I put a meeting together because They're wasting my time. If they're working outside of black bandage in a share point on this spreadsheet. And they're dragging their feet and giving me conflicting information for these activities. 
+
+Speaker 2 (28:22)
+Then all they're doing is wasting my time. 
+
+Speaker 1 (28:27)
+I'll leave another question I have is why is it hard in putting it himself? If he's their power user? I understand why you need to be part of the process to coordinate and like check the quality. 
+
+Speaker 2 (28:45)
+But what we can, we can give them the data Admin role. But do you really think that he's gonna do a good job, creating activities? 
+
+Speaker 1 (28:58)
+I don't know. 
+
+Speaker 2 (29:00)
+I mean, so far, he hasn't been able to provide anything that's needed for activity creation, but if you want to go that route, we can, we can just give them the data Admin role and say, okay, you create the activities, and then put in a ticket to get the parsers made 
+
+Speaker 1 (29:24)
+Well, I mean, I still think there's like a role to play in helping coordinate everything. Purchased. There's also, there's also a balance, right? 
+
+Speaker 1 (29:38)
+Because when When if you're responsible for all of the coordination and all of the data It could hand all of the data validation I mean, doesn't it really They have no incentive right here. 
+
+Speaker 2 (30:02)
+Exactly yeah, to do their part, no, no, no. I'm being serious like if we make him a data Admin, so he can Make the changes in all of that. Then, maybe. 
+
+Speaker 2 (30:21)
+You'll pay more attention, or he won't just come up with random information. 
+
+Speaker 2 (30:40)
+Other areas have, and he can work with power users from another area to show him how to To do the master data, also, because we have like Miguel Garcia, that's really good, and I've told him to, because at first I wanted to make him a data Admin. And he Like he couldn't follow directions for basic things. So I kind of backed off on trying to train him. 
+
+Speaker 1 (31:18)
+What do you think? Do you think we should do that? Again, if the goal is to get Connie, something before the end of the year. 
+
+Speaker 2 (31:28)
+If the goal is to get Connie, something for the end of the year. I would say, let them finalize the information for those that I have in progress and they would be delivered because they're almost, they're like, 90% done. I'm waiting on them. 
+
+Speaker 2 (31:46)
+But after those are delivered, then maybe we should move some of the responsibility over to them, because if they're going to be flip-flopping back-and-forth, let them use up their time, changing things. 
+
+Speaker 1 (32:11)
+And actually, part of me wonders like Why is it that? So this, I think you said her name was Stephanie. Is SHEIN the CMB group? 
+
+Speaker 2 (32:32)
+Yeah, I believe so. Let me see what her It says here's the product innovation NPMAT I'm not sure that she reports to Barath, not To reshome material innovation manager so she's in material innovation. I guess that's the CMB thing. 
+
+Speaker 2 (33:03)
+I don't know. 
+
+Speaker 1 (33:09)
+Yeah I Here's what I'm thinking. You you define a list of the top 5 activities because you know what is closest to being done. And then I would even say, you Rank the remaining ones so like just prioritize them in some sort of lensed. 
+
+Speaker 1 (33:37)
+That is based on the amount of effort needed to complete them with the highest priority of the top ones, minimal amount of effort and then pick the top 5, then I would say. Whoever needs to be in that email or if it needs to be a meeting that's going to, but whoever needs to be part of that discussion, identify them if it's definitely going to be Connie, and it's definitely going to be art. And maybe it needs to be Stephanie, maybe it needs to be Judy. 
+
+Speaker 1 (34:13)
+It depends on the activities, but Work. With them to not just work with them, like really put the ball in their court to To achieve consensus on what the this final state needs to look like, and then I would give them a deadline by the end of the week. So that that gives next week for all of the owner stuff, which is a lot. 
+
+Speaker 1 (34:45)
+There's The creating the activities there's the validations, there's the parser piece. I mean, it's kind of a lot. And then, I would also suggest to involve like the plan going forward would be involved. 
+
+Speaker 1 (35:09)
+So that he can start like training with these on why he's going to be doing going forward and shifting that responsibility back on them. Because I think Right now, it's just too much, it sounds like it's too much. I mean, it would be too much for me, especially with all of these coming from, so you have the approximate, I mean, it's That is a thing, which seems right. 
+
+Speaker 1 (35:39)
+They should have some ownership that's a partnership with them. 
+
+Speaker 2 (35:47)
+Yeah Yeah, I think that. Yeah, I guess I'll do that today. I'll I don't know if I can do that today because I have to put together another list for Claudia. 
+
+Speaker 2 (36:07)
+She asked me to. To add a bunch of information to an ado list that we have for that bandage, that has like 50 tickets. So And I need to turn in my idp thing And I have one other thing for her that I have to do today also. 
+
+Speaker 2 (36:31)
+So maybe tomorrow I can put together the list and and like, oh yeah, and I have that other email to send out, send back to Claudia also So I guess tomorrow I can work on getting that together. Okay. Because I don't know how I I'm not gonna work 12 hour days again like I did for the rollout. 
+
+Speaker 2 (37:00)
+I'm just, I'm not 
+
+Speaker 1 (37:06)
+To help. Bring that balance. I do think. 
+
+Speaker 1 (37:12)
+I do think longer term like trying to push push some of this back right? 
+
+Speaker 2 (37:21)
+Yeah Yeah, and I wanted to do that. I just can't find the right well, the right people that have been data administrants have moved on. And that's the problem. 
+
+Speaker 2 (37:36)
+And honestly, I really do think that if art becomes a data Edmund, he's going to be breaking a lot of stuff, just like Adam did, but we can test it and hopefully he'll prove me wrong. 
+
+Speaker 1 (37:51)
+Yeah, I mean, you're probably right. But 
+
+Speaker 2 (37:57)
+And let him friends, what happens exactly Yeah, we'll, I'll deliver, you know, make these changes get these delivered to them, and then. Then We can give art the data Admin role, and he can He can make the updates if they need him. 
+
+Speaker 1 (38:24)
+Do you think a meeting would be more efficient? 
+
+Speaker 2 (38:28)
+Yes Yeah, to communicate what we're just talking about right now. Yes 
+
+Speaker 1 (38:37)
+Who do you think should be in that meeting? 
+
+Speaker 2 (38:40)
+Connie and John Longwell for sure. It would probably be Connie, John Longwell, and if you think, oh 
+
+Speaker 1 (38:53)
+Her is John Longwell. 
+
+Speaker 2 (38:55)
+That's art, supervisor. 
+
+Speaker 1 (39:04)
+Can you can you set up a meeting with whoever you think needs to be there? 
+
+Speaker 2 (39:09)
+I think those 3 would be the The ones to communicate this too because it's going to affect art and John needs to know and Connie needs to know, but other than that, I don't think that all of the SMEs need to be there because they just need to provide the data either way, art is copied on most of the emails anyway. So I think just During Connie, art and John 
+
+Speaker 2 (39:54)
+So yeah, I can set something up. I'll look at your calendar and see well. Everybody's calendar. 
+
+Speaker 1 (40:06)
+Okay. 
+
+Speaker 1 (40:16)
+Yeah I think it's going to be a little bit awkward, but I think it's necessary. 
+
+Speaker 2 (40:24)
+Oh, no, I Yeah, well, it's actually it may not be so awkward because of the reorg, and all of these new things happening that they'll maybe just If we frame it like that, that there's all these changes going on, and all this stuff that That he can be a he, since he's their power user, that he should be a data Admin and be able to do this for them. So we just we'll frame it like that in a very positive way, and I don't think it'll It'll be awkward, but you might even like it and think that it's like a you know, an extra achievement for him. 
+
+Speaker 1 (41:18)
+Yeah, that makes sense. 
+
+Speaker 2 (41:24)
+So that way They can Yeah, like, I guess after the beginning of the year he could start working on stuff like that, or whenever he feels like it, but I'll just finish up what I've started because I've put in a lot of work on that. Yeah. 
+
+Speaker 1 (41:50)
+Okay. So yeah, if you can set something up in the next few days, then Yeah, back you up on that too. 
+
+Speaker 2 (42:04)
+Yeah, because that would be great, because that would free me up for the proxima stuff. Okay? 
+
+Speaker 1 (42:17)
+Yeah, and I feel like that. We've got a meeting with that coming up soon, right? Yes, and yet. 
+
+Speaker 2 (42:26)
+Oh, geez, okay, so in 1520 minutes. Yeah. 
+
+Speaker 1 (42:32)
+How are you feeling about that? Is there anything? 
+
+Speaker 2 (42:38)
+Sequence, in these meetings, this one is Oh, Emily and Miguel, this first one it's, it's not going to be too terrible, because miguel's a very good data at men and like this would be only like, if If they need help with stuff because he takes care of a lot of theirs. Okay. So yeah, this one is not gonna be The only thing he reaches out to me for is if they need parsers. 
+
+Speaker 2 (43:19)
+Then I uh I talked to I make sure that everything's in line to so they don't get stuck can't have to go back-and-forth I kind of vet them. But sometimes they just enter tickets too, so He's, he's, he's really good this guy, I'm i'm okay with. Okay, I'm not worried the other one is the one that they just have never used that manage, so they're by clueless. 
+
+Speaker 2 (43:56)
+Yeah But those are the ones that require a lot of guidance and work from us. But this one, you know, I think this meeting will be just to find out what activities need to be created and if he needs any help with anything. 
+
+Speaker 1 (44:15)
+Okay, good. Yeah, I think Laurent was going to create some sort of additional spreadsheet or something felt like hall yeah. So I would just say, have yours in the back pocket, because I think that one might be focused Enough that that can help drive in conversation forward. 
+
+Speaker 2 (44:46)
+Yeah, yeah, you're yeah, let me get that one ready. And I can share that if needed. 
+
+Speaker 1 (44:57)
+Just in case things I end up going in a completely different direction. 
+
+Speaker 2 (45:03)
+Yeah And yet, but he had it That is true. I don't expect Since he's a good data adman, he knows what's needed, so Okay, I'll have that. I'll have that list. 
+
+Speaker 1 (45:36)
+Okay. So you think we're, we're good, should we talk about anything else? 
+
+Speaker 2 (45:46)
+Um, and I I can't think of anything else that we need to talk about. For For this, I think the cmv thing Yeah, I'll just close out the activities that I have that are almost there and at least try to, if we set up that meeting and talk about it, maybe they'll give me their final, okay. Yeah, that's good instead of just dragging it along. 
+
+Speaker 1 (46:21)
+So I mean I think I think what would help. There is just I think you already have it, but the list of activities Highlighting the ones where we need them to finalize right for public 
+
+Speaker 2 (46:40)
+Yeah, sure. 
+
+Speaker 1 (46:42)
+And then If there's more right, like, if there's more Details that need to be revisited, or things need to be reworked. Then I would say, pick, pick, like the low-hanging fruit there. To like, if there needs to be some rework with the ones Judy did And that's truly the easiest, and I would say, pick up those, and then Try to rush those Over these next few weeks And then 
+
+Speaker 2 (47:21)
+And yeah, those yeah, those, if I can get to changing the master data. In the next day or so, they'll be completed this week, so adding that to the one that's already been delivered. That's 3 out of the 5 already. 
+
+Speaker 2 (47:41)
+And the other one is just, I'll reach out to the guy again. But yeah Okay. All right, thanks, Mitchell. 
+
+Speaker 1 (47:54)
+Right bye, bye, bye bye. 
