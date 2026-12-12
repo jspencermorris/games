@@ -1,0 +1,494 @@
+Speaker 1 (00:42)
+Hey, Aaron, how's going? 
+
+Speaker 2 (00:44)
+And then they 
+
+Speaker 1 (00:45)
+Good. My camera is not functioning today. So sorry about that. 
+
+Speaker 1 (00:48)
+No okay, yeah, so IA bunch of I would say, potentially related things have come in recently, including this latest email of chain that I see you forwarded. So I'm kind of very curious about like the procedure for getting a new facility into Midas, I guess I guess just walking through a couple of things. So this latest email looks like it was coming from, etc. 
+
+Speaker 1 (01:11)
+I mean, so first of all, help me understand seems like this person with ts. Vaughn elst looks like he's requesting. Essentially, something that has already been deactivated for some reason where he was like a testimony. 
+
+Speaker 1 (01:26)
+So what's going on with that? 
+
+Speaker 2 (01:29)
+So I don't know So Number one, Mike facility into the work group right so etc is the name of well several things so it used to be a European test center and apparently there's one in rabbishan and one in Belgium and but so I don't know the history but and remember facility isn't a site. So there were different facilities, one was called, etc. I mean, I guess you're my dream. 
+
+Speaker 2 (01:53)
+Right, so one was called etc. European test center, right? Another was called BEL so we look at betel and analytical master data test facility. 
+
+Speaker 2 (02:02)
+We'll show an active ones, so it is beo is etc. Belgium, testing lab, okay at etc, Belgium, as I say, and then atc was European test center at gravitation's loops oil. Blend, so you can see it's using right 
+
+Speaker 1 (02:19)
+That's super confusing, but you gotta see the distinction now. 
+
+Speaker 2 (02:22)
+Yeah, but again, the sight name is, you know, if there's a smaller group of sites right? So gravassan is one European etc. Belgium is won but I can make any facility. 
+
+Speaker 2 (02:32)
+I want again, I can make Aaron's testing facility and it can be located at gravitational, so I don't know the history, and that's why Michelle Warren's or analytic sme, but my guess is they're I don't know the good thing is like he said. He's not this site or the side there's not this facility. This facility he had like a 150 methods all have been inactivated, which means they're not being used BEL if you look here. 
+
+Speaker 2 (02:54)
+I can show you SQL. And so So what up can you set my screen? Yeah, so select top 20 stars from dbo dot method. 
+
+Speaker 2 (03:07)
+So you can see this table is going to show you an ID number, the methane and the test facility, right? So this is where you get the 3 letter code. So we basically want to look at all the method facilities at Test facility abbreviation equals the I don't remember talking to any So there's only one method, so barely. 
+
+Speaker 2 (03:28)
+At some point, veel ran D4445. It's currently, you just go to the right. It's currently inactive. 
+
+Speaker 2 (03:36)
+So ever to go to -, and I went to analytical, master data, D4445, we should see Ve out there, and we should see that it is inactive, which it is. So I can very simply make this active So and then people would be able to submit tests, 4-D 4452 test facility veo, it sounds like he wants a whole bunch of methadatta, though, right, and I'm not, I mean, that's not my job to do or your job, so what he's supposed to do. Is learn from Michelle how to do it? 
+
+Speaker 2 (04:02)
+Okay. Now for example, if I go to I mean, I can go to Dev Okay, to Admin analytical master data. Let's just dig 217. 
+
+Speaker 2 (04:15)
+You'll see D217. We'll show there's no B yel right, so I could simply hear all right, you want to offer D217 at your facility. I can add facility. 
+
+Speaker 2 (04:25)
+Absolutely. Yeah, but it's inact. 
+
+Speaker 1 (04:27)
+And so then you have to activate A 
+
+Speaker 2 (04:29)
+With activated edit, fill out the results component, fill out the, you know, Dropbox, you know, fill out the information and save it, and it would be added. 
+
+Speaker 1 (04:36)
+This is something that really Michelle should participate in, like defining all of that data filling out all of that data, exactly. 
+
+Speaker 2 (04:42)
+Yeah, Michelle, I would say, should be involved with training mateus and then mateas do the work okay? It's not, it's not the sme's job like he's not going to say, hey, Michelle, add these 100 methods, and she go and do it, that's not her job, it's her job as an sme to train him or ask questions like, why weren't you trained who did you take over for because people in Belgium have been using mida? So part of it is like, you know, was there any proper handover what happened? 
+
+Speaker 2 (05:03)
+But that's not, I'm not going to really get involved with it. Really? I'll let Michelle, take ownership over that. 
+
+Speaker 2 (05:09)
+It makes sense. Yeah? 
+
+Speaker 1 (05:11)
+Okay, so I'm asking this in the context of a couple of other very highly related topics. So one of them is there is an email chain, right? That I got Pop this up. 
+
+Speaker 1 (05:31)
+Okay, so basically there's a normal chain, this person, right? Who seems to be somebody at mtec engineering has created an sow for creating a brand new lip system. So it's this 
+
+Speaker 2 (05:45)
+What's an So? W? 
+
+Speaker 1 (05:47)
+Apparently it means statement work, and basically it is a document that defines a bunch of work that some contracting company will perform and we pay them for it. My understanding is this is already kind of that deal, I think it's already been signed, but interestingly, what this piece of work is really essentially asking for is like, I mean, you can see that there's like a share point interface, maybe if I come up here. To the proble. 
+
+Speaker 1 (06:13)
+The problem is to centralize lifelines, took place in requests right? Reduce duplicate testing generate standardized templates. It's basically a limbs right or something kind of like a limbs and so yeah, and so The question is, why are they asking for this when we already potentially have a solution in place right? 
+
+Speaker 1 (06:30)
+They can, I mean I don't know what her testing needs are yet, but it sounds like at Friendswood, they are using limbs right is what I've found. Go to play this song. 
+
+Speaker 2 (06:43)
+I mean, they're definitely a sight, and they have the bins and containers and facilities and 
+
+Speaker 1 (06:48)
+Yeah, exactly. So I see. So there's a site, and then I think I found I'm still learning this stuff, but it's Admin. 
+
+Speaker 1 (06:57)
+And then It's constantly, but actually I was looking for analytical master data, because I think this is for some sort of testing but yeah, we're request master data. I was looking for test facility if that's what it was and then went to A So I think that there's something there's testing going on here so that makes a question like, why is this happening? So I'm wondering, like, okay, so that's the first one, and the second one is there's this cmv. 
+
+Speaker 2 (07:29)
+You might sorry, do you mind going back to email? Just because I don't see what Here this is. So Okay? 
+
+Speaker 2 (07:44)
+So I mean, Austin austin is the product manager of mitas, so okay, and if you, I guess, go up. 
+
+Speaker 1 (07:54)
+Actually, that's not even the latest one. Let me come back here. This is really one. 
+
+Speaker 1 (08:03)
+So she mentioned it's been signed. Kickoff, is in a few days. It's happening really soon. 
+
+Speaker 1 (08:12)
+So I mean My thinking is reach out to her fishenka, figuring out, try to figure out what her testing needs are. Before even going into this like sow, today that she's created, like, what does she need? And why is it not? 
+
+Speaker 1 (08:26)
+It might just already Like, what is the distinction there? I talked with Dave Griffith, he said, he knew you and he said that, you know, just, as you were just saying that he does handle like logistics. Fragile, so my understanding is there's a huge warehouse there that uses store like tens of thousands of samples tens of thousands of chemicals, and they also do some testing there as well, and so he was like, yeah, we already used mitas for a lot of the inventory purposes. 
+
+Speaker 1 (08:54)
+Because we have to use it for logistics anyway, so his thinking was probably might as can accommodate whatever additional gun is looking for. 
+
+Speaker 2 (09:04)
+I mean, if you want to afford me, you know, I'm a little confused. I'm confused by, I think I had to read through this and try to understand better. What's So they set up a contact with the third party to do something and didn't talk to anyone at xmmo, about what we have out 
+
+Speaker 1 (09:20)
+That's the that's what it appears to be to me. Exactly that. I was like, I'm wondering if you've ever run into this kind of situation before where, like, really the answer is, hey, you should have talked to us like we probably have a solution already for you. 
+
+Speaker 2 (09:39)
+I guess Austin's already kicking me off the team after the autumn. I'm just going to yeah, I'll read emails and enjoy the reader or you want me to. 
+
+Speaker 1 (09:50)
+You can read it whatever, but there's another, it's kind of another similar thing different. But so okay, there's this there's this thing called the carbon material venture cmv, which I'm saying is this is it's a new business line, there was a company that produces these Part of it is like graphenic materials. I want to say in Kentucky and ExxonMobil acquired them sometime in the recent past. 
+
+Speaker 1 (10:13)
+Historically they have done their process in manufacturing and testing at this Edward park location. Okay, I don't know where that is, but the point is it's still an operational facility that is producing data, and then what they want to do is they want to start submitting samples for testing in Asia in B.Tech and they want to continue collecting data at every part and then they also want to start grabbing third party data, and so really what the ask is, and I think they're thinking lavian, instead of mit, is so one of my questions, is what, like, how Why one Vs the other? 
+
+Speaker 1 (10:45)
+But let's not even go there. I'll try to go higher level than that. Like, what is the process as you understand it for getting like a third party lab or getting a new site because it's fed for part because this would be a new site as well as a new facility because this is located, I want to say in Kentucky, so like, have you ever like looking through Midas? 
+
+Speaker 1 (11:01)
+And there's a whole bunch of sites here right? There's a whole bunch of facilities, but even a whole bunch of sites is there like a standard process for for deciding like, hey, this is an appropriate use of mitas to bring on a new site. What was that process with like duty to designated Siva? 
+
+Speaker 1 (11:16)
+Like, how's that go 
+
+Speaker 2 (11:18)
+Well, so I guess I know I know the site that we have, and actually there's some of my colleagues here that are going to go work down there so I think what I would do for one, if it's an ExxonMobil site. And the exmobile email addresses that's a positive because they have access. Now we know they have access to minus, right if it's John Doe at Kentucky apps.com, then you have an issue. 
+
+Speaker 2 (11:35)
+Now they can't get into minus, so I would say if they can't, if it's not xmo, mobile employees or contractors with xmo, mobile email addresses, that's a showstopper for now. If it is actual mobile cycle, which I believe it is we can very easily add a site, we can say, you know, Kentucky, carbon materials venture, and we can add test facilities and methods and all that stuff, I think the way I would decide is who is going down to this site. And what do they want to use? 
+
+Speaker 2 (11:58)
+If the site is going to be occupied by people that know mitas the music, right, if 90% of the people that are going there are familiar with Levant again. I don't know if they're about lavant, but if it's as easy as going to, you know, go to lav vantage, then that would be my solution, but Like so when people ask for new science and new facilities, as long as they don't want to modify minus, it's very easy to do, the more they do they know how to use it? 
+
+Speaker 1 (12:19)
+Easy to do, because you showed me right, Spencer's, carbon testing, or whatever it was and And that was, you know. One thing, but standing up and operationalizing a whole new site, like do you how do you train people like, do you nominate an sme? Would you historically be responsible for creating that site? 
+
+Speaker 1 (12:38)
+And that facility and the test methods or how is that? 
+
+Speaker 2 (12:42)
+Yeah, so that's I would. 
+
+Speaker 1 (12:44)
+You want to think Michelle would participate in 
+
+Speaker 2 (12:47)
+Well, yes, you can't, you don't want like, it's, I think if Kentucky is standing up a site that's ExxonMobil, then that's where the What were a tool? The operations management at that site has to get involved and make decisions, you know, like whatever it's going to have a Site Manager, right? That's going to be someone with an icl that's going to run the site, they're going to have second line and first line. 
+
+Speaker 2 (13:05)
+Supervisors, those are all the people that should be doing the work if they want to use mitus, then you know, the SMEs can help them like train them, but there should be a discussion, right? This should all be A It should be planned by like the operations management that are opening the site. That would be my perspective as a stupid example, right? 
+
+Speaker 2 (13:26)
+I mean, if we bought a fancy new software, you don't call the software company to say, teach me how to use it, you learn how to use it, or that you get an instruction. Manual, or you know, right, so mic, this works, we have an instruction manual if they want to use it. There should be communication with the governance council, the SMEs you so that we can come up with a process and get them ready to go. 
+
+Speaker 2 (13:45)
+So the first thing I would do is find out who is leading this, and do they want to use -, well, from my perspective, and we have other limbs like, like, from my mind's perspective, is that's the first question is do they plan to use Midas, and do they know how to use? Midas. Adding the science 1 minute you can do that, adding facilities is 1 minute we can do that. 
+
+Speaker 2 (14:02)
+If they start to grow their analytic of apartment there, I would say, all right, who is your analytical department manager or supervisor they should learn mitus, and they should steward the message that they offer at their site, they should be adding the message. The results components and all the required information that goes into that It was 9X mobile side. I would just say, at this point we can't help you, or might it's not available okay. 
+
+Speaker 1 (14:22)
+I think you're right, I think it is an ExxonMobil site that I think it's like ExxonMobil, slashy Xt, but they do have ExxonMobil email addresses. 
+
+Speaker 2 (14:30)
+Yeah, so then they get onboard. They could at least, you know, poach, you might as well work for them, and they can use it. Okay. 
+
+Speaker 2 (14:36)
+So I think, as a bvm, I think one of the things you want to do is push back, isn't the right word, it's like They need to decide what they want before you help them. It's not your job to like. You know, do it all for them, right? 
+
+Speaker 1 (14:54)
+Yeah, I mean I think in this case they did decide that this is that live advantage is their preference, not trying to understand like the process, provide us, because I would like the process to be the same whatever you know, whether they're going for flatwear, latvengeas, there should be a similar process, and it seems like from what I've seen. I mean mine just seems pretty well-organized, so I would prefer to use that as the template. 
+
+Speaker 2 (15:20)
+Yeah, so my process would be is you know okay, you want to use my this, which parts of my dis you want to use, and then I would have the operations of the new site work with the SMEs to get trained once and then hand over the Baton so that the new operations people can work in, you know. Like, for example, you just think campus is hiring a 100 technicians because we're firing a 100 technicians the under technicians. I have to tell you and say, hey, how do I use mind this, how do I use mine this? 
+
+Speaker 2 (15:46)
+They have to we talk to their supervisor their supervisor talks to their department manager and the department manager comes up with a plan is what is our plan to train the new workforce? So that would be the same thing here, Kentucky is going to have a new workforce. Starting at whatever level what is your plan to get them trained? 
+
+Speaker 2 (16:00)
+And of course, if they're all brand new, well, then maybe Michelle, you know, will have to engage her boss and say, hey, you know, I've gotten this request, I want you to come down to visit for 2 days. I mean, whatever it is, but they would need alignment and the SMEs would have to get involved, if they're all aligned that, you know, there goes it, maybe Michelle's boss will say, I don't want you spending time with Kentucky. I haven't agreed to this, you know, no one asked me and I don't want, I don't want you to spend more time. 
+
+Speaker 2 (16:20)
+It's, you know, they're not available forever, and that was kind of what was happening at the beginning is that we were just getting inundated with questions, and it's like, look, it's, we're not, we're not the answer to all you need. Your management has to get involved and come up with a plan. I think that worked pretty well. 
+
+Speaker 1 (16:33)
+Yeah, I mean That's interesting, because what I'm seeing in this particular in this example that I'm showing on the screen right at these 2 sites, stcp, tech, these are these sites already exist in lab image, right, there's nothing there are no sites, there are no facilities that need to be added to. Lab image, what need to be added to lab bantage are a bunch of basically tests, and what I've seen is that Right? Like basically the ad users are coming. 
+
+Speaker 1 (17:00)
+And relying on They're relying on the lab, managed people to create those tests in live advantage to create all of that master data. So I mean, we don't need to create a facility in this case, but I think that operating model is such that like people are leaning on that image itself, but it seems quite different from my dis. 
+
+Speaker 2 (17:18)
+We say, live, then it's like the it T 
+
+Speaker 1 (17:21)
+I not exactly clear today, either. The it or the enablement team business analog. 
+
+Speaker 2 (17:26)
+Yeah, I mean, I don't know that then well, but just for example, for us like, you know, the reason we haven't analytic as any role is we don't want people adding methods, right? Because when you add a method, it requires quality to get involved. I mean it's if you, that's why the roll is locked down if I go in and add like D1234, and it's wrong and people start submitting and then all of a sudden like the data quality issue. 
+
+Speaker 2 (17:43)
+Like so when new methods are added, you know, Michelle knows to trade everyone hey, if you're going to do this, you have to add, you know, SQL, you have to add quality, there's, you know, control, there's standards. We run like so again, that's not a Midas thing, right, so that's not something you or Eric or jaten or a developer should have to do. It's, that's the role of a business and operations to steward that correctly so 
+
+Speaker 1 (18:03)
+That's why it's like it's nice to me, yeah. 
+
+Speaker 2 (18:06)
+So anyone would get a little sme roll is supposed to have been trained on what they can and cannot do. Now like anything else, maybe they did, maybe they didn't. Some are good. 
+
+Speaker 2 (18:14)
+Some are bad, but that role limits who can do it. So no, Joe smoke can't just go ahead and message. They have to go through the SMEs to do it right? 
+
+Speaker 1 (18:25)
+You said something else about, you know, you were talking about the quality aspect and everything. And I was looking at, where is it? Analytical. 
+
+Speaker 1 (18:37)
+And I think it's okay, yeah, it's external, so I'm trying to understand External laboratory Vs the sorry test facility. Because looking at test facility, right? It looks like some of these And I could be totally wrong about this, but I was thinking some of them are like third party labs. 
+
+Speaker 1 (18:54)
+Yeah, yeah, exactly, oh yes, that's where I was X they were all under ext. And then you had external labs, which were linked to Est, is that right? Yeah. 
+
+Speaker 2 (19:03)
+So Esc is kind of a special case. It's like a unique case in that list. 
+
+Speaker 1 (19:07)
+And so so how do you work around like those quality requirements and getting getting stuff in for external labs? 
+
+Speaker 2 (19:14)
+I took all of the labs that are in here have been reviewed by quality and went through the embassy spreadsheet that has a checked imbalances and blah blah blah. I don't know much about because an analytical person but like There's a very small, like only an analytical sme, can add an external lab, only analytical sme, Connecticut external method, so they've been trained that they cannot do this without going through the proper channels, as that makes sense. So I mean, if you go to the next external method, that's where we have methods to The effect labs. 
+
+Speaker 2 (19:48)
+So you can see like amsteak had showed you the methyl gleam that if you scroll down, you'll see the other labs there. And I mean, there's 1700 of them, right? So So there's are they active and you'll see mtp, which is the automated process to bring analytical data back from the third parties into the -, which is probably a whole other discussion to have so you can see if you click on the test on the left. 
+
+Speaker 2 (20:08)
+It goes on the top left under samples like the sidebar. Yeah, yeah, so just make a new test. 26 match a 1000 is always like the minus fix sample. 
+
+Speaker 2 (20:18)
+All right, so first tab go on the bottom right to select methods plus D445. The duck one. As you select a facility, you select anything but dxd. 
+
+Speaker 1 (20:32)
+Let's not even, oh, it is an option, so we'll go with, I guess Shanghai. 
+
+Speaker 2 (20:36)
+Right, so nothing happened, right? You just you just keep going now. It's like, yeah, okay. 
+
+Speaker 2 (20:43)
+To this tops up. So this is like, you know, a special case right? If you choose the ft, you have to choose the external labs, you gotta hear it before she's going to check one and then press. 
+
+Speaker 2 (20:50)
+Okay, so that's how efc works, it's and if you click the I you can see what you checked on the left there, right? So everything else is standalone ASV pdc those are facilities. If you check, if you click Xt, then a new mini pops up for the third party. 
+
+Speaker 2 (21:02)
+So instead of having the test facilities, let's be very long. We said all right, ball externals are under Xt and then it opens up a new menu. 
+
+Speaker 1 (21:08)
+What I say? Yeah. Okay, and so I just want to make sure, so this D445 can't be done at this facility at this third party lab, oh wait, never mind it just refreshed. 
+
+Speaker 2 (21:22)
+It's Ellen, this makes sense. We selected a different amount of D43105. 
+
+Speaker 1 (21:26)
+But the point is, it makes sense, because it is being like filtered based on the method that's That's pretty nice. But as far as getting the new data into the system, someone with this Because analytical testing has a role would be responsible for doing that, not you or someone else who's supporting minus. 
+
+Speaker 2 (21:52)
+Yeah, and again, we're here to help, right? I mean, if someone asks me a question, I've shown people that screen a 1000 times but I show them once I show them twice, then go do it right, I mean, and I take how to fish exactly right. I mean, we added the comb feature so there's not only ad new facility, there's clone. 
+
+Speaker 2 (22:05)
+So like, for example, if you know that you want your facility to be like ASV, you know, you can click clone, which 
+
+Speaker 1 (22:11)
+I'm actually doing it because I'm in. I think this is production, but 
+
+Speaker 2 (22:14)
+But so, you know, yeah, so for the cmv, I think if you're going lab managers like, I don't know enough about it, but I really one thing. One big thing I did in my own mind four minus was what is it's role. What is the business role you're the interface between them. 
+
+Speaker 2 (22:26)
+Right, so if someone says, a year ago, in my just added new facility was a ticket like if I want to add a new site that was a ticket. All these master datas didn't work all of a sudden coming. So I'll give you a click on dissolution. 
+
+Speaker 2 (22:35)
+Master data. That's what everyone said, none of them everything was a ticket which I didn't like, because it required it to do stuff at 1, they didn't know if they were supposed to and 2 is required to spend time, so I said, instead of spending time adding these make the user deal to do it. And when I say users make the SMEs who have roles protecting them, who can do it, do it? 
+
+Speaker 2 (22:55)
+Since the big thing is what is the divide between what's the business and what it should do? The business should be deciding what sites can use might as what facilities exist to provide work to people you know which facility is shipping Vs container registrations, like all that is not controlled by the business it comes in when you say hey, I dispenser, shipping, and it's not showing up. Oh I have a book we're going to fix it. 
+
+Speaker 2 (23:14)
+It picks up, and then you're the in between the tell everyone what I'm telling you right now, and the help where you can, you're obviously engaged. You're learning a lot and then to also engage the SMEs. Michelle, there's a new site, you know, talk to your boss talk to the Site Manager, how do we want to develop Kentucky for my issues? 
+
+Speaker 2 (23:29)
+Or I guess if lab managing to figure out people on that side. 
+
+Speaker 1 (23:33)
+But there's no like floor or minimum set of requirements required for starting that discussion right? It's really like engaging about figuring out what their needs are, I mean, just from a common sense perspective, if they're claiming they need a new site for what test method do we really need that right. 
+
+Speaker 2 (23:49)
+Yeah, I mean, it doesn't. These things don't hurt me, one of the things I would be thinking about is that that minus may shut down in 2 years. I mean, this whole Aurora cloud is like we hear rumors of minus is a you know, 99% on the choppy block. 
+
+Speaker 2 (23:59)
+And maybe Anita and Claudia had more information which I would try to get, because that has swayed my, you know, decision, but I would also wait like what's easy if they want to have a site. I mean, literally it's like Kentucky site. You're done 
+
+Speaker 1 (24:09)
+I don't as long as they have the X on the leave in my address. 
+
+Speaker 2 (24:12)
+Yeah, now you have a new site, I mean, so I find doing the easy stuff, and if it doesn't get used, it doesn't get used, it's more like I don't want Michelle Warren to spend, you know, a week there and they're like, oh, we'll eat 1 method. Or we're not going to use it for more than 6 months. I mean, that's where I would say everyone has to think about their own time if it makes sense. 
+
+Speaker 2 (24:28)
+But then there's the other one of like the enhancements, the mind is, and then you have to also wait in, like all right? Well, how much work is it for your developers to do and how much impact would it have like this email you got from and this stuff I just kind of go to the you have to go, no There was AI don't know 6 months ago, procurement with loops in Greece, they came up with a master agreement where they had 8 labs, 8/3 party labs that were going to do you know hundreds and hundreds of analytical testing the day before the kickoff meeting with the labs I got afforded to me were in the document and said all third party labs will be usimitas, and are required to upload the data to Midas, and we're like, this is a contract. 
+
+Speaker 2 (25:03)
+We're like third party labs do not have access to Midas, like like your meeting. Is tomorrow like you've been working on this for a year, and you've never asked anyone from Midas about this so again. So like, if you're the first email like people do this stuff, I don't understand them, because it's like, you know, did you ever think to ask? 
+
+Speaker 2 (25:18)
+The person anyone from Idaho's like so John 
+
+Speaker 1 (25:21)
+But what's so crazy it's like, I mean it's one thing to do something small, a small thing without checking with a million people, but some of these things are like pretty big like what you're talking about, that's pretty insane. 
+
+Speaker 2 (25:30)
+Yeah, and the real identical role. So like 2 labs are onboarded one lab cannot use it properly. And the 4 labs have never. 
+
+Speaker 2 (25:35)
+We've never submitted a test tube so I mean, again, but for me, it's like I it's annoying. And it's like what's I'm like in my mind. I'm like, what's wrong with these people. 
+
+Speaker 2 (25:42)
+But like it's like it's not my job right? You know, I get out of call I tell them how I might just work. I tell them the process and you know, and we figure out what to do. 
+
+Speaker 2 (25:50)
+But. 
+
+Speaker 1 (25:51)
+It does have that capability now, right? That's what you were showing me before. Here right? 
+
+Speaker 1 (25:57)
+There's this call in this last call. Mbtp, is that what 
+
+Speaker 2 (26:00)
+Yeah, so many tp is a minus external test processor which is required setup. It requires you to meet Lynn conag and learn about it but high level. Have you heard of move it? 
+
+Speaker 1 (26:09)
+No, never heard that. 
+
+Speaker 2 (26:10)
+The movement is a fdp interface where people can move files, externally, you know, a third party gets an account, they sign up, so they're authorizing everything, but basically what happens is we train the third party's how to move files onto a server, and that, as an automated process, the data will come into light us. There's this thing called the afram like electronic electronic results, transfer something that asm came up with it. So basically, most asm labs know how to do it. 
+
+Speaker 2 (26:33)
+They generate what's called the flat file, which is a you know, it's a 2 by X matrix of information results, information results. So it's like lab name, intertech address and right and then it goes to result components, density, temperature viscosity, right? That's a file that they will move and move it to us, and that will automatically get ingested into mitas through the metp software, the flat file has to match. 
+
+Speaker 2 (26:54)
+We have to have it set up in Midas, there's a lot that goes prewer that goes into it, but you'll see there's hundreds and hundreds. And hundreds of methods and external lab that uses, however, in a new lab, we don't use this process, we don't want to generate the files, all right, well, then you're not using micros, because we're not going to develop a new one for you. And that's kind of like it takes work on both sides together. 
+
+Speaker 1 (27:12)
+I just want to make sure I understand so mtp, it's a way of you said that they have to have like a standardized format, basically for what they're providing is it is the data in that standardized tile being extracted and structured into the minus database. 
+
+Speaker 2 (27:26)
+Okay, so that's great, and that is correctly, so they're attribut. 
+
+Speaker 1 (27:29)
+It doesn't match exactly. It just fails 
+
+Speaker 2 (27:34)
+So it let anime to these emails a while ago I don't read any of them as you can see, but error mismatch message, you know another I got I got just in the past couple of days, right. So they fell, but we have people in Europe that monitor this email. We'll look at the files, and they have a way to resubmit them. 
+
+Speaker 2 (27:50)
+So there's people monitoring this to take the failed ones and get them back in the Midas, I mean, I wrote, I don't know, I'll send you some stuff, but I mean Emmett is down here just so you know, okay, so there is some general information, it goes through, you know, asdm, electronic test methods, flat files. I ended up writing a document that we never published. But I could also find that for you also, there's a history to this because there was questions of who was going to do what but anyway 
+
+Speaker 1 (28:17)
+Hi, Lam, don't seem Terry, because if it's failing, like, is it failing just because they changed their bio for now, which I would imagine, they would maybe have to do sometimes. 
+
+Speaker 2 (28:25)
+Yeah, I mean, I guess I knew all this I don't know if you want to read it. But at the end of the day, this is about a flat 5 looks like it's a text file. So it's left, right, left, right? 
+
+Speaker 2 (28:34)
+Lynn used to have A You know, here's 5 hours, that's what after you were looking so like you have the lab Sr test number right and then might is am ETP will read this file and put this information like 8.94 will be a result when you go to a search like a minus number. Here there are 26 1000 Build a test, uh, utter. Yeah, I've still that was showed here, so these all come from that flat file and you can actually see here Len Coney is the analyst there's stuff that goes into this. 
+
+Speaker 2 (29:07)
+But this it gets into minus which is an important thing. So yes, the third parties do not have to email the request there's a PDF or anything, it will it will show up in mind this the same way as if you submitted it to a facility that ran internally. I don't know mobile. 
+
+Speaker 1 (29:24)
+Okay. Yeah, well, hey, take a look at that email. Let me know if you have any other thoughts. 
+
+Speaker 1 (29:33)
+I'm just Tracking people down, trying to learn, okay, try to track down. What's your name? Bishaka, and see what's going on when I can find out for her as well. 
+
+Speaker 2 (29:44)
+Yeah, I mean, I'm opening in the document and I state 
+
+Speaker 1 (29:47)
+Every time one I would go to the sharepoint, instead, hearing it, let me just cause there were 2 emails, you know, sometimes they like forked off in different directions, there were 2 email forks to this email chain. So let me just there's no other information really, but I 'm gonna send you this home with a share coin. Okay. 
+
+Speaker 1 (30:06)
+I think this one is better if you can access that it has it too powerfully presentations, and then it explains It might have been better what they're looking for. 
+
+Speaker 2 (30:15)
+Yeah, I mean, if I were you, I would, you know, I'm asking you, I think just include Yeah, and then I was that would include me and I would kind of sit back and listen to what they say but my instinct here before looking at anything is like it's a non-starter for I just this will not have, oh yeah, I mean unless they want to use minus. So we have a third party portal that can either use to register samples and prepare bloods. It's made, unless they want to do that, which, just, you know, glancing at this for 2 seconds, doesn't seem to be the case, we're not, we're not enhancing money to enable a third party to have this. 
+
+Speaker 2 (30:47)
+Automated stuff. 
+
+Speaker 1 (30:49)
+It seems like and I need to talk to her and understand but to me, it seemed like they were basically just looking for like any limb system, and so they're contracting together like a custom limbs when they could have just used minus. Playing like literally, putting in the tests, sending, sending the tests 2 minus. 
+
+Speaker 2 (31:10)
+Yeah, I mean, you know, for me, it's like there's all the document, the powerpoints, I think it would be best to meet with them and like, you know, under I mean 128. Or December, 17th is today sorry. 
+
+Speaker 1 (31:21)
+Yeah, I heard that they stalled it so it's being it's got pushback. I don't know when but I know it's pushed back. 
+
+Speaker 2 (31:26)
+Yeah, again, if Austin has said, can you put me on this? I would say, hey, let's all need to discuss. I mean, because I found like powerpoints like, you know, a lot of times what people want is not clear. 
+
+Speaker 2 (31:34)
+They don't know what they want. So I think I would want to, you know, have a meeting in zoom and say, hey, like, what are you actually looking to do here? 
+
+Speaker 1 (31:39)
+Yeah, true, I totally agree. But I mean, look at this first slide. Like That this is, this is generally what they're trying to do. 
+
+Speaker 2 (31:57)
+Yeah, extremely like this was like a computer min. 
+
+Speaker 1 (31:59)
+I mean, naively, without more information, that's what it seems like to me, so it's like, why did you not engage with somebody and see if this is something that can already be handled? 
+
+Speaker 2 (32:08)
+Yeah, I think I think that's perfect. Right. So I would, you know, hey, I looked at the first slide, and it looks like we have systems that already do this. 
+
+Speaker 2 (32:13)
+You know, let's let's talk through, like, what do you actually need like, you know, why are they spending a $125000 to be able to submit analytical testing. I don't, you know, I don't know what I don't know what people do. 
+
+Speaker 1 (32:25)
+Okay, cool, I've been spending some time on all include view and let's let's talk about it and figure out, figure out what's going on with it with this. 
+
+Speaker 2 (32:31)
+You know where this person is located? Is this umbrell? 
+
+Speaker 1 (32:34)
+It looked like I think they were at the campus. 
+
+Speaker 2 (32:38)
+Okay, other campus, 2. 
+
+Speaker 1 (32:39)
+Campus, where it wasn't yeah, you want 
+
+Speaker 2 (32:49)
+Yeah, I you know. 
+
+Speaker 1 (32:51)
+You guys today do I? Yeah, or tomorrow. 
+
+Speaker 2 (32:57)
+You mean you want to have news for now? 
+
+Speaker 1 (32:59)
+Yeah, I was just going to iPhone actually, as soon as she's available, she's great. 
+
+Speaker 2 (33:04)
+Yeah, we do whatever you're going to find me, I'm going to drive home, I can try to get airpiece in, but whatever you want to go for whatever if you want to, I'm definitely free this week. And next week, if you want to try this offer now and just get more information. Go for okay. 
+
+Speaker 2 (33:16)
+Not everyone. 
+
+Speaker 1 (33:19)
+All I have heard if she catch up, I actually have to walk over there. Anyway, to pick up something, otherwise I'll set up a meeting and yo, how could you more chatter it? 
+
+Speaker 2 (33:29)
+All right, sounds good. Cool. All right, tomorrow, tomorrow, yeah, yes, yep, no problem. 
+
+Speaker 2 (33:37)
+Good to chat, see you, buddy. 
+
+Speaker 1 (33:39)
+See you later by then. 
