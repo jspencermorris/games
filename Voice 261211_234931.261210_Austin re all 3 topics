@@ -1,0 +1,299 @@
+Speaker 1 (00:40)
+Hey, Spencer, are you anywhere else and doing pretty well? How are you going? 
+
+Speaker 2 (00:44)
+Doing good doing good good. 
+
+Speaker 1 (00:46)
+Yeah, so I wanted to check with you about the situation. So I got a little bit more, it's really quite interesting. So what I gather is that this contact engineer in the, I think it's called materials integrity group. 
+
+Speaker 1 (01:01)
+Has initiated the sensor W so it's not being initiated by any lab, anybody in a lab organization. This is being basically this is being initiated by like consumers of the data, right? And their workflow is that she and her group submit these metallic samples or basically metallic samples that it's called the non metallic lab. 
+
+Speaker 1 (01:19)
+So they submit these samples to labs and friends would, and then they qualify them for usage and things like, you know, certain applications like pipelines in the Arctic Ocean or CO2 pipelines in the Gulf coast, you know, whatever the case may be, so they work with a bunch of projects throughout the collaboration. And Francewood does not have any sort of structured approach for capturing data, storing data, making data transparently accessible for the next person down-the-line right? And so this engineering group is really historically struggling with like data, transparency and findability. 
+
+Speaker 1 (01:53)
+And that's why they kind of ideated this portal, right, which is basically I mean. Sounds like a lens to be 
+
+Speaker 2 (01:59)
+Yeah, it's basically what it does. 
+
+Speaker 1 (02:01)
+Yeah, I mean, they have a few. They have a few like niche desires, but it's basically a limbs. Okay, so I mean, the high level perspective that I have is that like why are why would you reinvent the wheel like we already have existing solutions? 
+
+Speaker 1 (02:19)
+Why not explore those? But they initiated this? So W they have, I guess stalled the PO but they really want to decide like tomorrow, what they do and so they can either cancel the po, they can proceed with the po or they can live by it in some way to make it more excit. 
+
+Speaker 1 (02:39)
+To restructure the nature of the work in theory. So I met with the engineer I showed her myas, I showed her left image. It seems like both of them probably would work. 
+
+Speaker 1 (02:49)
+You know, she had this money like red flags. But the other aspect here is the laboratories themselves, right? They don't want to go lips and so they 
+
+Speaker 2 (02:59)
+You're talking about the like, the actual like Friendswood labs. 
+
+Speaker 1 (03:01)
+Yeah, look at what they're yesterday with the shock. If she's the engineer who did this and I just I went there because I wanted to understand their work clothes. Michael was so special, yeah, so she had their deadline is basically like a few days from now to decide what to do. 
+
+Speaker 1 (03:17)
+Now friends with does use minus four chemical inventory purposes. But that has nothing to do with this right, there's no overlap at all with what the shotgun was asking for they would still need to have a sample management system, right, which might just announce, manage both do, but that's a completely separate thing that the way that they're using light is today. They're using it for something totally different. 
+
+Speaker 1 (03:39)
+So there's there's quite a bit of an energy barrier for this is like it's getting an entire new site into olympus. Right. You need to establish local subject matter expertise, they need to define all of their master. 
+
+Speaker 1 (03:49)
+They need to like become embedded in the existing workloads, right? So that's kind of the situation, and a lot of this tightening, to be seems very much driven by like the financial aspects of this po that they're talking about, because basically front-loading the 
+
+Speaker 2 (04:04)
+So, you know, trying to pay half this year and then half next year. Yeah, exactly. 
+
+Speaker 1 (04:07)
+Yeah, so what are yours now? Because you're you kind of have the Aurora perspective right of like how this is all supposed to go? And it's 
+
+Speaker 2 (04:15)
+Yes And so I mean, I guess it kind of starts with what Friendswood is, already sort of I guess established themselves and how they've been doing this already. So I guess a little backtrack a little bit, I don't know if this came up. Maybe in conversations with Dave Griffin or Natalie fasber or anything like that, but so they heavily use lab wear, but they're not using rocket 2, it's like full capacity, they're using it, basically just to like store, like temple inventory, they do have some sample information in there, but it's like very pars, and like they don't even trust half the data that's in there and then the rest of their sample for friends would is all in like these like land drives like all spread across boom, sort of everywhere. 
+
+Speaker 2 (04:47)
+And so when this thing sort of came up and like how it kind of got introduced was kind of unique, which is good. That kind of caught it, but felt like it was kind of too far down the road, not even know how we would even like have it got in front of it without having conversations with the folks that are on there from the engineering side, but they were they don't know, you know, they don't know what they don't know basically. And so when I solve this and I was looking at, I was like, it is a limb system, they're trying to do it somewhere. 
+
+Speaker 2 (05:06)
+Is it the right call to do it this time or everything in front of us probably not. And that's what I was explaining to the engineer when I was talking to her on the phone, when she was kind of showing me, I was just like, are you aware of what her is? Obviously she didn't explain to her what we're trying to achieve. 
+
+Speaker 2 (05:19)
+And she was like, oh that's great. But we want to pay this half this year after I was like, well, in all honesty, I was just fright, but there was like, I don't think this should exist because I said you're creating another orphans for a tool that's out there and while it's like helping you know. With, like, I think she's a personnel transition like that sort of thing helps like put things together, helps find stuff. 
+
+Speaker 2 (05:37)
+You're already doing it before without a solution, I think that this is where that process lead on the award side so naturally faster. Even so, like she was asking me a bunch of questions about it, because I don't know how I got brought up to them. I was asking Anita about it. 
+
+Speaker 2 (05:49)
+I think it got forwarded from somebody in the project directly from Aurora over to them as like the process lead, she was like. Can you send me all the information on it? So I send it over to her? 
+
+Speaker 2 (05:56)
+I don't know what they've done with it as of yet. I mentioned to her that you were working with the site to kind of get some more background and then we can kind of formulate what we needed to do as far as like a game plan. But I had heard anything back from her since we sent over all that information my thing is if they do go for 
+
+Speaker 1 (06:09)
+I don't know that. Who did you not hear that from? 
+
+Speaker 2 (06:11)
+Not only fast Bender, I'll for you the email, so she's the one of the process leads for sample management for an Aro, she also kind of reports in through Halo, so she's aware of the difference, it does so a little 40, let them know. So But for this sort of case, the reason I think it shouldn't exist is because again it creates another orphan solution. HCL is not going to be like they may build it, but let's say anything to change it or something like that that needs to be owned by an it work where we're just creating more fragmentation, and I think in this space, maybe less fragmentation. 
+
+Speaker 2 (06:42)
+So that's my sort of take on it is like it needs to kind of freeze, and then they need to work, sort of not a business perspective, but like the folks that I mentioned so now we've got their titles like Houston narrative labs, analytical testing manager. So like she's aware of what's going on with Aurora, she's aware of you know, the things that we have the capabilities on day. There's also she's running an initiative to move things out of ladwear into Midas, where we can essentially get rid of labware, I think this thing needs to kind of basically be put on, hold. 
+
+Speaker 2 (07:08)
+I understand they have financial ramifications, or whatever, because we're trying to pay half of this year to me, it's not having expensive ministers of you. And it's like 150k. So I'm like, okay, well, I get where if it was like, you know, hundreds of thousands of dollars that'd be one thing, but this is from what I've seen in these types of things in the past with these getting like this. 
+
+Speaker 2 (07:24)
+Nfp news kind of this is kind of cheap, so I don't, I think it just in my take I think it needs a pause and then maybe to review it from like the Halo leadership level, and then if they want to continue doing it, we need to list out like these are the ramifications of if you do go forward with this, and that, and that means that there's going to be no support from an I team that will really even like a digital perspective, it's going to be another organ tool that will probably get sort of swallowed up with whatever happens with the ora. 
+
+Speaker 2 (07:46)
+And so do we really want to make that investment? If we're just intending a third way, just to make someone's life a little bit easier for a short-term. That's my date. 
+
+Speaker 1 (07:58)
+I don't know that that's kind of that aligns with my opinion as well. I mean, this is it's a little bit, it's a little bit frustrating to see the entropy growing right like At some point, like we have to stop, like, I didn't even know this thing existed. And it makes me wondering like how many of how many other things like this are floating around. 
+
+Speaker 2 (08:17)
+Yeah, exactly. 
+
+Speaker 1 (08:20)
+Go ahead. Yeah, without that. I mean, it's the idea of like making the data transparently accessible, that is the right end goal. 
+
+Speaker 1 (08:27)
+But is this the solution to do that? To me? This sounds completely contradictory to that. 
+
+Speaker 2 (08:31)
+Right, like and it's just a subset area, like it's very small, like people were talking like these like non metallic sort of testing, there's broader sort of samples that are out there like we're just scratching the edge for like a certain area just to make their lives happier for whatever. They're working on at this certain period of time. Well, so we're 
+
+Speaker 1 (08:44)
+Probably a small amount of time, right? Because they would have migrated to a real system or a real system at some point a so I say, if that's going to happen, let's let's pick the right solution and migrate them to that. That's that's kind of my take. 
+
+Speaker 2 (08:58)
+So, you know, and I was curious, so I forged you Natalie's information that she was kind of responding with I sent her because I have the documentation that I got from that engineer in AI spread it on my site in a folder I had like the sow and then like her little diagrams. And everything that I sent over to Natalie, like I said, I hadn't heard him ever since she got that. I think it may be best to maybe like connect with her, because again they need to come at it as an approach from like a Halo standpoint, sort of in my opinion like saying, yeah, or nay, you know, our advice from my team, like the digital side is no, because of this, and like, if we can get them to something else, because Natalie's aware of what they're doing to move data to Midas, for the intro, because the goal of as we were preparing for Laura, some of these changes aren't like until a further down the road, we were trying to get down to like 2 systems so it might isn't that and then kind of segment Midas, for 
+
+Speaker 2 (09:41)
+certain types of data. So I obviously it fuels and loops for the most part there is kind of a bias from Natalie's board, because a lot of those folks came from Clinton, so they're aware of minus we try to push them to laving it because we're kind of using Latvian age. It's like everything else. 
+
+Speaker 2 (09:52)
+So minus fuels and moves increases and then Latvian issues like everything else, including like chemical, but they were already moving the confirmatory for that wear over Q -, which, you know, whatever, no one, no foul, so I didn't want to introduce like another fragmented solution, but they're steering people and training them to do that, because eventually they're going to be training to do something completely. Different, so it's like what are we doing in this interim period to go from there, so I think whatever sort of decide on all this we sort of get out of these opinion from like her perspective and then see what they're going with it, and then we probably need like pieces together between like you. 
+
+Speaker 2 (10:19)
+And myself after they come to a decision and sort of present that to our governance, like of Anita and others to kind of say, like, hey, this came in, this is what we've recommended from like our side of it and digital, this is maybe what the business is doing, I'm hoping we're aligned there. But if we're not, that's what we really need to get that governance sort of decision point, because then they can go and chase somebody I know I need already afford this over the day I don't know where that went either, I just mentioned recently that you were talking to them to kind of sort out, and so we agree that that's the right approach with our sort of new model. 
+
+Speaker 2 (10:44)
+And so now it's kind of like piecing together each side, the Halo leadership side and then with our recommendation of what we're saying to see if we align there, we don't, that's where we should go to the governments and say, hey, we're not alive here between the business and like what we're recommending from a digital standpoint, and then kind of see what they have to say, regardless, we go to them if we're aligned, we're not aligned. I think it's an easier message, if we're both aligned, if not, we need to get them to sort of decide, and maybe, you know, put a stop to it, but I think for the meantime, like to be realistic in where we're at in year, they're probably not going to be able to pay their half of that instead of you like they need to accrue it or something like that Uber to next year, I just don't think that it's the right call at a certain point in time because we have too many questions about it. 
+
+Speaker 1 (11:17)
+Okay, so because they do have a deadline for this video. So it sounds like I mean I will talk with Natalie. I'll try to get for as soon as possible. 
+
+Speaker 1 (11:24)
+I didn't get your email. My outlook is broken right now, I'm not sure what's going on there. Everything is grocery this morning. 
+
+Speaker 2 (11:31)
+Yeah, I've gotten like weird things popping up. I'm on 6065 already, so I do have like some stuff that is coming through, but some stuff doesn't so yeah. 
+
+Speaker 1 (11:38)
+Maybe I can try there go to old UAE if it's working so anyway they have they have a deadline. And they have a need to make this decision to either cancel or somehow modify their po I mean, I'll talk with Natalie, but I don't know how the po situation like I don't know how many of that stuff work. 
+
+Speaker 2 (11:54)
+So if we have to reel it back, like if they so I'll be Frank, so hco, they're kind of the leader of this new app 2.0 initiative, where they're going to take over while our MSP related work. So we're lucky that that's sort of happening if we have to, like, if they try to push back to them, saying, like we've already signed this sort of W we can go chase through, like some of our leadership side to maybe have a conversation with them to maybe have some leverage there, because I think if they're trying to hold us to it it's like, okay, let's talk about this here, does it make sense you're holding us to something that's like a in their minds like a low cost, sort of item, so let me know if you feel like that direction can either go, that way, I'm happy to sort of steer those folks that can talk to me, I've already started reaching out to some folks on our side to, like, give them a heads app that like, hey, if this happens, we may need some help and heard that from yet, but justify that 
+
+Speaker 2 (12:33)
+that is we could have leverage to, you know, pull away from it. If needed. 
+
+Speaker 1 (12:37)
+Right. But your, I guess current current thinking is cancel the PO for now reconnect with Natalie and then have an aligned recommendation between digital it and Halo, and then we would present that I guess webbix next week at that meeting or when does that happen? Yeah? 
+
+Speaker 2 (12:53)
+Yeah, well, and I would say, it doesn't even, yeah, so the meetings like next Tuesday, I believe Tuesday or Wednesday, I would say we just have like some sort of one pager I put together to kind of float up of like what the status is on it, and it doesn't have to be anything. Fancy or anything like that? And if we have to use them to say, hey, we need some healthier, because you don't think it's right, we're not allowing for like a business perspective, we need someone to make a call, then sort of frame it in that direction. 
+
+Speaker 2 (13:14)
+But if we both align between like I said ourselves like, say, what Natalie may be telling them, and what we're trying to do to say, stop it, and we just kind of communicate that message, just kind of showing that game. We've had these conversations. This is where we landed, and it's more just like fyi, to inform them. 
+
+Speaker 2 (13:26)
+Of what we're doing, and then if we are sort of fragmented, then we sort of ask them for we need some decision from their side for 
+
+Speaker 1 (13:33)
+I think so. So before then I'm gonna talk with Natalie, if she's, if she's aligned as well, which we'll see. But if she is, then I think the clear recommendation for a shotgun at her team is like, just cancel. 
+
+Speaker 2 (13:46)
+Oh, yeah? That would be Tiger, yeah, let me know. 
+
+Speaker 1 (13:50)
+Second, though, that we may need to pull them. 
+
+Speaker 2 (13:52)
+Yeah, I think so too. Yeah, just let me know happy to hope. I think it's good. 
+
+Speaker 2 (13:56)
+I think we're, we're kind of testing the ways that we kind of put together like the ways working on that sort of stuff. So I think it's working well tomorrow. So 
+
+Speaker 1 (14:03)
+I have another question unrelated, I'm going to share Something with you. 
+
+Speaker 1 (14:18)
+So I've also been tracking down the CMB and frozen stuff. One thing that is kind of a bit of a pain is this one right like I'm really having a hard time pulling information from basically from the run about this one device standardized product association business process at ultimate flavors is attaching pdo. Can you like what does this mean? 
+
+Speaker 1 (14:39)
+What is your understanding of what this is? Or don't have any like context. 
+
+Speaker 2 (14:44)
+Too much context on because whenever and whenever I first start talking to a lot about the approximate items he had obviously a bunch of concerns like first, he was trying to get his alum system. And we were like, no, you're not doing that, then now then he was like, okay, well, we need to make a bunch of changes, and I'm going to go to Rachel intermediate to try to, you know, push for that. So I was like, well talk to Evan. 
+
+Speaker 2 (14:59)
+First on my team to kind of see if we can accommodate some of those, I guess concerns that we had had, and one of the concerns was just like people's access, like opportunity, people had like ad installed access, so he was worried about the manipulating data or like changing things on their independent impact on them. Now this one, here we didn't go into too much detail, and I want to say it had to do with Because this whole thing that he's trying to do is like aggregate the data from say lab image, and then from say the sample manager instance, that's in the manufacturing side and aggregate that data together to have some sort of view to be able to make any decisions, and those sort of things. 
+
+Speaker 2 (15:31)
+But I don't know too much about what he's trying to do here, I'm assuming it has to do with he's looking toward advantage to be able to basically decipher what that edf is that you're attaching to it, and being able to store it, I think it may be good to kind of get a written thing from his side, because he does when you talk to him, kind of goes off into different tangents. 
+
+Speaker 1 (15:49)
+That is what I couldn't get. Yeah, that's the difficulty like II would. 
+
+Speaker 2 (15:54)
+And maybe connect with Adam from my team, because I know he has some proper conversations on this as a whole, because like he almost had like a punch list from the road, and it's like what he needed. And I don't know if this was part of that paper something. 
+
+Speaker 1 (16:05)
+Okay, sounds good. 
+
+Speaker 2 (16:09)
+I need so simbly, I don't want to mention I think in a note from and you may not know this right away, so cnb, that one's probably one that has a most. Let's say direction at this point and they're trying to there's our it project manager over there gets a sent me a message, me and my counterpart Keith. A message, because sample manager is one of those like especially sample managers, to blow it's one of those like weird Gray areas, dilate, it doesn't necessarily support it. 
+
+Speaker 2 (16:31)
+And then the centralized sample manager team and manufacturing doesn't support it either. Normally, it was data soft, check that supported that now I don't know who has like maybe is this as unique and kind of new I don't know who has helped folks like this sort of thing in the past, but I just I sent you a chat on zoom just basically what Seth that's in us and I kind of steered them in David stalchek's area because again, anytime you ever had anything come up with sample manager in the past, we sort of just steered it over to David, but david's probably not going to be the one that sort of decides on what the solution is from what they're trying to do. 
+
+Speaker 2 (16:59)
+With CMB and the final point of it right now 
+
+Speaker 1 (17:03)
+Yeah, I mean, I have I feel like I have a fairly high. I would say, very high level idea about what they're trying to do, and it kind of makes sense. But I mean, so if you're talking about the new Kentucky plant that's going to come online mid, 2028, right? 
+
+Speaker 1 (17:16)
+That they want to use sample manager for built process, data and testing data. Because that is, yeah, okay. And so what is the challenge there, just finding finding who is supporting examp? 
+
+Speaker 2 (17:27)
+Exactly, finding someone that can like when they're ready to go and say sample manager's chosen, who would help them on like setting it up in my password, stop so much that's it's always, you know, we knew that going it's like seek and stuff like that has always been a great area where it could was kind of handled by that heritage, global, digital. So I didn't want to take on that like the day one, when we sort of made that change, because I wanted to kind of evaluate it a little bit more. And it was kind of like phase 2, so we would make our change. 
+
+Speaker 2 (17:49)
+And then we kind of I bet it out and see we have had some things that popped up to where, like the need are involved into. Maybe we're great housing was like, open them in the past. For example, they're migrating sink over the saps, and they need our help to like basically facilitate, maybe if they need to open up tickets for like a lavelin team and that sort of stuff I agreed to that this is one of those weird Gray areas where like the sample manager for the Kentucky site. 
+
+Speaker 2 (18:07)
+Is like, well, who would be on point for like a business perspective to make that call of like, do they need a new sample manager? And then if they say, yes, who's going to help them sort of establish it and set it up? That's kind of like the weird grader that we kind of ran. 
+
+Speaker 2 (18:16)
+To right now. I see, it's actually one of them. I'm like, what's funny, is advantage for clearly not necessarily with the same advantage of pieces that would, you know, come to like myself, we'd work with our digital weed as yourself, and then kind of go from there. 
+
+Speaker 2 (18:28)
+Sample manager's kind of that weird way here. 
+
+Speaker 1 (18:31)
+Yeah, I mean, no one's used that. Historically it was used at a bunch of manufacturing sites. I think it's important, but I mean, I think it can do like testing data which is more standard for lives. 
+
+Speaker 1 (18:38)
+But I think it's really the way I've seen it is more like process, oriented manufacturing oriented time series data, right? Yeah, I think that's what it's specialized for and then yeah, see go overlays, that with my specializations, but so this guy, David 
+
+Speaker 2 (18:51)
+Contact stall check is yeah. 
+
+Speaker 1 (18:55)
+There's slotic names. I'm like, okay, snow check so yeah 
+
+Speaker 2 (18:59)
+He's always supported sample manager, and seek. So like he's kind of in that point of conflict. He also makes, like weird python apps that are like headless and stuff that can do other connections. 
+
+Speaker 2 (19:07)
+That's why partially why I didn't want to inherit it that day one, because I was like, I need to understand what all this is first, because we're not going to have the skill sets. They want to sort of take that on. So, but it's like I was 10 
+
+Speaker 1 (19:15)
+Where is he like? Where is he he? 
+
+Speaker 2 (19:17)
+But he sits in, yeah, he's in jail, so he reports up to Jose Gomez on the process control side. Now he's reporting through pod, but now with our reward, you know, Todd moved on to an assignment, and then they kept David's doll, check within his within the gol award. But they reported him to Jose Gomez, who reports into Eric kino, and so we're still, I'm still trying to figure out how they operate, and what if they need any support from our side but the whole reason was because they can't handle all that process control side, things like really hubbins, in that organization, I know he does a lot for detective process control of designing things. 
+
+Speaker 2 (19:45)
+So I didn't know, if Seth need to get them involved, it's really unclear to me as to like who needs, because I didn't want to point them in that direction, and in that group it's just being like AB text or a mindset where they're not helping the greater glow organization as a global perspective. 
+
+Speaker 1 (19:58)
+I see, instead, tell that he's the like. 
+
+Speaker 2 (20:01)
+I could, the it bureaucracy on the yeah, so he's responsible for like, making sure that the site gets up and running from like an it perspective, whether it's apps, the network connectivity, all that sort of stuff, okay. 
+
+Speaker 1 (20:12)
+Yeah, that's that's really useful. Okay, cool. Yeah, I'll check with these guys. 
+
+Speaker 1 (20:21)
+I don't know I'm still very much learning how things work, I guess I would think that. I don't know, it makes me wonder like what are they using that other plants like Is it a global solution sample manager? I guess I always thought it was like. 
+
+Speaker 1 (20:37)
+Well there you 
+
+Speaker 2 (20:38)
+So they have their own, so how I know so, but there's an organization that sits in it and then also in the imbt organization that supports sample manager, but it's only at the manufacturing sites just like research instance of thought that's, you know, coming from bioplants and that sort of thing that's supported by historically, the supported by global digital, which was supported by David Stalin, and they the only time that they interacted with that manufacturing team, was like for contractual perspective, like when they needed to like do a renewal, to make sure that we had the licenses and all that kind of stuff. 
+
+Speaker 2 (21:05)
+On the globe side, so there was no like it involved, and it was kind of like there was operating with that team directly. That manufacturing support team has no oversight of what's happening on the research side of the San Francisco. 
+
+Speaker 1 (21:15)
+Okay, I didn't realize, okay, so it's a completely different like, instead of sample manager floating around. 
+
+Speaker 2 (21:20)
+Exactly. Yep, okay. Don't know why that's kind of how you get it's one of those things where I've i've made note of it, and then we'll touch, I would touch on it whenever we got to it, and we had like other big initiatives to kind of factor okay. 
+
+Speaker 1 (21:32)
+Yeah, I don't know if I'm going to fully understand this. 
+
+Speaker 2 (21:36)
+Like, and that's fine. I let's let I let I want Seth to go talk to David and then kind of let me know if he does like how that goes, because then it's kind of if David says, oh yeah, let's see this, that's great if not, if I think he's more, he goes to me down on what we're talking about. That's where I'm like, okay, we need to figure out something. 
+
+Speaker 2 (21:50)
+But and then like who that is, I don't know, I don't think it's really either of us. It's just finding the right contact to kind of you know, sort of help with that. 
+
+Speaker 1 (21:57)
+Okay, yeah, that's, that's very, very useful. I'll do some digging, I'll talk I'll talk to you guys. 
+
+Speaker 2 (22:04)
+All right. Well, yeah, anything else definitely let me know in any way that I can help. Just definitely let me know. 
+
+Speaker 1 (22:09)
+Sandra will do thanks a lot. Oh, see you. 
