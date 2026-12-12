@@ -1,0 +1,119 @@
+Speaker 1 (00:53)
+Hey, that's that, sir. Hi, Natalie, how's it going? Can't you explain? 
+
+Speaker 1 (01:03)
+I'm missing any webcam, that's my name there. 
+
+Speaker 2 (01:07)
+One of the do you have one of those little like a logging oneset, like 
+
+Speaker 1 (01:12)
+Not yet. I ordered one. So we're missing some over here. 
+
+Speaker 1 (01:16)
+But yeah, I've got one on the way nicely. 
+
+Speaker 2 (01:19)
+Yeah, I like this one. It's a bad but other. I have to find out like mind. 
+
+Speaker 2 (01:22)
+I always like, compared to like other people's like, seems always a little as crisp, but 
+
+Speaker 1 (01:28)
+Hey Austin, hey Austin. It's not a problem, so I just wanted the 3 of us to get together to align on this HCL portal approach for the friends, wooden on metabolics lab. So I think we've all talked about it, I'm not sure if you guys have talked about it directly, but I think you guys know the background Natalie, I did see that you were talking with Don, so I'm not sure if you got in some additional perspective, Don, as the A person from Friendswood, so I'm not sure if she gave you any information there or perspective. 
+
+Speaker 2 (02:01)
+She did, yeah, so we did talk about it because when this, when we first started trying to understand a little bit more about the background, and specifically where the work is getting done, because that's going to have a big impact on whether it's within a roscope or not. So I had reached out to Don and she was familiar with the process, so it was just it worked out really well that she was here today, and we could catch up, so I think from her perspective, they had kicked this process off over about a year ago, so it's not something that has been kind of just in the near-term. 
+
+Speaker 2 (02:27)
+They've been working towards it for some time, and I guess at 1 point they also did demoitis and lab vantage too. But at the end of the day I mean, what I shared with Don is the same thing. Spencer, in that looking at the design requirements for this work, and then also some of the slide decks that you provided Austin, there is nothing in the sample testing scope that is new, or would be a gap for the processes that we're defining for them to be designed in Aurora, so if the team does, you know, kind of progress in that direction, with building their own like limbs, light for their materials, because the work is being done at Friendswood, they would need to abandon the part related to sample testing and pick up with the applications that were going to be proposed by Aurora. 
+
+Speaker 2 (03:10)
+So The other thing that she had mentioned is that they were originally, they had designed, I think a sheer point that they were going to use to basically just track their samples, and that's very similar to, you know what, some of the there's a couple other groups like our mobile advance analysis and the corrosion. Team, so if you look at go to that lab. A similar approach where they have test requestors coming in grading a new request and then their team picks it up, no it's a little bit different, as I believe they also in that group work in minus, and you know, may also have like a different track that they're progressing directly in minus. 
+
+Speaker 2 (03:44)
+But as far as a way to organize test requests and communicate status, I mean, that's a pretty straightforward If they work with the detos team, so it doesn't seem to actually seem to be leaning in that direction, because I think what we talked about is, you know, to basically stand up this new process and the pull that it will have on her team to, to, you know, participate in UAT, to get all of this, like up and running for then maybe about a year later to have to switch to a new process and you know, does it just It doesn't make a lot of sense, or the Jews doesn't work the sweeties, or whatever you know, you know, you know, so it's yeah, so I think she's leaning in that direction, and she said to you that there's another email thread that's, I mean that I'm not onto with who is the requestor? 
+
+Speaker 2 (04:29)
+Shaker, yeah, that she had proposed a couple different options, but just kind of converting from the old share point to a new sharepoint version wasn't one of those, so I think don't currently at the kind of leaning towards just going with the share point, if they like that structure and you know, we can continue to explore why this, or you know, one of the other limbs that's available. 
+
+Speaker 3 (04:46)
+Yeah, I like that approach because like I was taking how this kind of came and landed in our lab is I'm glad it did because in the past this could have just been created and we have like another organ tool that was sort of out there but they were needing basically some of the it related items. Where you had to create, like an app record within our dock system, and then they were trying to get like single sign on set up and so it landed with the augo on the it side one of our architects within research it and he forded over to me and was like, hey, what's going on here, so that's where it kind of started, and then it kind of made its way to hearside for him, like the rodo, sort of process lead aspect which like, I'm glad it ended up there, but it didn't necessarily it didn't follow the right flow, but I mean oh well, I think it all kind of came together now at the end, but we're just trying to figure out that my first Assumption I was looking at. 
+
+Speaker 3 (05:25)
+I was like, what we don't need enough solution that is not there that achieves this, because you mentioned the La mla does something similar like this we're actually incorporating or most of MLAs incorporated already within Midas, today, there is some things here, and there that could be already the mobile loop analysis. Yeah, okay. 
+
+Speaker 2 (05:41)
+Yeah, because then there's also the mka. Yeah, okay, so much is also using questions too. 
+
+Speaker 3 (05:45)
+Exactly, so there's always things that's like, okay, it's very limbs associated or limbs related, it may not be direct limbs, but it's like, okay, there's these things that are that, you know, sometimes we end up just incorporating it within limbs or the vendor if it's a vendor we already have something that does it, but we're kind of in that weird limbo state right now, where we're trying to define what the processes look like in the future, and then does it make sense to add another tool probably not, if they can just get by with, like a share point that would be nice. 
+
+Speaker 3 (06:08)
+And then understanding that we're looking at this from an overall greater good sort of perspective Vs just saying, no, you can't do it what you want. And so I want to avoid, obviously that style of communication, more or less, like no, but by the way. We're looking at this overall and just getting like their leadership at Bayern to it because again, this one kind of popped up and I was like, is this really needed, or can they just do something simple like a share point or something like that? 
+
+Speaker 3 (06:27)
+So yeah 
+
+Speaker 1 (06:30)
+Okay, so if I understand correctly, the consensus recommendation going forward is requesting that they consider canceling this PO and instead working to upgrade their share point solution, maybe they can work with the go to map lab, people will have to provide that contact again or they can work with us to leverage in existing web solution. I mean from my perspective, again it is there's nothing really unique about what their requirements are that diverge from any of the existing limbs out there so if they're really interested in structuring it in really future proofing it that I would say, go with one of those we can start. 
+
+Speaker 1 (07:03)
+We revisit those demonstrations and pursue one of those, but if there's a share point based solution that would work for them as well, I mean, that's that's certainly an option too. 
+
+Speaker 2 (07:13)
+Yeah, definitely, I think when it could be good to connect the lab team also with maybe someone like Aaron settler or Eric Gordon, someone just that can talk about like the full functionality of my discuss, like one of the things that brought up was like, oh remember, we're going to give like maybe 500 samples. And you know, it's going to take a long time to register them in, but it's It could be, you know, they create a template, which is also I think something that they have in minus. And yeah, Eric could be somewhere that could, you know, could help show, like showcase a lot of the different, you know, things that already are in there today that could make their process more efficient or streamline. 
+
+Speaker 1 (07:44)
+I've got some, yeah, we did. We did do a bit of a quick preview with Aaron yesterday. And again, there was nothing really especially unique about what the requirements were that seemed like, minus couldn't made it. 
+
+Speaker 1 (07:54)
+I just think there was some specific questions about, you know, how do we operationalize this, how do we actually train people up and get the system up and running? 
+
+Speaker 2 (08:02)
+Yeah, I get that. I mean, we're There'll be 13, so I'll be using itis for chemical management. Going forward. 
+
+Speaker 2 (08:09)
+And so it's, you know, they're already getting kind of familiar like familiarizing themselves with navigating it, then whether you and that's one thing with my distance, whether you register it's a sample or a chemical, it's the same thing so that should it's just, I think there's like, maybe there's like a tools that can make it faster for them, and you know, just a structure or say, when to put their third party vendor and additional details and kind of come up with a convention of how they want to capture all of that data, then you know this, I don't know, I don't know, I think that it could still be a solution for 
+
+Speaker 1 (08:35)
+Yeah, so I know that they have the option of potentially modifying their po and the so W. What do you think, Austin, as far as that possibility? I mean From my perspective, what they could potentially do is modify the sow to do some sort of data migration activity instead, but the problem here is like a chicken of the egg. 
+
+Speaker 1 (08:54)
+How do you what are you migrating to? Right? That's not really 
+
+Speaker 3 (08:58)
+Yeah, you don't have anything as of yet, I would say, I mean, like I said, they do, in my honest opinion application guess what, or at least, you know, until they have that source to like, migrate something then they spin up something new, because they're gonna change like the parameters of the S and W because sw, just reading it, since they're basically building out like basically a new application. And so I would say, they cancel what's on there and if they do get pushed back, I already have a contact Spencer, based after you, and I try this morning, I following out somebody's name on that HCL. 
+
+Speaker 3 (09:21)
+Side and that they did get pushback, we I can call basically too. 
+
+Speaker 1 (09:24)
+Okay, let's get to know Okay, great, I think we have a path forward then. 
+
+Speaker 3 (09:33)
+Okay? So 
+
+Speaker 2 (09:34)
+It's time to get 
+
+Speaker 1 (09:36)
+No, I'm gonna sorry it was 
+
+Speaker 2 (09:38)
+To say, I know that I have the Austin email from you. So I'll reply back to the broader team just that we reviewed it and pep that out by end of the day, just to close the loop. 
+
+Speaker 3 (09:46)
+Yeah, we also take out 
+
+Speaker 1 (09:48)
+That's great, thanks to that great. 
+
+Speaker 3 (09:50)
+Spencer lets you and I chat, I make sure you an email. Let's just kind of have a message for the governance minute we go, well, whenever you go to a company out next week. So just to kind of communicate, hey, this is what happens with folks that talk about it and this is a decision that you know, we came up with so 
+
+Speaker 1 (10:03)
+Yeah, let's let's meet either today or tomorrow. Sounds good, thanks for all right. 
+
+Speaker 3 (10:09)
+Thank you. 
