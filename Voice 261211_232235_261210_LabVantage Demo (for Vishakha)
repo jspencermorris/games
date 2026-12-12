@@ -1,0 +1,353 @@
+Speaker 1 (00:21)
+Had a shopper high in Senegal. 
+
+Speaker 2 (00:24)
+Good morning, Spencer. 
+
+Speaker 1 (00:31)
+Did you guys did you guys meet that? 
+
+Speaker 2 (00:35)
+No, this is my first time, so quick introduction of myself. I am another integric engineering materials, integrity group, so working towards helping our projects, operating assets and research are To have new technologies developed, deployed and selection of materials for our existing projects and operating assets. Along with that, I am also collaborating with friendship facility to Review and approve new products and new technologies. 
+
+Speaker 1 (01:08)
+Thanks for chanta, and then I think you both know me. I'm new to using his team working on limbs, literally determination. And you're saying, you're here, you're our lab managed. 
+
+Speaker 1 (01:22)
+Expert rate, I work with that. So the background here is that Kishaka is exploring solutions for and we are exploring solutions for making the data that her team uses, which is collected in friends with accessible and transparent. In some sort of like standardized way. 
+
+Speaker 1 (01:46)
+There are a couple of ideas under consideration. There is a HCL developed portal network has not yet commenced, but There's an open sow there and we kind of need to know very quickly and explore the alternative possibilities so that we can make a recommendation, including Midas and my bandage. And so yesterday we kind of walked through what minus looks like how that worked phone looks and today we were hoping to do the same. 
+
+Speaker 1 (02:07)
+For lab bandage, to see if it looks like a lab, bandage might meet the need of a shotgun. So really essentially, what we're interested in kind of seeing, like a standard workflow for maybe gotch registration or Just, I mean, really the shock that you get to drive right? Like, what is it that you want to see? 
+
+Speaker 1 (02:27)
+But I'm thinking that registration maybe sample submission and accessing results, but they look like. 
+
+Speaker 2 (02:39)
+Yeah, let's do the high level overview of it part. I did check out the videos I think Spencer or assembly, either of you had shared with me, I just went through that video and I had a couple of questions, and through the demo, maybe you can help me get answers to it. Some of them were, I did see that lab ventage had More information required in general than what I saw in my desk, is it possible to make it more customized and have only the categories that we as lab use heavily, because there are some categories that may not be applicable to us at all because this is more of a research type of lab. 
+
+Speaker 2 (03:20)
+We utilize the data generated only in-house, and most of the data is also marked as not to be shared externally, unless it was throughout yet. So those type of areas, because of those type of areas, we don't really have a very Strict positive field, it's more of a engineering judgment that goes into the full evaluation at the completion of tests, so even the request is today. The request is received only by one closer and that is yet to decide which one to prioritize that the other our lab currently do not have it under their responsibility to decide. 
+
+Speaker 2 (03:52)
+On which tests to pick up late at first whereas when I was looking at the video I understood there's a data field where I can insert I need the results by this state so those type of sections may not be directly applicable to the school because this is research. So today I have defined it as for 30 days in between the test, when we come back and say we have to extend it up to 60 days because the degradation is lower, and we need a longer data point. So that was one question on customizing the fields, according to the needs or the way we use it today, if we can't do that. 
+
+Speaker 2 (04:25)
+And second one. 
+
+Speaker 1 (04:26)
+Well, before we, before we go to the second question is anyhow, can you answer that question? 
+
+Speaker 3 (04:30)
+Yeah, very likely. Like, so let me share my screen. So lab manage. 
+
+Speaker 3 (04:45)
+This is the template for request. Times in yellow or the required items, and so do you digest any type of accounting? 
+
+Speaker 2 (04:58)
+So So just to be transparent when we receive the request, it does not go to friends woodlock directly. It goes to empty engineering, my group first and then my group filters out on the test to be conducted at franford, so they do not receive the request directly. 
+
+Speaker 3 (05:17)
+But like the the accounting portion like with t Who is charged for the work? 
+
+Speaker 2 (05:24)
+In most cases, it's the business unit, so the operating asset for when we are doing the test and I would say, maybe 25%, it's just my group owning the test cost, because that was more Mentioned the industry standard developmental et ceter 
+
+Speaker 3 (05:40)
+So do you use the streams? Accounting system like streams? Jake, gems, ids for accounting or 
+
+Speaker 2 (05:46)
+Costumers, port. 
+
+Speaker 1 (05:48)
+Yeah, so my understanding is that regardless of using Midas or live vantage or the friends we'll have cost centers, right? That's how they that's their operating model. So I think that's generally the case always when submitting to any glob, like you would need to define some sort of cost center. 
+
+Speaker 1 (06:07)
+Now you may have a workflow around that where they always use the same cost center, you don't even have to think about it anymore. They know exactly the right one, but I think all Golo labs have that operating model. 
+
+Speaker 3 (06:17)
+Yeah, but after they Counting changes were implemented. Jay, the gyms like these are required 11. 
+
+Speaker 2 (06:28)
+What is gyms? I never heard of gyms idy? I know concentrate number because we use it heavily, and that's what I provide the frenchwood labyrinth to charge their Rs and any expenses. 
+
+Speaker 1 (06:40)
+But I think it's important not to get too distracted on that we can definitely figure that out, like I have full confidence in that. Because that is you're already, we'll figure that out, but I'm really, I just want to make sure if lab damage, if the general workflow would work or not, and really, I want to know why not? So the shock that you were saying too much information is mandatory is that the gist of it is the information that's mandatory that 
+
+Speaker 2 (07:03)
+Like, you know, I saw this tradmark section over here. So if we look at description project, it's fine, we don't really have any streams ID for all the work that we do, there are only some projects, which I like to the streams ID. Gena is 5 chips IDI don't know what it is requirement date. 
+
+Speaker 2 (07:18)
+This cannot be applicable in our scenario because it's more of a research work samples group. 
+
+Speaker 3 (07:24)
+The question on the day Did you like put it out for like a year or so? Your date 
+
+Speaker 2 (07:31)
+Yeah, so my taste would vary between one month, October 2 years. 
+
+Speaker 3 (07:36)
+Okay? So Selecting a date like for 2 years. Would that be okay for you? 
+
+Speaker 2 (07:44)
+Yeah, I was just exploring. If we don't have that field at all, would that be a possibility? 
+
+Speaker 3 (07:51)
+No, this is a requirement, okay? You have, these other fields are not required, but 
+
+Speaker 2 (08:01)
+I talked to him, have any information on them at all. 
+
+Speaker 3 (08:04)
+Yeah, they're not required, so you wouldn't need to worry about that. And purpose in background 
+
+Speaker 2 (08:12)
+Yeah, that should be possible, okay. My dream side I won't have that one. 
+
+Speaker 3 (08:21)
+When you use a when you create a project that's where you would get you, you said you used Jade right? Okay, Jade ids are mapped to streams ids by the accounting, so if you use a Jade ID, there has to be a program that it's tied to 
+
+Speaker 2 (08:38)
+Sorry I confused it, so I was referring to the Jade number core center. I get to feel that Jade, I did something else, no 
+
+Speaker 3 (08:47)
+Jada idea is that the Jade number that's associated with the county 
+
+Speaker 2 (08:52)
+Okay? And is the stream side emote, like a tidex streams number, or is this of the calcify? 
+
+Speaker 3 (08:58)
+I would guess so right Spencer, it's similar, it's so yeah. 
+
+Speaker 2 (09:02)
+Yeah, yeah, so if I do not necessarily have streams ID number for all the work I do. I'll have a trade number for sure, because 
+
+Speaker 3 (09:13)
+So you can map it so the accounting group shares, they have 
+
+Speaker 1 (09:21)
+I just I want to I want a table, the accounting thing, because I think something of that is our group, we would make that work, I've a 100% confidence in that. And it's a it's a friend's wood is a lab that is operating in glo. So like we'll figure that out I'm really more interested in, like the testing workflow, and like the logistics workflow, and like does lab manage This is just the request creation beyond that. 
+
+Speaker 1 (09:45)
+Does it meet the needs. And I don't know what you saw in the shadow, but Do you think that like these are just details right in putting the request? 
+
+Speaker 2 (09:55)
+Here, when we go actually to the test 
+
+Speaker 2 (10:08)
+Is it better? Oh I don't know yes. Oh perfect, so I was just saying when I was going through the video. 
+
+Speaker 2 (10:13)
+This is just my initial thoughts and please feel free to clarify, but I got the impression of having it more as a quality check, and more quantitative type of evaluation that it can help me with. I was just concerned about the vital inspection and datas that we have to input in my lab, to get everything done. Like for example, Spencer, yesterday we were looking at visual inspection, data points cracking and etc. 
+
+Speaker 2 (10:40)
+I do not know if that part can be done. And I wanted to check on that one as 
+
+Speaker 1 (10:44)
+But yeah, so he said you have the use case here is that they would have a test and they would have It'd be great if you can pull up and share that file for shaken while I'm talking through this, but they basically have a test and that test has an auto sampler with we'll say 24 samples right and there are eight batches where each of those batches is tested in triplicate, so for a given test, let's just say you have one batch assigned to a test. There are 3 triplicate measurements that need to be made on that batch, and the results associated with it would be like one test for measuring the thickness in a different areas, so you would have like eight different measurements of thickness, another test would be sure, that's 
+
+Speaker 2 (11:25)
+Cash has failed for 
+
+Speaker 1 (11:27)
+Something else, right? 
+
+Speaker 3 (11:29)
+Okay, so those songs like tests from the film, like the first one, is that it would be a gauge like a film gauge, where you have they actually collect 20 points on one sample, so it's 20 replicates. 
+
+Speaker 1 (11:39)
+Exactly, that's how I was thinking of it too, and she's showing it here in cells, a 9 or a through a 19, that's the thickness. But then she has another test in row 21, each of these rows would be analogous to either minus test or a lab dantage test. And then you would capture the result 908 for pull off test right etc. 
+
+Speaker 3 (11:58)
+So the way this would be parsed, would, and this template doesn't change the data stays in the same rows every time 
+
+Speaker 2 (12:06)
+Yeah, I'd also be saying results, you know, carbon is the same okay. Yeah, and this is just one test. We have around 15 different templates in at least an omnis. 
+
+Speaker 1 (12:17)
+And so when bashaka, you're saying test, it's really in, it's really like a collection of tests that you're using to make a decision right? 
+
+Speaker 2 (12:24)
+So our misinformation interpreters would be revealed under product one or product a to determine overall qualification status of it. 
+
+Speaker 1 (12:36)
+Yeah, so the nice thing about that vantage for shotgun is that and correct me if I'm wrong just saying, yeah, I don't know for sure, but I believe you would be able to upload like the lab would be able to upload exactly this spreadsheet so that if you're used to viewing. The data as this spreadsheet fornet, then that could still happen. On the back end, remember, because we were talking about front-end and back end on the back end, the data would be parse and extracted into those tables. 
+
+Speaker 1 (12:59)
+So like there would be a table for The results right like you would have a table where somebody in the future wouldn't need this specific spreadsheet to pull the data. I mean, they would have the data, they would have the spreadsheet, because it would be associated as a file, but they would also be able to interact through the database itself. These are your templates. 
+
+Speaker 2 (13:24)
+Here so I was just trying to divide every test into test details, pre test category post test category, and this is the area that I want or the final category is the area that I want to mark as searchable to everyone. So this is where I'll have my final results. And Wanted to be seen by everybody, if they wanted to know how the particular product 
+
+Speaker 1 (13:45)
+And so my understanding is that what you would ultimately be looking for shakka is at the product level, someone can search for that product, and that there would be a metadata fields or fields, showing them that it is qualified for certain applications. 
+
+Speaker 2 (13:59)
+Yes, they don't need to know about all this information unless they are like the lab engineers actually conducting the test and Want to know if the particular test has been completed, excellent temperature and etc toward identity. But those folks would only be seeing this texture, but this part would be open to everyone. 
+
+Speaker 1 (14:18)
+So is that possible? Yes, then, you know, to I guess it would be at the product level associated with metadata so that they could search search for qualifications tags, metadata at the product level. 
+
+Speaker 3 (14:33)
+Are we talking like a product would be like a batch, right? That's what we would call a batch. 
+
+Speaker 1 (14:37)
+It's what we would call a badge. I'm not sure I suspect it really would be at the product problem, but if shaker, can you can you kind of explain what you mean like, walk us through an example of what is the product name? What is the sample name? 
+
+Speaker 1 (14:49)
+What is the fashion 
+
+Speaker 2 (14:51)
+Yeah, so This one or your M tax 001 A it's associated with. Let me open up another shoot. Sorry. 
+
+Speaker 2 (15:00)
+We have a lot of Excel files here, so you're gonna see all the pain. That's what I'm pranked over because 
+
+Speaker 3 (15:07)
+It takes a month at a week. 
+
+Speaker 2 (15:09)
+So we just looked at Start extremely start off the scenario a random person is looking for information on S WDC a team, whether this particular product is qualified for use or not. That's the main problem statement, then the question comes to me, I go in the 6 and file look for okay, what samples have been tested for disciplinary team. /5, those were M00182N3. 
+
+Speaker 2 (15:34)
+These are the sample ids called my product. Moving on to the Excel file, this is where all the information has been collected for MT 00012 and 3. When we talk about my review and qualification out of this 32 samples have to pass all the acceptance criteria starting from here until here for them, for the disciplinary, a teams hash 5 to GET a status of good to use. 
+
+Speaker 2 (15:58)
+So I come in here I review all this information that has been submitted by the lab, the Brexit lab folks. I review this information for one, therefore 2 and 3 antitroman. Whether this is good to use for what I want to say is this one2 and 3 evaluation that I just did in front of you. 
+
+Speaker 2 (16:16)
+Saying, okay, this is good to use later I convert this into a single statement, whether it's good to be used or not, so they don't have to come back to me to determine this again, and again, once they make a search of discipline, 18 hash, 5, they should get a statement saying this is qualified. To use up to 20° C. 
+
+Speaker 1 (16:32)
+And so I just want to stop there, because that's super important, so they want to search for dcds, something dashed, one. What is that 
+
+Speaker 2 (16:39)
+That's the product name that this is the product. 
+
+Speaker 1 (16:42)
+So it's, it's so that's the product. And then you have 3 samples that are tested for that product for a given test is that it 
+
+Speaker 2 (16:50)
+Yeah, for a given test. 
+
+Speaker 1 (16:52)
+So do you for this swd CPD 18 number five, is that a grade of steel? What is that 
+
+Speaker 2 (16:59)
+That's a quoting, so it would be a steel material on top of that, they would have around 400 microns of coating, which is made up of S WDC pd as far 
+
+Speaker 1 (17:09)
+But you can also have 1150 microns. 
+
+Speaker 2 (17:13)
+Yeah, that's that's. Yes, that's a different qualification. 
+
+Speaker 1 (17:17)
+So then it really, I do think it's natural. 
+
+Speaker 3 (17:19)
+It does sound like it's A 
+
+Speaker 1 (17:21)
+And then you would have 3 samples, so in lab enage leak the shanka, we would have like the product would be S WDC PD18. That's the product, and then you would have a batch, the batch would be 3:50 to 4:00 micron coding. And then there would be 3 samples that are tested by that test. 
+
+Speaker 1 (17:39)
+Maybe 3 samples for another test, but I don't know you can do as many samples and as many tests as you want, but then you would probably flag the metadata at the bachelor. 
+
+Speaker 2 (17:49)
+Yeah, that would belong to in my terms. A product name 
+
+Speaker 1 (17:54)
+It would be related, it would be like a it would be linked to a product, but it wouldn't be the only It wouldn't be the only product because swdc pd, whatever has number five number seven, like, yeah. 
+
+Speaker 2 (18:07)
+So another silver that I wanted as well. This one does not have that case. But let's take another excellent Okay? 
+
+Speaker 2 (18:19)
+So All year at W - one So this one is a different test, which is corrosionary solution, and then same formulation has been tested for a different test. Which is whether it has to, so when someone tests for FW -, one. Can we display both the results like from this test which encourage mental insulation and this one, which would be a weather intersect. 
+
+Speaker 3 (18:48)
+So you're It would be the fw - one and you want a corrosion test and a weathering test on that same one. 
+
+Speaker 2 (18:58)
+It's in good yeah, but they won't necessarily be tested at the same time, so one should have been tested last year or the other one testing it this year. But if someone is looking for the information, can we display both the test information that they look for a particular patch or product 
+
+Speaker 3 (19:13)
+Yes, if they look it up and they look up that activity that test. Yes, they can't pull the data from different Sometimes in the report, yes. 
+
+Speaker 2 (19:24)
+Okay, we are almost at a time limit if it's okay. I have a more question. Thank you. 
+
+Speaker 2 (19:30)
+So the other one. That I had was So currently the lab operates between two different teams, so we have this one or you're at about a lab at your operates me, and then I also have a lab team member, so most of the workflow path crosses this dotted line, when I say crosses this dotted line that also needs is it possible to have a whole point there or a way to include someone to actually approve or reject a particular test data information, before it gets into the metadata search. 
+
+Speaker 3 (20:08)
+So let me make sure I understand when you submit for a test and the lab technician runs the test, you want to be able to review and validate the data. Yeah, before it's released. 
+
+Speaker 2 (20:23)
+Yes, validated data and also include the final conclusion statement on it because the statement is mainly based on the engineering judgment or review and does not follow any standard. Okay, the thickness is 500 microns, it's good or not good, that's not the case, it's more subjective, okay. 
+
+Speaker 3 (20:45)
+We don't have any thing in the system where English required. What can be done is the analysts can upload all of the data into the system and not release it until it's reviewed and approved. 
+
+Speaker 1 (21:00)
+Yeah, that's more like a workflow, yeah, which is what kind of that's what Aaron was saying too like there can be like a workflow, like a process rather than having a feature, a specific like mechanism in the system itself. 
+
+Speaker 2 (21:16)
+I was trying to market as whole phone, because like we discussed yesterday, we wouldn't have any engineers in the same time zone, probably from Mexico, so I was trying to see if they can save like 4 hours without actually discussing or waiting for each other if it's automated. 
+
+Speaker 1 (21:34)
+What about the lab approval workflow? That used to be part of it? At some point I think I feel like it got gone nobody they didn't want to use it. 
+
+Speaker 3 (21:42)
+Yeah, the yeah there was a lab approval workflow, but it was removed because of four the efficiency that they didn't want to have to wait, so I don't know this is one thing that I guess it would be a good follow-up would be. It can be implemented proactivity, so if we want to require approval for certain activities like the one ones Them specifically, if that would be possible, I don't know if 
+
+Speaker 1 (22:08)
+Or by sight, because it would be a new site in my finish. 
+
+Speaker 3 (22:12)
+Oh, that's that's true if everything in their sight. Yeah, so yeah, so we would want to know if we can set that approval requirement for their site or their activity yep. 
+
+Speaker 1 (22:24)
+But ultimately, it is fundamentally like a workflow. Still, yes, there might be a way to embed that workflow into lab manage. 
+
+Speaker 3 (22:36)
+Yeah, it would just be. We would just need to figure out which what would be the best workthrow for them to use, yeah. 
+
+Speaker 1 (22:45)
+So do either of you see any like blockers or red flags? Or that are like, no lavish definitely cannot work. I'm not saying it can work. 
+
+Speaker 1 (22:53)
+I'm just saying, do you see any reasons why I definitely can't work? 
+
+Speaker 3 (22:58)
+I don't see any major blockers. There seems to be Very similar to what B.Tech has actually so But it's just a different workflows that, you know, that's But the system, I think, should be able to handle what the ask is. 
+
+Speaker 1 (23:17)
+What do you think you're showing? 
+
+Speaker 2 (23:19)
+And that sounds good. We just need a clarity on the workflows, I think, for either of the systems Because that would be definitely something I need to make sure of that it happens either through workflow, or that's our setup somewhere to make sure there are cold points. Other than that, just, I need help from your team to actually set it up. 
+
+Speaker 1 (23:46)
+Yes, that would be a whole. It depends that a conversation is there? Yes. 
+
+Speaker 2 (23:53)
+Thank you as new. This was great. Thank you so much. 
+
+Speaker 3 (23:57)
+Questions, you have feel free 
+
+Speaker 1 (23:59)
+Thank you. Be sitting here, check. 
+
+Speaker 3 (24:02)
+Anytime anything for you, Spencer. 
+
+Speaker 1 (24:06)
+Alright, guys, talk you later. 
+
+Speaker 3 (24:08)
+All right, thanks bye bye bye bye. Bye. 
