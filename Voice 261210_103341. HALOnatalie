@@ -1,0 +1,479 @@
+Speaker 1 (01:19)
+Yeah, guys. Yeah. 
+
+Speaker 1 (01:46)
+Yeah, so and we're using it as a swing space for our analytical testing team, because we will eventually be over in the new lab building, but it's so exactly, it's such a construction zone, there's limited seating for recommissioning activities. So we're kind of a sort of place until? 
+
+Speaker 2 (02:12)
+Next year is pretty soon. 
+
+Speaker 1 (02:14)
+No, it's okay, saying it will be ready. But yeah, we're kind of waiting, just so when it's our green light that That's terrific, so are you doing it too? We just new tech somewhere. 
+
+Speaker 2 (02:31)
+So I'm not near to ExxonMobil, I've had various roles, mostly in Chemicals in big tech, so Laboratory environments before Patient interfaced with manufacturing plant had a role with CAD I guess most recently I was in the lcs company in an AI scientist, really. So I was brought into this new organization, and I think it hasn't really been publicized or you know, it was brand new, right. So I think that's part of the idea for next year. 
+
+Speaker 2 (03:09)
+But there is a new digital environment organization By Claudia Ochoa, indonita leaves group and so I think we're still like getting our footing, but one of the missions of Is to really To kind of facilitate the transition the Aurora transition. Right? And so, my kind of purview is really limbs, right? 
+
+Speaker 2 (03:41)
+Laboratory information management systems And so I helped design. Develop in. I've trained people and Push through the lab damage effort at stcv tech and a couple of other legacy chemicals, technology sites, and so I guess that's why they brought me into this role. 
+
+Speaker 2 (04:04)
+Yeah, that's terrific. Yeah, but so I'm still kind of trying to figure out like what the landscape for limbs is different. Sites use different limbs. 
+
+Speaker 2 (04:13)
+Some sites don't use limbs at all. They have other solutions. But I think with ultimately, and whenever you know Whatever things start start rolling, the ideas like we would like to constrain the number of limb solutions make it easier for folks in the lab so they don't have to like, toggle between different systems make it easier for the Engineers when they're moving around different roles in different sites. 
+
+Speaker 2 (04:38)
+And really kind of lay the groundwork for like a foundational Data repository. Yeah, so that's the, that's the idea it's messy right now, but 
+
+Speaker 1 (04:52)
+Well, I mean, that fits squarely within a loroscope, you know, so have you had an opportunity to take a look at go to A 
+
+Speaker 2 (05:01)
+Yes, and go ahead. 
+
+Speaker 1 (05:03)
+The initiatives so like I made the For sample testing, so that's our understanding samples just, you know, because that was earlier today, and where we are is just defining the 2B design for Fantastic for logistics and also for chemical and sample management, which is that more of the inventory side right, so initially it was just chemicals, and then we were, though at risk of like developing 2 parallel tracking systems for samples and chemicals, and that's essentially where we are today. As you mentioned, we've got Midas, that is Choice application and the Clinton site and some of free tech It's used, I think, in pockets. 
+
+Speaker 1 (06:00)
+To see maybe a little bit 
+
+Speaker 2 (06:02)
+As well, I heard it said S Tc too. 
+
+Speaker 1 (06:04)
+So it's in because of the move. So you've got yeah, multiple tools being used in the site, and even here now that it's a consequence of knowledge and capabilities moving from vtech to campus, and also from Clinton, there's like the nmr group is now using both Midas and advantage from So and then and then also cispro for inventory, so it's a little bit of it's a messy situation. And you know where I think they're originally with Aurora, the stakeholder, the meeting was actually was pulled forward to end of this year, you know, to really explain. 
+
+Speaker 1 (06:48)
+That's because it is a it was a choice. In the beginning to say, let's do a lived in place. But I think now It kind of hit the ground like all of those Main points are becoming very evident and it's causing a lot of like spinning of reels, you know, before we can just like take off and get started short, so our my group, so outside of Aurora I lead the analytical testing team here at Halo, so we're focused on standardized test methods, so as tm, and then also any internal methods that we've developed, which is distinct from specialized testing, which also does analytical, you know, all of the juices are in that group and then in research operations, we have like all of the thermal equipment that's used for materials and It's done for catalysts, so we've got research in, you know, kind of that space, but then we have standardized testing. 
+
+Speaker 1 (07:54)
+We have specialized testing all with analytical cap. So for Aurora, all of that is in scope of sample testing, we want to make sure that you know, even the Where it's a prescriptive, if you're following an astm method that that's not what we're talking about, we're really being blah in discussing you. Judy GC you know, facing, even down to like, it's a visual test that someone's We're at when you have an alibian image. 
+
+Speaker 1 (08:27)
+So data complexity is not A Barrier, I guess or a border in what's in scope or out of scope, it's all Different, you know, kind of differentiate between those is how much of that raw data is exposed. But Prioritizing the traceability of it, we should be able to have, you know, a limb system that shows the result, but then is connected through our architecture, to the raw data files, everything together. So I saw this meeting when, like, just the last couple of days this non metallic lab automation initiative came up for I guess it's under carbon material venture. 
+
+Speaker 1 (09:16)
+It's ground fight or something like that, so I have no idea where that work is getting done today. It sounded like it was like their team is interested in pulling from multiple different data sources, you know, from like a pilot plant, which is not glow. You know, that's This is this. 
+
+Speaker 1 (09:37)
+Also, some glow drive. And you know, I think we were asked I didn't yell at and I don't know if you were on like that email thread, but it came from Austin. The owner and he was like somebody who take a look at this. 
+
+Speaker 1 (09:53)
+So Brought it back into Myself and the global process of Pfizer, like had basically tested it against like our tube design. There's nothing about, you know, the process of Bintu, assign a sample ID, you know, submit it for a test which is in some, you know, the actual image itself. On the test, collect the data, report, the data out all with status and timestamps along the way and notification to request us. 
+
+Speaker 1 (10:28)
+So that piece from a process, I don't see any blockers in what was like proposed by the scober worker, you know, any of the stuff that they've defined the piece. That I can't comment on is I think part of their scope of work involved. Like data integration and also bring all the historical data into the system. 
+
+Speaker 1 (10:54)
+And that's like also within a roscope, but not microscope, so like Dimitri. 
+
+Speaker 2 (11:02)
+Slavic, last night or something. 
+
+Speaker 1 (11:05)
+Yeah, yeah, definitely what yeah, he's. He's, you know, from the data side like I like I divert to to meet you, because he's the one that's doing all of the model. Architecture in basically, you know, kind of setting it up, you know, in the background. 
+
+Speaker 1 (11:22)
+So yeah, it's, but it will unlock data that we've never been able to really like structure in the past. And you know, we don't want to lose like insights of you know, even just the communications between the analysts. And the test requestor I mean, all of that's a completely unstructured. 
+
+Speaker 1 (11:40)
+It's happening by phone calls and visits and stuff, and you know, there's context to that. So part of Aurora is Allows that communication and also with third parties too. So I noticed that like those I guess they're coming from those. 
+
+Speaker 1 (11:59)
+There's like 20 vendors that was sending those films for testing for the non metallic club. 
+
+Speaker 2 (12:07)
+Okay, so let me let me take a step back because everything is just, you know, I'm still drinking from the fire hose. So there's a couple of things, so my understanding is I'm chasing down like I would say three things today. One of them is related to proxima. 
+
+Speaker 2 (12:26)
+So let's forget about that for now. The other one is related to carbon The materials venture so there's a whole set of things that they're interested in from a data perspective, and then the other one is from the non metallics lab, my understanding is that the non metallics lab, they do do so, so that's a little bit decoupled from the carbon material. Venture, I think I think they are separate. 
+
+Speaker 2 (12:53)
+I don't think there's any overlap there, at least as far as I've discovered in my various conversations so far, so let me explain my current understanding of both of those so carbon materials venture. Right? They have an existing pilot plant in laboratory that were recently acquired. 
+
+Speaker 2 (13:13)
+They're generating data. That business line has a plan to create a new processing plant in Kentucky. They're interested in getting that up and running, they're interested in doing testing at various locations, they're interested in third party data. 
+
+Speaker 2 (13:32)
+And they want all of that to be adjustable and visualizable in kind of a central location, probably not how it's the current thing. So there's that one, and then the other one is this Non metallics related testing, which my understanding is that It would, this whole thing was initiated by an engineer in the materials integrity group. And so what they do is basically they certify. 
+
+Speaker 2 (14:04)
+Alloys and metallic materials for usage in different pipeline applications, so like this one is good for the Atlantic ocean between whatever temperature range. This one is good for carrying CO2 and the Gulf coast. This one, you know, they certify those materials for specific pipeline applications. 
+
+Speaker 2 (14:26)
+Materials, integrity group, and they do have some sort of like coding on those Metals, which is why it's called non metallics, because they're really like interested in the barrier between the environment and the metal. So that's why it's not metallic, but They have actually Initiated a statement of work. Contract a third party HCL, I think, is what it's called for developing this portal that will enable them, these material, integrity, engineers, to more readily access their data, because they have historically, they've had trouble like during transition periods and finding the data and onboarding onboarding, and so I actually visited Friendswood. 
+
+Speaker 2 (15:20)
+Yesterday to kind of talk to them about what's going on, too, and it seems like Friendswood friendswood is one of the sites that doesn't have any limb solution, so okay, makes sense, why they're, you know, relying on emails and Excel spreadsheets, and everything, and that's what you do. Right, but this materials, integrity engineer had the idea of inventing winds, basically, which is it to me? It seems like a limbs. 
+
+Speaker 2 (15:49)
+Talking with everybody, I haven't seen any unique capabilities so far that go beyond the boundary of like, what a standard limbs does. So they actually, in that engineering group, have Secured the funding for this pl, and everything like it's not coming from glo, it's coming from them and so I was talking with Austin about this, and his 
+
+Speaker 1 (16:23)
+So far like down that pepper. So we're kind of now. I'm like I won't vote for it in like what feels like such a bubble. 
+
+Speaker 1 (16:34)
+When there are multiple different It's already up there. 
+
+Speaker 2 (16:40)
+Good question, I think. 
+
+Speaker 1 (16:42)
+Because I ask kind of four my moral perspective, but also from like a lab operations. 
+
+Speaker 2 (16:49)
+I mean, I it's a great question, I don't, I don't know how they went that far. I do understand what ultimately like. Caused it to kind of intervene. 
+
+Speaker 2 (17:04)
+And this was escalated to them. Is that the HCL contractors actually needed like some access, right, and so that's when they started getting involved. I don't know it seemed like I talked with Them over there a little bit, it seemed, I'll be honest it seemed like they had a pot of money, and they very quickly were trying to find how to spend the money. 
+
+Speaker 2 (17:33)
+This was something that has been a historical pain point for them and so they moved very quickly, which is, you know, it's good. Like that, they were able to move quickly, but it's It's, I feel like our organization. Should, hopefully, like, improve the visibility of what the digital landscape looks like, and hopefully facilitate that intervention in the future. 
+
+Speaker 2 (17:57)
+But we're just standing up. So it's almost like it's a consequence of 
+
+Speaker 1 (18:03)
+And it's even more of a like a checkbox of why we need, like the We have that we're just, but we're, we're just not there yet, you know, and that's what we all were like, we all know there was a problem. And here's, you know, a team of people that are like, we're trying to find a solution for it, but they just didn't know that like the other side there was other pieces that are you. 
+
+Speaker 2 (18:27)
+Exactly, but I think from Austin's perspective. It sounds like you're part of a Warren too, so it sounds like there is a vision to get there. But we're still like, we're not there yet, and so I see it as, like a matter like, from my perspective, we should constrain the entropy a little bit like, at least don't let things continue to grow in the interim. 
+
+Speaker 2 (18:54)
+Like, let's try to find an existing solution, and I think, Austin seems fairly well aligned with that too. How they got the I don't know, but it's also really kind of an urgent thing because they have this po and they can spend some of the money this year and they want to move, they want to either spend the money or they want to, they're going to have to cancel the pl. Right? 
+
+Speaker 2 (19:22)
+And they need to know pretty quickly like what What they should be doing right 
+
+Speaker 1 (19:29)
+Where are they actually doing like the testing side? Is that a friend's way? Okay, so friends with this is whipping glow. 
+
+Speaker 1 (19:37)
+Okay, so whatever the outcome is that deliverables of roar is, and these are the applications we're going to use. I mean, it will impact if they directionally, go down this Branch, you know, in creating their own share point, based way of capturing the data and everything, and we're going to stand up the end-to-end, you know, here's our intake process. Here's the communication. 
+
+Speaker 1 (20:00)
+I mean it literally is almost the exact same steps as what we will have in Aurora. So, they will need to change that, I guess if they pursue that as an option, I guess, as long as they're aware of that. We've part of a roar was taking in the, you know, all of the different pain points from within the lab, and then also from the tester so early requestors, so we've kept them in line too, so I'm glad to like, you know, and actually there's also opportunity for them. 
+
+Speaker 1 (20:37)
+As like, we're going to be testing it with different stakeholders, you know, people that have not been involved in a bar at all. So I mean, maybe there's someone that you know from their side that could look at art to be processed, and you know, make sure that it Because they've already already got a lot of passion for 
+
+Speaker 2 (20:55)
+Yeah, it's good. 
+
+Speaker 1 (20:57)
+I would hope. Would that change better abuse of it? So I mean, I I'm going to. 
+
+Speaker 1 (21:02)
+I'm just concerned with like going forward and go Pursuing this only for a month. I'm so concerned, you turn the gate and interact to it. 
+
+Speaker 2 (21:16)
+Yeah, I mean, I think If they, if they go this route and pursue it, I think I think Austin's concern was. And I have My concern is also like, and I told them this yesterday when I was meeting with them. You will certainly have to transition, like, there will certainly be a transition from whatever solution you devise to whatever the solution is in the future. 
+
+Speaker 2 (21:44)
+If you go this route and that will require some rework and and is that is that does that really make sense? So that is one of my concerns, too I think, one of Austin's, primary concerns is like, how is this supported, like, okay, so they create this share point portal. What then like, who is supporting the access? 
+
+Speaker 2 (22:09)
+And like, who's, who is doing this? What is the plan Beyond when they complete, like to, whatever whatever that state is, so it's like, and that' Yeah, so those are kind of the 22 things, my perspective is also is this really the right solution like A share point based repository. I mean, I get to watch the shirt. 
+
+Speaker 2 (22:40)
+I get that they need structure, but Is it gonna like It's the idea if the rationale was to make a transition in the future easier. Does this really do that if it's going away anyway? I mean what And is the data actually going to be accessible? 
+
+Speaker 2 (23:01)
+I would imagine? And I would hope that With Aurora, if there is some future solution for lens, I would hope that at least for the major ones that we're using today might as lab, manage et. Cetera, there's some sort of like transformation process, right? 
+
+Speaker 1 (23:20)
+Yeah, how are we gonna migrate the data that's in there in this bucket into I don't 
+
+Speaker 2 (23:26)
+Migrate, or at least like connect it somehow, so because migration is a big deal, but like some sort of like some sort of connection. 
+
+Speaker 1 (23:37)
+She would be able to talk about that because he had showed like us, the, you know, kind of like the legacy like how what art approaches have looked like in the past. And I think Matt bug was, you know, kind of talked about a little bit too. We want to just send everything. 
+
+Speaker 1 (23:56)
+Get in there, and it's going to be great. You know, we're going to do it with it. Things from it, but you know, so when you talked about kind of bringing over the historical data, it would be like with intention, so maybe there's value in like this hco, in taking all of that historical data and putting it in a nicer format than the emails and Excel books and stuff like that. 
+
+Speaker 1 (24:21)
+So I mean that part I don't think would be regretted because if we did really mean if there was a need to have it in the future, we would have to do that anyway. Yeah, so that's why I think like parts of their request still make sense. 
+
+Speaker 2 (24:39)
+Their request makes a lot of sense to me. It's the problem that I have with it, is the timing Right? Because they have basically earmarked half of it for this year. 
+
+Speaker 2 (24:51)
+There's now much time left in this year. Folks are not going to be here this year. And so what you're talking about making the historical data kind of more structured, if if they could actually do that, then that would make sense, it's just that I've been through that process, and I know that's not actually realistic without having subject. 
+
+Speaker 2 (25:12)
+Matter expertise. Who's going to facilitate that? So that's what I was talking about with this engineer yesterday. 
+
+Speaker 2 (25:20)
+And then the folks in the lab is like who was actually going to handle them and explain to them like what they need to do in the next Like, how was this practically going to happen, like? It's the timeline that doesn't make sense to me. And so the goal, the goals, the vision I completely understand them. 
+
+Speaker 2 (25:43)
+All, I just don't know about the specific timeline they're looking at, it seems like it's being driven by like Funding availability, and that's is that the real is that really the right driver for something like this? 
+
+Speaker 1 (26:01)
+So what do they want us to do? Like it sounds like kind of from our side, like I mean, I can reply back and just say that, you know, looking at the sample testing workflow, like, because they have a they're like, design specifications or something like that. There's like a file and like that is like a pretty much mirror I can draw parallels to the weird For a process, so, you know, with the caveat, if you progress this, because the work is going to be done in global It's, you know, it's going to be Definitely updated in the future, but I mean, is that all that they're looking for like, we're not giving them a green light to go forward with it or not, or what is Aust? 
+
+Speaker 2 (26:44)
+I think that's what that's what we want. We do want, we do want to be able to provide them some guidance. So the options, as I see them, are Go for it. 
+
+Speaker 2 (26:57)
+Do all of this? And Somehow, we will have to face the consequences. And that is the thing that Austin has a problem with is like, how are we going to support this like who is supporting this? 
+
+Speaker 1 (27:10)
+I started doing nothing scenario, let them go off and like 
+
+Speaker 2 (27:14)
+And but it does impact glol, because we're going to have to like, we have to change our workflows, to interface with this portal, and then I just have I've seen it happen, where we're gonna be holding it in the end, holding the bag for this. Let's just be inevitability, right? They will have. 
+
+Speaker 2 (27:32)
+She will have moved on. It's how it's going to happen. We automatically become the stewards of this tool that we didn't ask for what do you think? 
+
+Speaker 1 (27:40)
+It's about okay, the news, one of the limbs that we have like a lab vantage or minus solution, because Midas had can support images. It's got the sample ID pieces we could Hopefully not a huge lift get that added in there. And I don't It also depends on how they charge, right? 
+
+Speaker 1 (28:01)
+Because the advantage Vs my disputes, genes versus I forget, what was just 
+
+Speaker 2 (28:09)
+Yeah, yeah, that's 
+
+Speaker 1 (28:11)
+There could be maybe once a little bit better than 
+
+Speaker 2 (28:14)
+So I think the good news is that I think this new organization quality is new organization of which I am a part is also tasked with kind of helping streamline that process that's not. That's not me, I'm more of the digital side, but I think we could figure something out, you know. With lab Ange, or might it like there has to be a solution to that anyway, regardless of when's, right? 
+
+Speaker 2 (28:39)
+That's a that's a bigger question. But your spot on that's, that was my thinking too, like, can we? 
+
+Speaker 1 (28:54)
+Well, let's go wrong, okay. 
+
+Speaker 2 (28:56)
+Wraps them for propay, exactly, so that's the other the third one, but that's fine for some, you know, yeah, so I met with them. I kind of did a little demo like, here's what lightus looks like. Here's a lot of damage. 
+
+Speaker 2 (29:09)
+Looks like do you think that this would be your needs from the shanpas perspective, right? On the thesis of it, yes, the lab itself seemed I would say I felt quite a bit of resistance from The lab people themselves. That was kind of unexpected. 
+
+Speaker 1 (29:33)
+So in, I guess a small check over for Midas, is that so I also wear the ones for 2 hat, which is that chemical management. So basically they're Look how the wild west, but they've been managing a lot of their chemicals through acceler, workbooks and But it's a bit at risk for if you lose track of that it's or gets corrupted, now we've lost our inventory at even the smallest amount of kind of digital like way, but yeah, so now all I made the decision and Daring onboard to preserve vns have been sad. 
+
+Speaker 1 (30:16)
+Also for our orange system. So every quarter we go and look and say, is this container where it says it should be has been like in And it's an expectation of wins and of some of our hazard communications. So Friends would specifically because of the type of facility they are and Storage, you know, they have a lot more planables and bustles that they like that we need to have good tracking of chemicals so between now and the end of the year all chemicals and samples too, to some extent at their site are getting moved into Midas so that we have accurate inventory and tracking so their laboratory staff will also be familiar with mitas, because they've got to be using it to managed, yeah. 
+
+Speaker 2 (31:07)
+Inventory, and that's that's what I have. They're not those when I heard 
+
+Speaker 1 (31:12)
+It's I can't, we can't, we just can't let it keep going, because it's like we next week. We have the firearm marshals coming on-site and he'll be walking around looking at our flammable customs. And like, are we Are we above or below? 
+
+Speaker 1 (31:29)
+Are the international fire code ventilating code for Maxwell, quietness, so that we need The same issue here at the They've tried to inventory, you know, chemicals in lab where it doesn't work. It's had a lot of bugs, but then they've made a decision that samples don't need to be inventoried, so they've sat inflammable cabinet, like crude, you know, crude cuts for stuff from the field. There might be a mix of they might not, they might be in problem or but probably not. 
+
+Speaker 1 (32:08)
+So we don't have an actor advantage. 
+
+Speaker 2 (32:11)
+So yeah, that my recommendation was if people are starting to learn minus anyway. But then I heard Midas is more likely to go away than La vintage, so 
+
+Speaker 1 (32:25)
+And then recycled, like rig? The tea leaves, I just don't know, like 
+
+Speaker 2 (32:29)
+But but the point is, either of them seem like they probably could work based on what I've seen let me put it this way, I can't definitively say they do, but I have been testing it the past day and like I can't find any reason, I've really been trying to stress testing I can't find any reason. 
+
+Speaker 1 (32:52)
+All samples that we tested right now I think like you're Films are a piece of alloy art. You know, like there's there's a whole material corrosion team that was a heritage CSR in Clinton site. I mean, they used maras all the time, and you know, it's just I I don't find the uniqueness of their process that would steer it in a parallel like 
+
+Speaker 2 (33:23)
+So by recommendation would actually be maybe stop stop this. Stop the entropy from growing and let's. It may not happen on the timeline that they were thinking, because I think they wanted to be done by March. 
+
+Speaker 2 (33:41)
+I don't know if that's realistic, getting a whole new side up and running for limbs by March that that seems like probably unlikely But again, what is the right solution? And does this make sense? Does it really make sense to add To add another star to the constellation. 
+
+Speaker 2 (34:00)
+Basically, so my thinking is maybe stop this po, and let's work to pilot the non metallics lab at the Friendswood site as elin's friendly site. And I think that could be a useful exercise for Aurora, maybe maybe that could be like a test case. I don't know, but at least like maybe try to use one of the existing language systems. 
+
+Speaker 2 (34:26)
+I don't know which one, but that's kind of my thinking. 
+
+Speaker 1 (34:30)
+No, but that doesn't, though they had like, what about the other pieces of that? So W because the, you know that aspect, we can resolve, but the historical datapiece, the connection to pilot plan, the connect 
+
+Speaker 2 (34:48)
+That part is cmv. So I think that's the I didn't see. I think that might be a different one. 
+
+Speaker 1 (34:53)
+I swear those I was like inflated, like, because I saw, like some of the some of the documents said, non metallic automated lab. But then there was like another thing that talked about the advanced graphite, it ablement or something, and so I was like, is it 
+
+Speaker 2 (35:14)
+Let's see I know, I know all of these things are floating around and they all seem to be like coupled together because they're like. Questions for for me, basically in my group, but like, I think they are different like, I think the sow let me, let me pull it up and make sure and I understand if you have to go, yeah, I think I do I gotta make him about one of something good gals, but my thinking they need to know, like basically, / 2morrow right? Like what do we do with this plan? 
+
+Speaker 2 (35:50)
+We cancel it. Do we proceed? Do we modify it? 
+
+Speaker 2 (35:53)
+I would suggest it possible modifying it to bring historic data. And that was my suggestion. It's just Bring it to what, like, there's nothing to bring it to, like, there's nothing to migrate it to 
+
+Speaker 1 (36:08)
+Research data foundation like and stuff like I don't know what that looks like today. I mean is that like you could It's not like we have tables already set up. We like, can't structure it. 
+
+Speaker 1 (36:18)
+This way, we'll be able to just seamlessly print it like it's not, we're just not there yet. So I don't know, but that's where it made me, maybe if it could catch Dimitri and have him work at it, like I thought that Thiago was Like he wouldn't have like picked up, or maybe he's he might be the application, please. 
+
+Speaker 2 (36:41)
+Do you want to try to meet with? I'll try to do some more digging, and then would it be okay, maybe just I'll try to find something with you and me in Austin, for later today and then we can like, because I think they need, they just need a recommendation quick. 
+
+Speaker 1 (36:56)
+Because that sounds by end of the day, I can draft up an email and respond to the email thread about just the sample testing piece. Yeah, so I can have that done so, at least it closes like the email chain and stuff. But There are a lot of other just from looking at it. 
+
+Speaker 1 (37:16)
+Like it's stuff outside of what my process, you know, track looks like and it goes into the digital track. So 
+
+Speaker 2 (37:28)
+Okay, 3 cross down. 
+
+Speaker 1 (37:36)
+Anytime you have any questions come down here and oh, but actually well, so tomorrow is my last day before the holidays well so I will, but I'll be kind of checking my email and stuff like that throughout the year until the end of the year. 
+
+Speaker 2 (37:53)
+Okay, and I'm sure extra, we'll have interfaces like I can't wait to see the lab like I 
+
+Speaker 1 (38:00)
+We can absolutely give you, so have you seen the current lab yet? 
+
+Speaker 3 (38:31)
+For 640, but you're looking at the Yeah, yeah, yeah, okay, we have this one, this one okay, cool. Federal meeting. 
+
+Speaker 1 (38:44)
+So we 
+
+Speaker 4 (38:46)
+The test temperature 
+
+Speaker 3 (38:47)
+Okay, that's number three. 
+
+Speaker 1 (38:50)
+In resentile. 
+
+Speaker 3 (38:52)
+Let me tell you test temperature this temperature. So this is this is the input, and then what you have What else Catholic? Okay, catalyst is a good one to have, actually, because here it's it's not so To me as a thing, it's fair. 
+
+Speaker 3 (39:14)
+And what else? 
+
+Speaker 4 (39:16)
+Resent type. 
+
+Speaker 3 (39:22)
+There is no thing just for that joints. Ah, maybe it was in type like the grade or whatever. But I mean, this is the reason you have the material Okay. 
+
+Speaker 3 (39:36)
+Well, the resin type. I think this is material name. So Okay, so those are the inputs. 
+
+Speaker 3 (39:50)
+And what do you have in output? 
+
+Speaker 4 (39:53)
+Okay, but so to this, then let's finish this portion. So to this, you wanna add spindle and speed? 
+
+Speaker 3 (40:04)
+No, there's no scandal. 
+
+Speaker 4 (40:08)
+Where's the cup extreme? 
+
+Speaker 3 (40:13)
+The variables there's just one, which is temperature. Okay, perfect, so the 
+
+Speaker 4 (40:22)
+One, as 
+
+Speaker 1 (40:23)
+Yeah 
+
+Speaker 3 (40:24)
+I mean, we will have to change, I mean, the best would be to change the name and maybe we should use. So wait a second, I'm gonna write htx, and I'm gonna write final, and maybe we put Oil About temperature? Right, at least it's clear. 
+
+Speaker 3 (40:49)
+No For everybody, I'm going to ask the other ones to change. 
+
+Speaker 4 (41:02)
+And on the final For the other 
+
+Speaker 3 (41:08)
+You know, I think this is Do a catalyst, I would put Get released. Great or something like these? So we know great name or something like this like C25, and Well. 
+
+Speaker 3 (41:32)
+You see, this is where And raise in type, I would do the same in mind. I would raise in great name. A residen name or something like this because sometimes it's not this one. 
+
+Speaker 3 (41:50)
+It's not a great right? For example, wow W. It's an experimental 21 0 2. 
+
+Speaker 3 (41:57)
+But it's experimental. Well, but then we can put catley's name. And I'll ask, I'll ask if we can do that. 
+
+Speaker 3 (42:13)
+So those are the ones. Okay, and then what else you have? What are the outputs, the parameter nest? 
+
+Speaker 4 (42:31)
+So then We're going to have to, you're gonna go back and I didn't find out What the agreement is so I can't start working on this until you talk to them. 
+
+Speaker 3 (42:53)
+You want to do that? I mean, at least we know there's a correspondence, right? So at least even if it's not the same, we know that we can make it fit. 
+
+Speaker 3 (43:05)
+The only thing is, okay, there is another catalyst, okay. Okay. 
+
+Speaker 4 (43:13)
+So the outputs, the parameters they have is onset. 
+
+Speaker 3 (43:19)
+On set what? 
+
+Speaker 4 (43:21)
+It just offset. 
+
+Speaker 3 (43:23)
+What is the unit? Is that you know? So the onset Is on set time? 
+
+Speaker 3 (43:37)
+I need to mean it also, and I think it should be on some time. And then with what else? 
+
+Speaker 4 (43:46)
+The exoter ter 
+
+Speaker 3 (43:47)
+Okay, so peak exotherm he's peak temperature so they have peak exotherm. And Here is peak temperature Okay. Just despite both of them are good. 
+
+Speaker 3 (44:10)
+And then 
+
+Speaker 4 (44:13)
+Once it average. 
+
+Speaker 3 (44:16)
+And it's in what minute or degrees minute 
+
+Speaker 4 (44:25)
+It's on set, and then the the type is average. No, it doesn't say average. It just says onset, but the type is average. 
+
+Speaker 3 (44:34)
+Due to calculated field Yes Oh, because they use yeah, but this one is it's not really fair because they use 2. There's 2 replicates, and I don't know if in simple matter. Maybe directly provide the onset average. 
+
+Speaker 3 (44:59)
+When you have more than one replicate. Okay, and what else that's it? 
+
+Speaker 4 (45:08)
+Yeah, that's it, because the big pixel term is also the average. 
+
+Speaker 3 (45:15)
+Yeah, this is 
+
+Speaker 4 (45:17)
+So they have 2 replicates for each and 
