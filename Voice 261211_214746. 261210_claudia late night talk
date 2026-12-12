@@ -1,0 +1,662 @@
+Speaker 1 (00:08)
+Hey, Spencer. 
+
+Speaker 2 (00:09)
+Hey Claud. 
+
+Speaker 1 (00:10)
+How are you? 
+
+Speaker 2 (00:11)
+Doing well, how are 
+
+Speaker 1 (00:12)
+Good good. You know, I'm surprisingly well, after my 3 AM call, I didn't think I was going to the. I was like all years. 
+
+Speaker 1 (00:18)
+Do you sleep by this time? But I'm not a good 
+
+Speaker 2 (00:20)
+Oh, my gosh, well, hopefully you were able to sleep at Le. 
+
+Speaker 1 (00:23)
+A few hours you want Washington, I'm the type of person that like, once I'm app, it's hard to like, go back to bed, you know, that that was that's probably the challenge. But it's okay, once in a while, it's okay, right. I mean, as long as it doesn't happen all the time? 
+
+Speaker 1 (00:37)
+It doesn't I mean so I can't compare But anyway, that's why I work from home today. 
+
+Speaker 2 (00:41)
+Right? Yeah, so just so what happened was I have really just been trying to talk with everybody and try to understand what their workflow is understand so I think I mentioned to you yesterday I went to the Friendswood site, which was the first time I ever I was there kind of with the Perth, the engineer who kind of initiated everything, and we were talking with the lab personnel. Did a little demo of Midas, we kind of talked through through that. 
+
+Speaker 2 (01:09)
+Very, I mean, it was very, I would say we really, I stress tested to see if they had any issue, like, if there were any obvious. It depths with what Midas could do, and we could not identify any, and then we also, you know, do the same thing, justenia did a demo of lab damage this morning, same story, I was not surprised by that, because if you didn't find a problem with Midas, I mean, live image has more capabilities than Midas, so I would doubt you would find a problem with lab image, there was some I would say, resistance from the lab itself, like the lab supervisor and a site supervisor they seemed like they were honestly they wanted to please, the engineer that's what the feeling was that I got is that they wanted to say yes to the engineer's idea for this portal for because they wanted to maintain that positive relationship, there were no like practical reasons. 
+
+Speaker 2 (01:57)
+Why So anyway, today I talked with Austin again as you suggested and just kind of got his perspective, shared the information with him, and he was pretty strong, strongly, opinionated against pursuing that sow, mostly from A Like a perspective of like longer term support as well as the perspective of 
+
+Speaker 1 (02:23)
+Yes, I think I think you know, once you found out there are really no functionality gaps, then it's, you know, it doesn't make any sense right to invest in something separate. I guess, you know, Spencer, one of the things that I'm trying to do right, and I think you can. You can probably appreciate my, my, I guess perspective on this is, you know, when I read the email trail that was forwarded by Anita. 
+
+Speaker 1 (02:42)
+It sounds like the Aurora project got involved. Then you know, they got Natalie involved and Natalie talked to the Site Manager. I don't know who that person is and you know, and they found a passport and they decided on my descent share point and all is taken care of and all was well and just fiat, right, and when I'm trying, it doesn't appear right from the email trail that you were involved or that 
+
+Speaker 2 (03:04)
+No, I definitely push this like I met with the supervisor of Friendswood yesterday I talked with her, we talked about it, I shared with her, my perspective at the findings I mean she was literally there and then 
+
+Speaker 1 (03:13)
+And that 
+
+Speaker 2 (03:14)
+Natalie today, as well. 
+
+Speaker 1 (03:15)
+Okay, and that's not not only that's gone, right? 
+
+Speaker 2 (03:18)
+Yes, I met with Don yesterday, I got I met with Natalie today, and then had an alignment meeting with Natalie as well as Austin. And I think probably what happened here is that Austin had, you know, and maybe this was, yes, so you can see it in the email chain Tuesday, he had emailed Natalie. And had received any kind of response, and so that's I was kind of trying to push this like they really need to know, are they doing this or not like now? 
+
+Speaker 2 (03:44)
+And I think I think she I mean she seemed like she had the imperative, I guess I would say to respond to that email and formalize, the recommendation from a project Aurora perspective, I mean, I shared my perspective, which was aligned with that. Yeah, that's that's kind of what happened. I don't know what the I think this is. 
+
+Speaker 2 (04:05)
+A good example like I don't know what the right way of cascading information looks like I did kind of ask them, like, do you guys think this needs to be escalated to the interim? Governance council, right and then Austin austin was pretty definitive, as I know, we really don't need to do that, we can give an update at next week's meeting. This was the consensus decision. 
+
+Speaker 2 (04:29)
+There's probably going to be more exploration later on. But that's kind of the end result 
+
+Speaker 1 (04:36)
+Yeah, I guess how did your point come into the into the picture? I guess is that I'm curious about? 
+
+Speaker 2 (04:41)
+I did not recommend that, so this was Natalie's. Thing I guess she said that there was already and this was news to me as well. There's what is it called? 
+
+Speaker 2 (04:51)
+I still have it up. There is a share point called materials, failure analysis lab. Apparently, this is a let me share the screen. 
+
+Speaker 2 (04:59)
+Apparently, this is an existing share point capability that This lab already does, and so Natalie's perspective was if they really want to go with sharepoint, then there's already an example, there's already a whole group from project Aurora that is designed, and I don't know anything about this, but apparently there's in this email. There's this It's a cold. There's this share point group that they're tasked with doing kind of interim activities until project award makes some sort of recommendation. 
+
+Speaker 2 (05:32)
+My perspective is, I think we should be pursuing either lab, manage or Midas? I don't know which one I think again that would. I would like some guidance on which one Which one is more likely to be supported, long-term? 
+
+Speaker 2 (05:43)
+Which is a kind of roar? I think that's an Aurora question. But yeah, I don't know. 
+
+Speaker 2 (05:49)
+I don't know exactly why this came from this was from Natalie 
+
+Speaker 1 (05:53)
+Yeah, okay. So it sounds like there is some. So that's exactly what I was trying to figure out. 
+
+Speaker 1 (05:56)
+So to me, the way I see it is, yeah, you absolutely did some legwork and showed them, you know, if you will, the power of our current tools right in our ecosystem. And all that sort of thing. The but at the end of the day, it sounds like what they decided to do is not to go with that and go be sure point, right? 
+
+Speaker 1 (06:12)
+Because I think the middle functionality that she's mentioning is the midysfunctionality that you told me they were already using. Right like, you know, I went Natalie's mentioning right that you know, not a nice smoke today and the team now has a path forward share point via go to bsd and minus, so I'm assuming the minus pieces the piece that you know, shared with me before, right that they were already using. And that the code of vst is the share point, right? 
+
+Speaker 1 (06:32)
+And by the way, I do know what they mean by all that. So there's just a group of admins, right, it's an Admin group they have like A A technical global group that does some share point in some analytics, right? And then they have some knowledge on how to develop, you know, stuff, and share point I don't know if they use a if it's just based sharepoint or if they use some additional bells and whistles on sharepoint. 
+
+Speaker 1 (06:50)
+So apparently that something you showed me what I was already existing, right? And so I guess now we should tell them, oh, it's already existing. You can use that, right? 
+
+Speaker 1 (06:56)
+And in that way, we don't have to put you into I guess additional things into Midas, and/or wet mantage right as an interim solution until we choose a tool. Right, but where I'm going with all of this, right, Spencer is duplicate efforts, right, you were optimistic, you know, friends were talking to them and trying to figure this out. In the meantime, you know, we have Natalie suggesting things to them and telling them you should go this other way, and so to me, those are duplicate efforts, right? 
+
+Speaker 1 (07:22)
+And so my thought process is there's a bit of a gap, and it's still good, you know. Because we're living in large right now, right? But you know, this is all kind of a part of a couple of gaps that I've seen right so is that kind of look at all. 
+
+Speaker 1 (07:32)
+This. I think the gap starts with it. I'll be honest with you, this is why our relationship with them so important so Daniella, so apparently something was sent by Thiago on November the 25th. 
+
+Speaker 1 (07:41)
+You weren't in the picture yet, by the way, on November the 25th, which is fine. So he had sent something over to, you know, the Aurora project right asking them about this request, and on the fourth December, the fourth is when Austin involved us right. And you know, on on, you know, December, the seventh Daniella from the aura project answered yeah, I go back right. 
+
+Speaker 1 (08:03)
+And she also copied Natalie at that point I think, you know, one of the things that could happen helpful, right, because she answered diago back, they would have been really nice if Thiago would have. Answered and said, hey, you know, we've gotten our new, you know, digital business leave for limbs involved in trying to find a solution, you know, so, you know, he's on it right so that Natalie wouldn't have picked this up and decided to do her own big. And all of that right is just the things, you know, we're going to live and learn right. 
+
+Speaker 1 (08:27)
+Spencer, I just, I just want to kind of you know, want to make sure that this doesn't. Continue, right? Because there could be others, and the same thing's going to happen. 
+
+Speaker 1 (08:34)
+You don't have time. 
+
+Speaker 2 (08:35)
+I don't know what you're trying to say, but I think and I tried to explain like our organization and my role. 
+
+Speaker 1 (08:40)
+There's nothing that you did wrong. Spencer, I'm just trying to understand state of affairs. You did everything right. 
+
+Speaker 1 (08:44)
+There's nothing you could have done to prevent this. I think it's just growing pains, right? 
+
+Speaker 2 (08:47)
+Yeah, I think I think she just doesn't know, and I think I think that what is maybe missing is like clarity. She had no idea right at her day, so I think I think clarity of like decision-making and 
+
+Speaker 1 (09:03)
+Yeah, exactly like Mike, who's scope is what right, and I think this is this is where, you know, I kind of want to come back to the importance of to me, right? There's a couple of ways to prevent this to think you and I talked about this, right, you know, but I wanted to kind. Of understand the state of affairs, so that I also like know what happened, right? 
+
+Speaker 1 (09:18)
+I don't want to make assumptions, Spencer, when I shouldn't be making assumptions, that's why we thought it would be good to talk to you right, to understand physician affairs, so I think it's two things that are missing right, and number one is we do need our Partners in it to also help promote us if you will. If they are aware, and they've made us aware you my whoever right? You know, Venki, you know, do let you know others that reply to no trails afterwards. 
+
+Speaker 1 (09:39)
+Know, hey, you know, we've handed it over to the people who are supposed to be leading this such-and-such just to let you know, you know, and copy you on such such a communication, but life happens and people forget right, and that doesn't happen, so the other stopgap approach right is to make sure that you know we start putting together There's right now and they want to move to use, you know, to your point, more power to them, and you know, might that be, you know, easier and less work than setting something up in limbs, probably right. 
+
+Speaker 1 (10:07)
+And that way, you know, they don't need to learn one limbs and then learn another. If we decide not to go with any of the limbs and others, I don't necessarily question the decision that was made, right? I mean, you could probably question it more than me, Spencer, because maybe there's something I don't know, like, for example, oh no kanye, it would be great if this was in lens because blah blah blah, blah blah and share point, we're not going to get that right there could be right, and I don't know, but I would say that that's not really what I'm trying to understand or question or you know or worry about what I was really trying to kind of figure out is what happened, how did it happen? 
+
+Speaker 1 (10:32)
+So that I know what is kind of what we need to do, you know, as we kind of move forward as a team, right, so that, you know you are able to, if you will do your your your job, right censor without like, necessarily other people coming in and trying to also do your job. If you will. 
+
+Speaker 2 (10:49)
+And I think Yes, the marketing campaign you're talking about that makes a lot of sense, but I think there's also kind of and I was alluding to this on Tuesday when we were eating lunch. But there's also some ambiguity from my perspective about interaction with Aurora like, besides, you guys were talking through about. Our partnership with it research. 
+
+Speaker 2 (11:09)
+It makes a lot of sense, but the thing that is missing is that it's kind of a vet diagram, right? And there is Aurora, they do have some purview as well, right? So that is the piece that II mean, like, when I talk with Austin, right? 
+
+Speaker 2 (11:23)
+He specifically mentioned, oh, we really need to talk with Natalie, because, you know, she's the she's, the lab operations workflow, contact on Aurora, or something I forget exactly something like that. And so yeah, just from my I mean, like if this had been not such an urgent thing I would have said, let's let's bring those to the intern council, the governance council on Tuesday and talk about it there and we can talk about it there. But it was very accelerated, right? 
+
+Speaker 2 (11:50)
+And I have a feeling honestly, I actually I really doubt it would. Be timelines, with this kind of crunched with pos in the future. It just seems a little weird to me, but to be honest, it's probably going to happen sometimes. 
+
+Speaker 1 (12:01)
+Yeah, and to be honest with you, the governance council Does have our representative? Exactly. Yeah, I mean, so that's that's where Aurora would come into play, you know, I think, you know, in situations like this right? 
+
+Speaker 1 (12:15)
+I'm going to say right that before you propose a solution, right, you would bring it to the council and so therefore, you know, that would be your interaction with the council, which is why so far, you know, we haven't focused very much on that on that interface, right because you'll have that interface and naturally through the interim governance, right? So I don't, I'm not, I'm not, I guess we work too worried about that for that reason, right? All Mac said, right, I also don't want to, you know, make the team feel like, you know, hey, you know, it means you shouldn't be talking to her, but the only reason that I would be cautious, right? 
+
+Speaker 1 (12:46)
+And I think historically why we've been cautious is because the project has been, you know, given the, if you will mission to complete all of the 2D process flows right? But they within their scope, you know, you know, by the end of the year right, and so therefore they were really busy, right, and that's how come, and as you can see, that's probably why Danielle had not answered. You know, thiagos know that was sent back in. 
+
+Speaker 1 (13:06)
+I don't know late the November, right. So I think that's that's probably part of it. And so to me, right, this is a unique situation, do I think it can happen again sure, it can, if somebody else has a statement of work right. 
+
+Speaker 1 (13:18)
+And it's short order right. And all that sort of thing but to me right, let's see let's say that you even had known right. Hey, you know, I'm gonna go to such-and-such person, because this belongs to one of the 8 processes, right? 
+
+Speaker 1 (13:28)
+And in this case, it's sample management of Aurora, I'm going to go and talk to Natalie right? I think sample management, and so you know, even if that had happened, right? I think there's still a need for what I'm mentioning, right? 
+
+Speaker 1 (13:39)
+And because yes, sure I mean, wait WA', and it'd be nice to know what the future state is going to be and where if Friendswood is going to be part of that future state yes, but really that wasn't the problem, you were trying to solve Spencer, right, the problem you were trying to solve was, okay, you know, auroras coming, we kind of knew that anything Lynn's related was going to be in scope, and let's just call it what it is right now, and so-and-so, you know, therefore you were trying. To look for a term solution for these people, right? 
+
+Speaker 1 (14:02)
+That's really where it was. And to me, they did look for a short-term solution. It's something to do with Aurora, right. 
+
+Speaker 1 (14:07)
+They looked for a short-term solution to these people, you know, and they said, hey, your point's the right short-term solution, which, again, I'm not opposed to, you know, I don't, you know, I don't really know. Maybe it is better. Maybe it's easier, because, you know, at least I don't even learn the limbs like I said earlier, right, but to me, that's really where the problem was, right. 
+
+Speaker 1 (14:18)
+This is like, okay, so they didn't know that, you know, it's not madly small, but she didn't. Know that you don't, you know, that's your that we want you to start taking on that responsibility. But it's a learning that hey, there's something we need to do here to avoid these sorts of situations in the future, that's all that's the way I look at. 
+
+Speaker 1 (14:32)
+It anyway, yeah. No, I don't think anybody did anything wrong. You didn't do anything wrong, they didn't do anything wrong, I was trying to understand how were you involved. 
+
+Speaker 1 (14:40)
+And now that I understand yeah, you were working in it. And it was kind of a parallel effort, you know, I mean, that's also kind of a learning rate of like, okay, so maybe what happens in these situations is, you know, that, and that can even be something short-term like we come up with right then this is where I want you all to take leadership, right. There's short-term stuff that we can do, and long-term stuff, let's just say, well, we're not going to have our communication plan all the way now, but who might be the players that get involved continuously, well the players that are going to get involved continuously, are Austin Thiago, and maybe you know the Aurora project right. 
+
+Speaker 1 (15:09)
+And maybe we go through Daniella, because she's like she's a nice lady I worked with Danielle before I think I have a good relationship with her. And then we say, hey, you know, we want to let you know that this is our emit. This is what we're doing, you know, whenever there's a need for a new tool, this should come to us and we'll come to the right. 
+
+Speaker 1 (15:20)
+We'll go to the right people in our Aurora, it's not something that you necessarily need to be involved with, right? I mean, so, and that's going to be a short-term solution and then longer term solution. Yeah, that's a communication, fine to the organization that's, you know, making sure that our it Partners are helping us to spread the message, you know all that sort of thing, right? 
+
+Speaker 1 (15:33)
+That's what my what comes to my mind. Spencer, like right now, but you know, I just wanted to make sure that I understood what happened before I started to say, hey, we need this, or we need that. And to be Frank with you, I also just I want you to know the Spencer, I don't want to come up with solutions, right because honestly speaking. 
+
+Speaker 1 (15:46)
+I'll be Frank with you, we stood up digital business leads, because we want you guys to kind of make some of those decisions and provide you guys, the opportunity for leadership in this space, right? And also, because college doesn't have necessarily all the business background, right? Because, you know, like I said, I'm saying, yeah, so what they go to sharepoint, you don't really care, but then you may say, hey, Claudia, no, we should care, because, you know, and then I don't know that right, and I'm like, okay, you know, I'll trust your judgment that that's the right thing. 
+
+Speaker 1 (16:08)
+To do, but all that said, right? Yeah, so as we kind of move forward, and we get more of these situations, Spencer, more and more, I'll need your your help right to kind of say, hey, we have the situation this, but I think we should do the future so it doesn't happen again. That makes that fear that you have feel comfortable with that. 
+
+Speaker 1 (16:23)
+Or what's your thought? 
+
+Speaker 2 (16:25)
+Yeah, you know, I feel comfortable with the end goal, right? I mean, that makes sense. It's just really 
+
+Speaker 1 (16:34)
+Because I want you to feel like you own your space, Spencer, and that's where I want to go with all this right is this sometimes doesn't feel really good. If you did all this work. And then at the end of the day I'm like, okay, so I do this work is other people are doing these things other people are doing the same thing over here on this other side. 
+
+Speaker 1 (16:45)
+I did this work for nothing or what you know. So I want. I don't want you to feel that way, right? 
+
+Speaker 1 (16:48)
+I don't want anybody the team to feel that way so part of it is kind of understanding. Hey, this happened, what can we do so that it doesn't continue to happen? And how do we who do we get together to kind of you know, tell them, hey, this is the way it's supposed to work when we start working this way, and then I give this a try, right? 
+
+Speaker 1 (17:00)
+And yeah, you know, we do have to have more formalized communication, all that sort of thing. We will next year, we'll work on that right. But for now, this is the way we want to start working for whatever right? 
+
+Speaker 2 (17:07)
+Yeah, I mean, I guess I think I think what would you have liked to see in the ideal situation, Claudia, knowing what I did, and knowing kind of how this played out, what do you think would have been a better way of resolving it? What would you have liked to see in the ideal? 
+
+Speaker 1 (17:25)
+I think that's maybe where I haven't maybe communicated well to you here, I'm not Saying that like, what you did, or even what Danny did is wrong right? Because it's not. I know it's not, yeah, yeah, there's nothing wrong with it, it's right. 
+
+Speaker 1 (17:39)
+Yeah. Service right now knowing your person for that right. That's why this I want to talk to you because I know what it happened right but now knowing the 2 sides of the coin, I think you know the only thing that could have saved this from happening would have been if our it Partners would have said hey. 
+
+Speaker 1 (17:55)
+You know, we already gave it to Spencer to lead Right. They could have helped us right. That's the only thing that I think could have happened in the situation, but life happens and I understand that sometimes people miss stuff, right. 
+
+Speaker 1 (18:05)
+This is the reality they miss stuff, it's it's normal, it's happens, right. So I'm not holding too much on that what I am saying though, Spencer is, as we move forward not this time because this time was a learning right we all learned from it, but moving forward, I do think like, we need a solution to avoid duplicate work. This happened because nobody knew right so everybody was doing the right thing, but so that it doesn't happen in the future, we do need kind of a stopgap, especially you know, I think in your space, but it might be true also in Mike's space, we need a stopgap. 
+
+Speaker 1 (18:32)
+So that we don't have people ideating what to do when that is Spencer's role. Right? So we may need like a you know, an approach that we, you know, hey, we communicate to these groups to these groups. 
+
+Speaker 1 (18:41)
+This is what needs to happen if this happens so that, you know, we can make sure that the right people are working. The right 
+
+Speaker 2 (18:47)
+Yeah, yeah, I mean, I was in pretty frequent. I would say, pretty frequent communication with Austin, right? Like we were in your meeting. 
+
+Speaker 2 (18:55)
+And he let me see if I can pull this up. Yeah, I guess from my perspective. I can't see exactly what went wrong. 
+
+Speaker 2 (19:09)
+I mean 
+
+Speaker 1 (19:10)
+But that's the thing I don't think anything went wrong, so I was telling earlier. I think I think it went. It went as it had to go, because we haven't really established ourselves right sen. 
+
+Speaker 2 (19:21)
+Right? Where 5 years should be phrased, not what went wrong, but what what what you are envisioning like? And okay, I can tell you what I think. 
+
+Speaker 2 (19:29)
+Okay, my thinking is a more structured communication. A cascading of information that ultimately came from me. Is that kind of what you're envisioning? 
+
+Speaker 1 (19:41)
+One approach, I'm thinking, even like, you know, something not even so formal, so here's what I'm thinking, right, so I'm thinking, okay, because we learned from the situation. So now maybe what needs to happen is, you know, we get Austin together, we get Danielle together right? And you and maybe me, right, and we just say, hey, you know, what we notice this happened, you know, Spencer's now in this role, you know, these are his responsibilities. 
+
+Speaker 1 (20:02)
+You know, is what he's going to be doing going forward. So when situations like this happen, let's give Spencer an opportunity to be. You know, the lead to find a solution, right? 
+
+Speaker 1 (20:09)
+Because that's your role, right? You're finding it's like, you know, it would complain before our team existed that the business was out there looking for solutions right, you know, like the digital team was looking for the technical solutions instead of coming to consult with. Us to find the technical solutions, this is kind of similar, right? 
+
+Speaker 1 (20:24)
+So you know, the business went out right, and not us in this case, not digital right, but the business went out and looked for a resolution and didn't involve you. Now again, Spencer, I'm not questioning their answer, maybe their question their answer is correct. But that doesn't give you the chance to put in your 2 cents right? 
+
+Speaker 1 (20:37)
+And that's your role to put in your 2 cents and say, hey, no, the right answer isn't this. And this is why. Yeah, I 
+
+Speaker 2 (20:43)
+But we have to be careful about when we say the business, because actually the business in this case who went out and tried to find a solution wasn't Natalie's group, it wasn't glo at all, right? It was it was like that materials inventory group. 
+
+Speaker 1 (20:54)
+What I'm saying is Natalie and Whoever else she worked with right Find a solution in this case, your point Because that's what they're saying, right in the email, they're saying we have a path forward now it'll be sure point. And and my, that's the solution Don and Natalie talked and said, hey, this is solved now we're using sharepoint and minus, and then they copy, you know, Anita, and Anita copy us, right? So what I'm saying is, you know, the problem solved, that's fake good news, right? 
+
+Speaker 1 (21:29)
+But you know, people need to know that these sorts of problems now need to be solved by Spencer. With all due respect, not by now or die. 
+
+Speaker 2 (21:39)
+Yeah, I was recommending to the Shaka Natalie and Austin. I mean, I recommended Midas wear lave advantage and that we explored both of them, right? I don't know which one is the right one, but that was what that was my recommendation. 
+
+Speaker 1 (21:54)
+Right, so then, in my view, what we would need to do is so we need to kind of go back and figure out how did Natalie and And get involved and involved on, well, the way she got involved is through Aurora and through it it, send it to Aurora aurora send it to Natalie, and that's how all this spun off. So, my suggestion is talk to it, talk to Aurora in this case, Daniela and say, hey, going forward, this is Spencer, this is his role this is his remit, and so for any future type of request of this nature, we should. 
+
+Speaker 1 (22:26)
+We should send this to Spencer and have him be accountable, you know, it may be that you may say, hey, I'm going to talk to Natalie right or whatever, that's fine. All good things, right. But really, you should be the driver of this, and I'm thinking that between now and us having a bigger communication plan, right? 
+
+Speaker 1 (22:41)
+You know, to the organization, because it's not just going to be Aurora, right? I mean, guy knows what could happen, right? That it could be somebody else looking for a solution, right? 
+
+Speaker 1 (22:48)
+And so looking for a solution, meaning a temporary solution right to a problem right, and so we don't want that, so I mean, we have to, you know, communicate, like you said a broader communication to the organization right, letting them know that, but that's going to take time that can never require communication fund. Thinking through, who are audiences, you know, who needs to know about your role, Mike's role and Becky's role so that, you know, we could make sure that we get ourselves out there, but I think at least getting Aurora, and it's partnership to promote your role is helpful as a stopgap approach between now and as having a bigger communication plan. 
+
+Speaker 1 (23:19)
+But when I was saying earlier right Spencer, that could be a way to do it. But in, I guess going forward, we're going to run into other things that we you and I can't imagine right now, right. And so my thought is, you know, you can you can feel empowered right to come up with solutions for those things right outside of like technical solutions right to say, hey, you know, finally this is what we should do, you know, in the meantime, so we can avoid these situations in the future, because we let them know what could come up, right? 
+
+Speaker 1 (23:42)
+We can't imagine this just happens to be a unique situation that came up, we're just talking about ways that we can solve this one. Going forward, but there could be other straw. We know right It's funny, right. 
+
+Speaker 1 (23:52)
+Aside, I don't think, you know, I don't want you to feel like, you know, nobody did anything that was off. I think it's just. It's the time we're at right, nobody really knows about us. 
+
+Speaker 1 (23:59)
+Yeah, and so they're off doing their thing. And we're off doing ours, right, because we just we say, hey, we're, if you want to call it, we're go gatters, right? And we say, okay, thank you for telling us about this and honestly we're going to go off and work it right. 
+
+Speaker 1 (24:11)
+But in the meantime, nobody else knows about us. And so this kind of thing will happen right? So in order to prevent it, I think it's smart of us to kind of get those people together and say, hey, you know what, this is the way we kind of work. 
+
+Speaker 1 (24:19)
+What a work going forward. And you know, I'll leave it to you Spencer, if I can ask you, you know, to please kind of bring us together even a 30 minute phone call, right? And maybe introduce yourself. 
+
+Speaker 1 (24:30)
+Introduce what your role is, I'm happy to help support you in that discussion, you know, kind of say, hey, you know, well. This is the way you want to work going forward, you know, we really appreciate people stepping in and trying to help us, but, you know, we want to also, you know, establish ourselves in the organization and begin to get some of these resolves, some of these problems with the organization. 
+
+Speaker 2 (24:46)
+Okay, who are you? Who are you thinking? I mean, because like you said, like, we can start with, I guess Vanessa and Thiago, right? 
+
+Speaker 2 (24:55)
+I think Austin already knows. 
+
+Speaker 1 (24:57)
+But are you saying piano? See what I'm thinking is, I want to make Austin responsible for His team. Right, all the it team. 
+
+Speaker 1 (25:08)
+And modus, right? It were partnered in this, we are protecting them. Our goal is going to be almost to protect them from getting hit by a 100 different requests from a 100 different people, right? 
+
+Speaker 1 (25:22)
+That's going to be arraignment, that's what we talked about. At the same token, we need their help. That when, you know, even our own business people, if they're involving them, instead of involving us. 
+
+Speaker 1 (25:33)
+And they see some emails lying around where other people are involved in trying to find solutions, they also need to say, hey, hold on, let me guide you to the right people. And if you look at that email trail Daniella, which is Aurora answered Thiago, which is IT On Monday, December, the seventh Daniella sent a note to Thiago Dave Austin and J. J. 
+
+Speaker 1 (25:59)
+She also copied Natalie and Kate. In my opinion, we would have gotten it And/or Aurora, in the note. Then, Natalie, likely wouldn't have been involved right? 
+
+Speaker 1 (26:18)
+As you would have involved now, if you needed to, yeah And that's what I'm trying to wring over I'm doing this Spencer, I hope you know, because I care about my team and if we have been given a mission, I want to make sure that you get the opportunity to lead that mission. 
+
+Speaker 2 (26:35)
+I appreciate that, and I agree. 
+
+Speaker 1 (26:39)
+This is kind of the growing pains, right? Because we haven't established ourselves. Nobody knows what our mission is. 
+
+Speaker 1 (26:43)
+Nobody knows who we are right. So you know, we're learning here. So we saw this and I'm thinking we see this, and we gotta, we gotta nip, the Bud before it keeps happening, right? 
+
+Speaker 1 (26:51)
+Because God knows how long it's going to take us, you know, it can take us first-quarter to get out of communication to all the organizations, right? Because it's not just about blasting organization, we have to think about, okay, so who's the right audience to get this communication. And how do we want to disseminate it across the organization so that people know 
+
+Speaker 2 (27:03)
+Yeah, I feel like I feel like the essential interface. There is it right? Because they're the ones who really I started involving Aurora at this 
+
+Speaker 1 (27:12)
+Yes, yes, you are absolutely hitting it on the head because I look in that trail. That's exactly 
+
+Speaker 2 (27:16)
+Yeah, I had AI had a talked at all with Thiago yet. 
+
+Speaker 1 (27:20)
+But I don't want you. Here's the key to all this. I do not want Spencer to have to navigate Thiago and Dave and keys, and I want Austin to navigate all that great. 
+
+Speaker 1 (27:29)
+Because I think if you're the one who's doing all of that Spencer, I mean, I can tell you, I come from it, I know all these people are, you will quickly become overwhelmed. No, like okay, so when you have to contact this person, whatever contact that person and that other person when this is just one people, that's the whole idea of having a business it organization, they're supposed to help us the customer navigate. How we talked about that in the meeting earlier this week that this is going to be our point of contact, even Keith did talk to you. 
+
+Speaker 2 (27:55)
+You even sorry, you cut out, how do I come? Claudia, I think you're 
+
+Speaker 1 (28:05)
+Can you promise I was saying that even Keith didn't want to talk to us? Remember? He signed the meeting well, if you have an issue with data, yeah, well, talk to Austin. 
+
+Speaker 1 (28:12)
+So that's the model, right? I mean, so that's why I was saying that I think if we talk to Austin and Daniella, we can talk to jj, right? But I would talk to Danielle, because Daniella is likely going to be the one that jj is going to delegate the stuff to he's not going to be the one who knows anymails. 
+
+Speaker 1 (28:25)
+It's going to be Danielle, right? So obviously that's why I was eating my head, you know, and I know her really well, and she's very collaborative. She's awesome, I love her, and I've had my interaction with Partners have been very positive, so I think if we, if we bring them together, right? 
+
+Speaker 1 (28:36)
+Then, that's super helpful. And we kind of say hey, this is this is what we think this is how we think you might be able to help us so that we can get, you know, because if you never give people a chance to, we're never gonna get experience to do this right? And we start evolving everybody in the grandmother and getting an Army together to solve this problem, then yeah, people will solve the problem, but the right people won't solve the problem. 
+
+Speaker 1 (28:55)
+The people that we actually have commission to solve the problem right in the organization. 
+
+Speaker 2 (29:02)
+I mean. Yeah, I mean, that was kind of pretty clearly established that Austin would be the main it contact, right going forward for our team, that was, that was their preference as well. So 
+
+Speaker 1 (29:16)
+It's been nice like for Austin to answer that email back and say, hey, Daniella, you know, we've engaged Claudia's team or we've engaged Spencer, and you know, they're now leading this, you know, they're working with friends, wood, you know, and so that, you know they don't go move forward with this, and you know, they'll re-engage us, you know, as they need, you know, or something of that nature right. When they realize now I'm not blaming, but at least don't take this wrong. I'm not blaming Austin, or Thiago or I can't blame them, right? 
+
+Speaker 1 (29:38)
+I mean this is all this sometimes evolves really quickly, and it's kind of hard to catch things, and all that sort of good stuff. But that's why hopefully if we do this like short-term approach, you know, that way we'll ask for to help, right, and We're more likely to avoid it until we can get our communication plan together. Okay, yeah, I'm not one to start blaming or throwing things at people, and I think life happens, right? 
+
+Speaker 1 (29:57)
+We're all busy, we've got a million things going on, and sometimes we miss stuff. 
+
+Speaker 2 (30:00)
+Right, well, but I think it's it's a transition. I think it is a transition for them, I suspect, right. They're used to interacting with Arora in these contexts. 
+
+Speaker 2 (30:09)
+This is a new role, correct? So I think it's, I think it makes sense. But I do think, I mean, I think, Austin recognized that as being a limbs like workflow, or at least that was 
+
+Speaker 1 (30:21)
+I said, yeah, that was the interesting thing he did. He did come to you on the fourth, which was before this email went out from Danielle, because this email didn't go out to the seventh. But again, you know, I don't blame anybody, because I know, you know, Austin was busy, you know, Thiago's busy, right. 
+
+Speaker 1 (30:36)
+And so they probably didn't even they missed the snow completely, and then it went sideways, because then Natalie had it. And you know what I mean, so I don't know. That anybody we could kind of point to anybody right? 
+
+Speaker 1 (30:44)
+But what we can say is okay, this is not a blame scenario. This is more of a we learned from this so that, you know, we help each other out in the future, and make sure that we get the right person on the task here that's all. Yeah Because then you have, you know, you have some good ideas, right, and maybe you wouldn't have landed in the same you know situation, but you would have brought it to Aurora, and I mean, I'm sorry to the interim council and we would have talked about it and we would say, he would say, hey, maybe you know, I mean, we shouldn't give them any winds or oh maybe we should just go ahead and get them in the shirt. 
+
+Speaker 1 (31:10)
+I don't know, I don't know if that's the right answer again, Spencer, a lot of it is like, you know, knowing, you know what they want want to to use the data for right in the short-term right. Because I'm imagining a scenario where if I put this in share point, right I don't. I don't really know if Then, when we go to the new tool, right? 
+
+Speaker 1 (31:30)
+We're just creating a new interface. That now needs to be effective. A new tool So we have any lives like stuff in sherpoint I don't know right, and now do we have to beat that historically? 
+
+Speaker 2 (31:40)
+Is that the whole point of the value for this whole idea was really to make the materials searchable for future researchers and my perspective, Claudia, is that if there really is a vision to establish like We'll just say 1 or 2A smaller number of limbs or limbs like solutions in the future, then adding it to a share point is completely contradictory to that goal. Because I mean, even if it's going into a limbs, even if it's going to bite us, it might just get killed, right I would hope and presume that there would be some sort of like translation for historical data or data pipeline between whatever the new solution is so that in the future when you have engineers rotating in and out of different assignments, they don't have to learn a million different systems to access the data that they would have to fairly quickly find 
+
+Speaker 1 (32:27)
+Those commitment properties, right? My question would be like, you know, are we do we have any limbs like data today that we're going to pipe in from share point. If we don't environment, we're putting in the shipprint, I mean not that it's difficult, by the way, to create an integration from share point it isn't, but it's just one more place right now. 
+
+Speaker 1 (32:44)
+The downside could be that it's super easy to learn how to do this in your point, but in Midas, or in or in, you know, advantage is super hard to learn it. And so we have to change these people in front of them, they're going to spend a lot of time and effort learning this c*** and you know, it's just not worth it. Well I mean, okay, then you can evaluate right, so they're like, hey, you know, that probably not the right answer, because, you know, they're only going. 
+
+Speaker 1 (33:00)
+To be doing this for 6 months to a year right? So let's not teach them because it's super hard. But I don't know all of those things, as you said the things that I don't know. 
+
+Speaker 1 (33:06)
+So that's why the time I don't know this is right answer, because I don't know some of these factors, right? But you do right. And so you might be in a better position to kind of say, hey, you know what this is the wrong answer, and this is why it's the wrong answer. 
+
+Speaker 1 (33:14)
+And so I'm thinking to myself, I'm just thinking to myself, I don't know that this is the end solution, that's the other thing that I want to say. So there's two things, right? We have this situation where we have to cleanup our communication and make sure that people are advocating for us, right, people, I eat it, and Aurora, and then we have another situation where somebody has made a decision to go with a share point, but you know, is that really the right answer to go with a share point. 
+
+Speaker 1 (33:34)
+You know, because, you know, it's not that I know that you know, if it's not that hard to learn, they already know minus, and it's not that hard to learn, you know, putting this into the data in, you know, maybe it's a new screen or whatever new transaction or whatever you want to call it right. Then you know why aren't we doing like a get a second place right? And they're using it for some of their data. 
+
+Speaker 1 (33:49)
+Why are we putting a you know, second place for their data, right? So it's things like that. I don't know that this is the final answer, right. 
+
+Speaker 1 (33:53)
+I still believe that the final answer should come from new Spencer. And there should be some analysis behind that answer, and it's not just from you, right. It's also from my team, because it said they wanted to look for solutions. 
+
+Speaker 1 (34:02)
+So as it, you know, what about this? Your point thing, are you all right with it? I mean, is this the right answer, you know what I mean, because I thought that was our partnership with our partnership was all about 
+
+Speaker 2 (34:10)
+Yeah, and that's kind of how I thought we had left it when I had that alignment meeting between Austin and Natalie right? I recommended limbs. I recommended we stop the po for now that we'd not do that and that we evaluate limbs options, which was not to say What exactly we were going to do? 
+
+Speaker 2 (34:30)
+And what that solution looked like, but I guess I guess they just needed an answer about the po immediately, right like that was the 
+
+Speaker 1 (34:35)
+The chew came up, which you gave them right, and you had that conversation with the engineer. Yes, and they said, y'all were going to stop it. But the answer to that is, in this email is what you're telling me is Claudia. 
+
+Speaker 1 (34:47)
+This is somebody's thought process right on the path forward, but this may or may not be 
+
+Speaker 2 (34:54)
+What they actually did. Yeah, and I mean, again, when I talked with when I was talking with Natalie, it really like I tried to explain to her like, this is the authority of our group like this is directly under our purview. I don't think she really agreed with that, I did not. 
+
+Speaker 2 (35:08)
+She didn't actively disagree with that, but she did not agree to it, and I said it a couple of times 
+
+Speaker 1 (35:13)
+And that is, that is part of us educating, I think, Natalie, you know, is part of the 
+
+Speaker 2 (35:20)
+I think she really saw it as part of her scope. 
+
+Speaker 1 (35:23)
+Right, yeah, and so and that's a conversation we can have right with Natalie right? But I would say that the reason Natalie got involved is because Danielle got involved right and that's why my thought process is let's start with Daniella, because these things may come to danielle's desk. Because let me tell you kind of the structure here, right? 
+
+Speaker 1 (35:38)
+So the core project is jj Daniella Toby, some of the it people that's the core project right? And then we've got Infosys, they're the core project, they're the core project. Natalie's not natalie, is she's got her day job. 
+
+Speaker 1 (35:54)
+She's an operation, she's part of Halo, but The Aurora project named her as an interim process owner. She is the profits owner. I believe for sample management. 
+
+Speaker 1 (36:05)
+And yet, as a process owner, right? Her agreement right is to make sure that we have a process alignment across the organization on how we're going to do things, right it isn't to decide on the tool set that should be used, that's not her renait, is to make sure that we have alignment of globally on how should we do sample management? We should do. 
+
+Speaker 1 (36:27)
+It does not include using the tools. It's the business process I see. You know, she's, she's outside of her of her of her, even. 
+
+Speaker 1 (36:34)
+But again, you know, when I tell you these things bunch, I'm not blaming anybody. I'm just trying to kind of share with you what the vision is right. Because I mean, when people we haven't shared the vision with anybody, of course people don't know, and by the way, that's probably not part of the reason why I got this job is not only because of the technical background, but because I was a change manager as well for many years, change management. 
+
+Speaker 1 (36:50)
+Right? And so I recognize that The issue here is a communication issue, right. We've got the communication issue right now, right? 
+
+Speaker 1 (36:59)
+And that's okay, because we're new, we just came together. You know, you've just been in this role since December. The first I mean it is completely normal for us to have communication issue. 
+
+Speaker 1 (37:05)
+I'm just trying to see I'm trying to bring you in as one of my leaders right to say, hey, you know, we gotta solve this communication issue. Let's solve it with the short-term and the long-term approach. I'll let you know Spencer, you know, decide what he feels is the best short-term and long-term approach right. 
+
+Speaker 1 (37:17)
+But, you know I would probably will collaborate with the other, you know, digital business leads on what is the long-term approach but I mean, I'm comfortable with you like, you know, kind of suggesting, hey, this is what we do, we both agree, just agreed. Hey, let's do this meeting at least we can start there, right? And then we could maybe figure out we can do anything else, right? 
+
+Speaker 1 (37:31)
+That's kind of what I'm my thought process is right with all this and I don't, yeah, I'm very, I guess Leary that I don't want you to go away with the impression that, hey Claude, is, you know, think something's really gotten wrong here, I don't think anything's gone wrong, just think for learning. And we gotta figure out ways that we can be successful in the short-term in the long-term. 
+
+Speaker 2 (37:47)
+Yeah, I mean, I don't. I don't think that you think or do I think that anything went wrong? But I do think and what I think you think as well is that something went less than ideal. 
+
+Speaker 2 (37:55)
+And what I'm trying to figure out is exactly what that ideal scenario would have looked like, which I think we're all learning what that is going to look like, and maybe we don't necessarily have that in place yet either, but when I'm thinking about that in the shorter term right. We can meet with the 2 of us can meet with Austin and Danielle from Aurora and at least start there and educating or reeducating, or whether case may be folks about this scope and what my scope is so that when these kinds of things come in the future, right, they're cascaded and directed, or channeled, to me in such a way that my authority is recognized and that could be, you know, we can get to the solutions in the way that our organization is set up to deliver. 
+
+Speaker 1 (38:38)
+And at that end, let's just fast forward to I don't know January. How would I have saw this going differently? Well, I would have I would have saw that on, let's pretend that, of course, you didn't, you were here, November, 25th. 
+
+Speaker 1 (38:50)
+But on November, the 25th. Instead of you know, in this email trail, instead of this, if this note going to from Thiago going to Daniella, hedge Austin and JJ this note would have gone to Austin and Spencer, right, and because the ongo would know what spencer's role is. Spencer, then could have let this, and then Spencer would have been the one to make the decision on whether Natalie needed to get involved or not. 
+
+Speaker 2 (39:17)
+Well, actually, I mean, I'm looking at the other thing I'm looking at Claudia. Is there is there? Is this other email chain right from Austin on December 3rd? 
+
+Speaker 2 (39:28)
+At 426, right where he did bring it to looks like the interim governance guidance needed 
+
+Speaker 1 (39:35)
+Have you kind of yes, yes, so he did. The right thing there right is just that, a few days before, on November the 25th giago had sent it to or And then Aurora was busy with the workshops, so they didn't answer back until December, the sun Nathaniel. And so that's, that's what started the spiral of like in the last few days, you know, we're doing parallel efforts. 
+
+Speaker 1 (39:58)
+You know, Danielle working over there with Natalie and Natalie working with Don and you're also working with Don, if you're working with the engineer, you know, and all that sort of thing, right? And that so I in my ideal world, you know, if and if it and Aurora would know about our existence and our responsibility and accountability, then you know, in the future world, we wouldn't have been working, you know, duplicate efforts. Yeah. 
+
+Speaker 1 (40:25)
+So that's what I think went wrong, we did. We didn't. Maybe, you know, reinforce to Austin, and we didn't tell, you know, Aurora, hey, we're here, we're ready to take on this type of work, you know, we would like to start leading it. 
+
+Speaker 1 (40:39)
+And 
+
+Speaker 2 (40:40)
+I feel like that's what I feel like see. And I'm looking for things that I can other than like, because I can't control other people. I can only control myself, right? 
+
+Speaker 2 (40:47)
+Fundamentally, I mean, I can try to influence other people, but I can't control them. But what I'm thinking is like this email chain. Maybe I should have responded to this one, it's just that the reason I feel like I should have responded to this one taken ownership. 
+
+Speaker 2 (41:00)
+And then replied to everybody about my recommendation, including jishaka, and all these people who recede, Evan, Greg Keith. 
+
+Speaker 1 (41:09)
+That could have been a good, a good, a good, you know, response, but again you know, I mean the future, you know, hindsight's always 2020 right center, 2025 30. 
+
+Speaker 2 (41:17)
+I think that's what I should have done right. I should have responded to this email said, hey, everybody, and I should have included a shotgun, I think she's missing from this one, but, hey, everybody, this is my recommendation. Do you agree? 
+
+Speaker 1 (41:29)
+You know, let me know. And this is this is my recommendation and why right? And and see what you get back right. 
+
+Speaker 1 (41:35)
+I also don't want you to give a you know. Me, the people making the technology decision. Honestly, Spencer is ID righte bye? 
+
+Speaker 1 (41:46)
+You have to come in with the reasons of why, you know, we should be looking at the existing tools in the ecosystem, right? This is the business need. This is the business case, you know, the workflows that these people are trying to automate, you know, exist in our existing tools, it right Austin, this is why I'm thinking, you know, getting them into there and they're already using minus four XY and Z so I 'm thinking just adding them to minus four this other thing, you know, is not that big a deal right, and they should go ahead and do that. 
+
+Speaker 1 (42:10)
+You know in the meantime while I roar up picks a new tool for our limbs, you know, do you think we need to engage anybody else in the rural project and put it on them right on our team to do it? Because it's at the end of the day, we have an R when it comes to recommending tools right? But they have the a they're ultimately accountable for choosing a tool? 
+
+Speaker 1 (42:28)
+Right? 
+
+Speaker 2 (42:29)
+But I think that happened, it just happened primarily through sound and meetings, and I'm looking at the Yeah I mean, I'm looking at this email and like Right, it says like Austin said he'll follow-up with fashion on the sow signature. Ask, ask evident, Eric to set something up with me and out of a shotgun. If that didn't happen, I mean, I did that. 
+
+Speaker 2 (43:03)
+No, I think in the future, what I would have done differently is reply to this one and I think, yeah, explain explain what I learned and then made my recommendation, which is that there are already existing technologies that seem to be able to accommodate all of these workflows that I discovered. That's what I think I would have done differently. 
+
+Speaker 1 (43:24)
+I agree with you. Spencer, you kind of asserting yourself is an absolutely good idea, right? And then on top of that, you know, we as a team haven't communicated, so we're going to try to stopgap, right? 
+
+Speaker 1 (43:35)
+You know, and then, you know, even today, I think there's still some discussion. There's still some discussion that we should have. I totally agree with what you brokely recommended to talk about it in the interim governance to say, you know, hey, you know, we saw the email trail where they think they're going to do this in share point right. 
+
+Speaker 1 (43:48)
+And then Midas, but you know, I recommend that they're saying that this is your recognition, I don't know if it is not enough to do more analysis, right I recommend that we go ahead and move this to my just because I'm already using minus. Right, and maybe the learning curve is not that high. I don't know, I'm making this stuff up right? 
+
+Speaker 1 (44:00)
+I'm pretending like I have done this analysis right, and so, you know, it really does make sense for them to kind of go to a third line right now makes sense to just, you know with a minute, because at any rate, what will migrate the mighta stuff over to the new tool? Right in Aurora, because it's not just this workflow, that's enabled, it might have raised a bunch of others, so you know, obviously we're going to do you know we're going to migrate this. Stuff over to the neutral, right. 
+
+Speaker 1 (44:16)
+So I'm just a thought process right of mind that maybe that's still open right? Because to me, you know, I'm not convinced that, you know, this is the right answer, I don't know that it is, right. I can't say, yes, it is, or no, it isn't, because I don't think it, I don't necessarily know, or think that there was any deep analysis done to kind of figure that out I think it was just like, okay, well, if you guys are paying a vendor to go to. 
+
+Speaker 1 (44:36)
+Sharepoint, right well, why don't you just go to bsd and they'll do 40. Kennedy, yeah. That's what seems like to me, but I can't guarantee that, right? 
+
+Speaker 1 (44:44)
+I don't know, but I just I'm guessing that's what happened. But okay, you liked your point. Well, then, here's here's how you can get to your point, go to this organization, you'll do it for you and you're done, and we really don't care. 
+
+Speaker 1 (44:52)
+If you're using share point, because that doesn't impact, you know, the limbs. And so we don't have to worry about it. You're out of our hair. 
+
+Speaker 1 (44:58)
+Decision right? You may reach the same conclusion, but I don't know, you know, Spencer, as you kind of look at this before you may reach the same conclusion as okay, whatever, write, let the blue share point here, you know, because, you know, it is going to be harder for them to go into limbs. Or what I don't know right, you can you can look at this a million different ways right back, and maybe if you do deeper analysis, you figure that out I don't know right, and then you kind of go with your recommendation, I still think I still think right, Spencer, that you are the person at the end of the day you and Andy and it right are the people that should be putting this on the table and saying, this is our decision, because otherwise it's always going to be that others are making things happen to us. 
+
+Speaker 1 (45:29)
+Yeah 
+
+Speaker 2 (45:31)
+This was really helpful, Claudia. I appreciate it. 
+
+Speaker 1 (45:34)
+I think I just began, I was just trying to just do some discovery for myself to kind of figure out, what do we need to be successful going forward? 
+
+Speaker 2 (45:40)
+Yeah, but I think I think Some of the things we need a little bit more of are maybe like you said me, asserting myself more and then also communicating that, and at least in a targeted way to start with. 
+
+Speaker 1 (45:53)
+I agree. I agree. And I mean, that's partially my fault as well, right? 
+
+Speaker 1 (45:55)
+Spencer, I'm always willing to accept accountability, right? I did not connect the dots. That, and I actually didn't know that diago had sent out this note. 
+
+Speaker 1 (46:04)
+See I thought, because Austin, he contacted you, we were all good. On this one, right, I mean, that employees are naive impression about what was happening right, but now I am recognized that no Claudia, that's not good enough. We actually need to talk, especially to the Aurora project and to it to help us out here. 
+
+Speaker 1 (46:24)
+Otherwise, we're not going to ever get get this in the right place. All right, so do you want to take? Do you want to take those follow-ups? 
+
+Speaker 1 (46:31)
+So 
+
+Speaker 2 (46:33)
+Okay, thank you, that man. I think the main one is scheduling this meeting probably as quickly as possible, because I don't know what people are going to be around next week, but yeah, scheduling, this meeting with these folks. 
+
+Speaker 1 (46:43)
+That would be super awesome and then. Yeah, we do have a meeting on Tuesday, right? So we probably have to do a little bit of preparation on Tuesday as well. 
+
+Speaker 1 (46:50)
+So I'm thinking, you know, they think this is their path forward, but think about it some more Spencer and talk to Austin. You guys figure out together. Is this really the path forward ye? 
+
+Speaker 1 (47:01)
+All right, sounds good. Thank you so much. Have a good night, I know it's super really, I hope you're not in the office. 
+
+Speaker 2 (47:05)
+Oh, my gosh, why it goes yeah. 
+
+Speaker 1 (47:07)
+I'm sorry I kept you so long. 
+
+Speaker 2 (47:09)
+Oh, no, no, this was useful. 
+
+Speaker 1 (47:10)
+Awesome, awesome. Awesome. Okay, we'll take care of yourself and have a safety phone. Thanks, alright. 
