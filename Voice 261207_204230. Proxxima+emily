@@ -1,0 +1,1025 @@
+Speaker 1 (00:45)
+Hey, Emily. Hi. How are you? 
+
+Speaker 1 (00:54)
+It has Doing really well, yeah, I'm at the campus now and just started a new role in Houston's team. 
+
+Speaker 2 (01:14)
+Oh, okay, you go back to limbs, yep. Okay. 
+
+Speaker 1 (01:23)
+Yeah Thank you. Do you guys mind if I start this zoom AI 
+
+Speaker 3 (01:35)
+Okay. 
+
+Speaker 4 (01:42)
+Hey, Spencer. 
+
+Speaker 2 (01:44)
+Mess that with me. But I'm in a room that I'm close into. 
+
+Speaker 1 (01:53)
+Here, Miguel. 
+
+Speaker 4 (01:56)
+In 23 or 24. I haven't spoken to you in a while. Yeah In glo. 
+
+Speaker 1 (02:07)
+Yes, yes, I am. So I think Laurent is also going to join. Let me just ping him 
+
+Speaker 5 (02:55)
+Hi, good morning. 
+
+Speaker 1 (02:58)
+Good morning, Laurent. Okay, so I think we have everyone here. So I think My understanding is that there's an urgent request for proxima master data to get into lab damage to facilitate some upcoming round, Robin testing, and we just wanted Levant yassenia, and I met last week, and we wanted to touch base with you guys to kind of go over next steps. 
+
+Speaker 1 (03:33)
+And clarify exactly what we needed. So I see you're sharing your screen, you want to walk us through what we're looking at. 
+
+Speaker 5 (03:43)
+So this is the least of I would say activities that are that proxima people are using. Those ones are all test, and then you have some make activities and the sample prep, I'm gonna move them related to the test so we have so all these activities, these ones are the ones that will be used in the brown Robin. And well, some make activities as well, and we do have Some activities that are already in limbs right here for many of them, we don't have any document for the procedure, we have the area, the supervisor analyst in some contacts and the idea is to get all the master data for all the activities, right, so we can actually because then many of those activities will be also at stc, etc. 
+
+Speaker 5 (04:59)
+And later on, you know, in other manufacturing places, so we won the B.Tech one to be leveraged, I would say so that we align before the other sides also create their activities. 
+
+Speaker 1 (05:18)
+It makes sound so the idea would be get one set of master data in there and then align all of the other sites to it rather than doing it in like a haphazard way. 
+
+Speaker 5 (05:29)
+Earlier, yeah, yeah, yeah, so so we do have some master data. Because as you see there are some activities that have been created, there may be some holes here and there, but so Emily, you're right here. So basically those are all well, there are some activities that actually we don't know who's handling. 
+
+Speaker 5 (05:59)
+Those, but so far, I would say, you're ride here. We have Bulldoze. Right here and maybe so those are, those are weird ones that I don't know, because we have discussed it here, and it looks like there's another viscosity. 
+
+Speaker 5 (06:24)
+And so this one's those red ones will. We'll look later, but Well, maybe the first thing we should do is to figure out if some of those activities are yours. So all those ones And then we could concentrate on the On the severities, these 
+
+Speaker 1 (06:54)
+So let's do that. Now let's can we go through so Emily, Miguel yassenia, do any of these look like they belong to your area? Emily? 
+
+Speaker 2 (07:08)
+Let's now lie by lie here to say yes, some of them belong to me and some might not. Let's confirm the lie. 
+
+Speaker 5 (07:20)
+Okay, so you wanna start with the Orange ones to come from? First, the ones that we have under your name. 
+
+Speaker 2 (07:27)
+Yes, it's the one underwinding, but 
+
+Speaker 5 (07:30)
+So yeah, and then we can look into the other ones. That we don't have I mean, we don't have any names, right? So those This, and you just have tests, right? 
+
+Speaker 5 (07:48)
+You don't have any make activities, right? 
+
+Speaker 2 (07:53)
+Yeah, it's some well, we do. Some of them, we do have activities already, and some, we are still working on to get the activities in limbs. 
+
+Speaker 5 (08:07)
+So 
+
+Speaker 4 (08:08)
+Yeah, Laurent, it's Miguela. We don't have any makeup activities, though. 
+
+Speaker 5 (08:13)
+Cool, so let's go with those 3 Are there yours or none? 
+
+Speaker 4 (08:22)
+Yeah, so we do have those. Yeah, and 
+
+Speaker 5 (08:26)
+Okay, Don what about those and yeah, okay. A dysencheon. 
+
+Speaker 2 (08:33)
+Now we're, I'm looking at the orange one, undermining the core. Yeah, the coating and adhesioned the dry heat. Exototherm, so the exoterm analysis. 
+
+Speaker 2 (08:49)
+I'm not so sure what that is. 
+
+Speaker 5 (08:51)
+Wow, this is the cup exone. This is the cup exone, but this one is elevated temperature. 
+
+Speaker 2 (08:58)
+That's, we never done that one. As far as I know. I haven't done my team hasn't done it, that's something that we need to talk with. 
+
+Speaker 5 (09:07)
+You never did what the capex saw or the airport 
+
+Speaker 2 (09:11)
+In that month, we elevated temperature 
+
+Speaker 5 (09:14)
+Okay, okay, this is this one is just for One grade that needs, you know, that needs more temperature. Usually, you guys are doing this one. 
+
+Speaker 2 (09:29)
+Okay. 
+
+Speaker 5 (09:30)
+So this one? I'm gonna put it in red, and we'll figure that out. Okay, what about those ones? 
+
+Speaker 2 (09:43)
+Listen, let's say going back to the rent. When you just the elevated temperatures, is this something that I once in a while we have it, do we need to have its own activities, or is it something that using the same activity of the capexotherm and putting the specified, the required temperature on the procedure. 
+
+Speaker 5 (10:10)
+It may be exactly the same term, the same activity, the same SOP, everything, but the temperature I think the bath is higher, that's it. So we could use the same. I mean, if we make the the temperature of the the oiled bath, a parameter we could use the same. 
+
+Speaker 5 (10:37)
+Yes. 
+
+Speaker 2 (10:38)
+So that's something that we can combine the 2 together, right? And then when the customer is requesting the elevated temperature that they need to specify it in the limbs request, maybe 
+
+Speaker 5 (10:51)
+Yeah, but first we should check if it's if you guys do actually run it, someone runs it. I mean, we did. We did We did run some samples So I don't know 
+
+Speaker 2 (11:06)
+Probably if we did run that and you mentioned the bad it's probably math beneath your It brings that. 
+
+Speaker 5 (11:17)
+Okay, so I'm gonna cycle so with Matt. Okay, just Okay. What about what about those 3 
+
+Speaker 2 (11:37)
+The attention water emotion that's for sure time to hard time to touch and believe is our as well, it used to be encoding kayak. Yeah, let me confirm that that procedure, it should transfer to us. I would say that it's our as well. 
+
+Speaker 5 (11:55)
+And this one, also the water immersion. 
+
+Speaker 2 (11:58)
+The water in motion yes, is now 
+
+Speaker 5 (12:02)
+What about this one and those last 5 this one? Baseball on baseball, and this one. 
+
+Speaker 2 (12:15)
+So the cathode, this bond month? I'm not so sure what that is, but can I check back with you on that? Yeah, it's giant. 
+
+Speaker 2 (12:27)
+And it's mentioned these. I don't know if we ever read that, but let me check. Okay? 
+
+Speaker 2 (12:34)
+And 
+
+Speaker 5 (12:40)
+The EIS 
+
+Speaker 2 (12:43)
+Kind of test them. 
+
+Speaker 5 (12:46)
+With Nana. This one I put, I don't know if it's actually yours or mad. 
+
+Speaker 2 (12:53)
+Do you know if it generates the number? I kind of test them, it's not 
+
+Speaker 5 (13:00)
+I think this is in development. I think this is the one that is supposed to follow the D 1500 the stm, but I think it's I don't know, I mean I have it here in development so 
+
+Speaker 2 (13:15)
+They have A Colory meter this is the same one, then it is my, but I don't know it was the same or not because the name that sometimes they call it different. So if this one is calorie meter and this is my it is, and it is my 
+
+Speaker 5 (13:37)
+Okay. Okay. So this one I woke so good here, and do you know who who we should talk to for this one? 
+
+Speaker 2 (13:50)
+In AV or a million oh, wow. You can put his name on it the first one. Yes, okay, okay. 
+
+Speaker 5 (14:04)
+What about this one? 
+
+Speaker 2 (14:08)
+I have no idea what that is. Miguel, do you recognize that one? 
+
+Speaker 4 (14:13)
+Yeah, I mean, that was on the list that was that was given to us, but I don't think they've ever ran it before, I that I'm gonna be honest. It should be in our shop technically. That's what they had assigned us. 
+
+Speaker 2 (14:26)
+John, so it is now sharp, but we hardly use it since this came here, we haven't used it, then what do you think, Laura and should we make it active or 
+
+Speaker 5 (14:38)
+Well, I mean, again, this is this is the least Of what I asked is do the requesters you know, I basically asked them, okay, tell me anything that you're doing within proxima and this is what they gave me right, so I guess. Either the plan on using it, either they were developing it, either either, you know, it's, it's somewhere in the radar, maybe it's gonna be killed, right, and there won't be used. But it's somewhere I mean, so then it's up to us to I mean, it's up to me to follow-up, you know, with the business and say, okay, is someone going to use it? 
+
+Speaker 5 (15:27)
+Yes. No, so but at least I mean, at least it's good to know that it's it's on your side, and I will check. I will check. 
+
+Speaker 5 (15:36)
+I will follow-up. 
+
+Speaker 2 (15:38)
+Yeah, it's probably transferred to me, but we haven't used it, and we don't know. We don't have any idea or procedures or anything, you know, so I put it in a low priority for us to focus on now. You know 
+
+Speaker 5 (15:56)
+Yeah, yeah, yeah, so 
+
+Speaker 4 (15:58)
+Yeah, I guess it's definitely a coatings test, so just for some direction. 
+
+Speaker 5 (16:04)
+Yeah, so and I can see that we have Madura, usually she's always coding things, so it's fine, so I'll follow-up. Do you do you know what those 3 
+
+Speaker 2 (16:19)
+It's so The impact drop more would that be in our Latin migrale in ptar? 
+
+Speaker 4 (16:27)
+No, that's the instrumented impact this droplet. I'm not familiar with it at all. It was on a list to be transferred for us, but I've never seen the equipment. 
+
+Speaker 5 (16:43)
+Okay, well then then let's try to follow-up all together, meaning that I'm going to try to follow-up with the requestors and try to figure out, you know, who's planning on using it. And if there's an SOP somewhere, what is the type I don't even know what type of material are used for that. If it's a panel, or if it's, I don't know. 
+
+Speaker 2 (17:11)
+So I thought testing a Miguel, because I know brassie might submit sample to Isa 
+
+Speaker 4 (17:18)
+No, that. 
+
+Speaker 5 (17:19)
+I think here is someone here. I already have it somewhere at the past. 
+
+Speaker 4 (17:25)
+Impact drop ball is something completely different. Emily. It's not what we have in 1511. 
+
+Speaker 4 (17:30)
+That's that's the instrument and impact is a completely different test. 
+
+Speaker 2 (17:35)
+So it could potential math, but also I don't think it's a Kelsey. Check with math on that. 
+
+Speaker 5 (17:45)
+Okay, I'm gonna put over Matt. 
+
+Speaker 1 (17:48)
+But it's definitely not Emily, right? 
+
+Speaker 5 (17:51)
+Oh, it's not you for sure or not. I mean, it sounded like Let me get a lot. Yeah, I think you said that this was one thing that was assigned to you. 
+
+Speaker 4 (18:05)
+You guys, yeah, so I'm gonna be very transparent. Like we got a list earlier this year, and we went to go look for the equipment and we couldn't find this impact tester. 
+
+Speaker 5 (18:15)
+Okay, well then I'll keep both of you and we'll see we'll see we'll see who's who's got this thing. It's fine, try to check on your side. If it appears, you know, the equipment, I'll check also on the try to figure out how people use that. 
+
+Speaker 5 (18:39)
+Okay, but it doesn't feel like it's the highest priority, right? What else we have 
+
+Speaker 1 (18:50)
+Particle size. 
+
+Speaker 5 (18:52)
+Well, particle size is it? Is it yours? I mean 
+
+Speaker 2 (18:57)
+It's not the in ptm. 
+
+Speaker 4 (18:59)
+We have a we have a malvourn, a particle size analyzer and ptl, but I'm not sure if this one fits proxima's needs, but 
+
+Speaker 2 (19:08)
+Proxima sometimes submitted catalyst sample. This is 
+
+Speaker 5 (19:11)
+Exactly. This is for cat list. This is basically to measure the 3 and post mealing for the catalyst suspension. 
+
+Speaker 4 (19:22)
+Yeah, yeah, and you have the right activity for that. So 
+
+Speaker 2 (19:25)
+Is that a phone number? 
+
+Speaker 4 (19:27)
+That's the activity yeah. 
+
+Speaker 5 (19:30)
+So so is it okay? 
+
+Speaker 2 (19:32)
+And it's already existing in limbs, they activists, we've been having it and receiving the request. 
+
+Speaker 5 (19:40)
+Okay, so the only thing that we don't know if it's yours or 
+
+Speaker 4 (19:44)
+But it is Emily's. It is always okay. 
+
+Speaker 5 (19:47)
+What about days from then? 
+
+Speaker 2 (19:49)
+And rest cramp, I guess that's a smile as well. I really. I don't have procedure. 
+
+Speaker 2 (19:56)
+I don't know script is like the f***. 
+
+Speaker 5 (20:02)
+Okay, well follow-up. It's fine. I mean again those ones all the ones that are not, you know, used in the in the ah, sorry in the drop I would say we can if we can progress and find, but let's focus on those ones who at least we're done with. 
+
+Speaker 5 (20:28)
+You wouldn't arrange once right? 
+
+Speaker 4 (20:30)
+Hey? 
+
+Speaker 2 (20:32)
+Laura, DD do we have AQ fox somewhere in here? Because I'm thinking might be the wrist cripp is AQ fox. 
+
+Speaker 5 (20:42)
+No, we don't. How do you spell that? 
+
+Speaker 2 (20:47)
+A kid like quality of F isn't Frank, OG isn't girl Q4. 
+
+Speaker 5 (20:56)
+What is the last letter? 
+
+Speaker 2 (20:58)
+Jimmy like girls. 
+
+Speaker 5 (21:00)
+Oh, Jim, oh yeah, Q folk, no, no, no, no. 
+
+Speaker 2 (21:06)
+We don't have it well. 
+
+Speaker 5 (21:07)
+It's starting to it's starting there. I'm sure 
+
+Speaker 2 (21:11)
+Rust grid might be the one, but we can get it with. 
+
+Speaker 5 (21:16)
+It's something here. Is it beautiful? Okay, um, I'll figure that out. 
+
+Speaker 5 (21:23)
+So 
+
+Speaker 4 (21:25)
+One more second, yeah, the fox 50 for thermal conductivity. You have it down below as heat flow meter. We have an activity for 
+
+Speaker 5 (21:35)
+Okay, so this is the same name. 
+
+Speaker 4 (21:38)
+Yeah, I guess the fox 50 is technically a heat flow meter. There's already an activity created. It is 10549 like you have on there live. 
+
+Speaker 5 (21:48)
+And here, okay, what is ATC? By the way? 
+
+Speaker 4 (21:53)
+Air traffic control that I'm messing with you. It stands for analytical testing compositional. 
+
+Speaker 5 (22:00)
+But is it part of the X lab or 
+
+Speaker 4 (22:03)
+It's part of our, it's part of our overall group. So Emily is the fls for compositional and X lab falls under compositional testing. 
+
+Speaker 5 (22:15)
+So which one is higher X lab or ETC? Which one is in which one 
+
+Speaker 4 (22:24)
+I mean, I mean, I guess I guess atc is higher. 
+
+Speaker 5 (22:28)
+Oh, really? Okay. 
+
+Speaker 4 (22:29)
+Yeah, so yeah. 
+
+Speaker 5 (22:31)
+Okay, I mean, it's 
+
+Speaker 2 (22:32)
+What is an X lab? Right? So just leave it at X lab. 
+
+Speaker 5 (22:36)
+Okay. Well 
+
+Speaker 2 (22:38)
+Consistent. 
+
+Speaker 5 (22:39)
+Yeah, yeah, yeah, I'm more gonna work on consistency. Because I have things like eggs, Bay, friends boot. 
+
+Speaker 2 (22:47)
+So the Lawrence at EC is the department analytical testing department is under Ami, the X lab X lab part of that. 
+
+Speaker 4 (23:01)
+Yeah, yeah, yeah, that would be our. That would be our work. Our work area in lav. 
+
+Speaker 4 (23:06)
+Enage. 
+
+Speaker 5 (23:08)
+The HTC or xl. 
+
+Speaker 4 (23:10)
+A Tc would be our work area. That's the only reason I say it, right. 
+
+Speaker 5 (23:15)
+Okay, okay, cool. 
+
+Speaker 2 (23:16)
+So there's something that we had to change everything to ATC Nash X lab. 
+
+Speaker 5 (23:20)
+Yeah, it looks like yeah. 
+
+Speaker 4 (23:23)
+In lav, vanish, I don't know, I mean, that's a you're saying your question. 
+
+Speaker 5 (23:27)
+This is the reference data right here, and you can see beat tech is here, and those are the ones that we have. 
+
+Speaker 3 (23:39)
+I would know those are existing activities in other areas, so we can't go in and just change them, just because they're going to be used for proxima also. 
+
+Speaker 5 (23:50)
+No, no, what I mean is that here? For example, you have atc, you see here so we could use atc as the work area, right? Yes, okay. 
+
+Speaker 5 (24:01)
+Okay, because X lab is not in there, right? 
+
+Speaker 2 (24:06)
+Hello, it's a lot X lab is part of my Is it core? 
+
+Speaker 3 (24:13)
+It's kit. 
+
+Speaker 2 (24:14)
+SC. T. 
+
+Speaker 3 (24:17)
+XX lab is part of ACT IAT C just like isn't there part of X lab that's part of Kelsey's area. Also 
+
+Speaker 2 (24:28)
+Actually, no excellent Kelsey, doesn't have Kelsey, has the Bay? 
+
+Speaker 3 (24:34)
+But they call it extlab Bay, don't they? 
+
+Speaker 2 (24:37)
+It's like Bay, is different with okay? 
+
+Speaker 5 (24:44)
+Well, no worries. You know what if atc is good we're going to use atc, and we're done right? I mean, you guys are quite 
+
+Speaker 4 (24:55)
+Moving forward, moving forward, if anything is created for X lab, it's going to go under atc. 
+
+Speaker 5 (25:00)
+I totally let the hell, yeah, Tuesday to see it. Done, you know this one I mean, you guys are not happy with this one. 
+
+Speaker 4 (25:09)
+I don't have strong opinions. I mean 
+
+Speaker 2 (25:13)
+This isn't they're Timmy answered well. But what I'm trying to say is, I do have a B.Tech operations that's AC you know, I remind all of my activities go in there. But specific saying that X lab going to atc is still going to the same umbrella. 
+
+Speaker 2 (25:37)
+Atc is the highest hierarchy in the organization. So 
+
+Speaker 5 (25:44)
+So you have another, where are currently yours? We tech upswat 
+
+Speaker 4 (25:51)
+Everything's under atc. 
+
+Speaker 2 (25:53)
+Are you sure Cos I know that I have an AC in there? C? T? 
+
+Speaker 4 (25:59)
+Well, it's just, it's atc, balloon. 
+
+Speaker 2 (26:02)
+Okay. 
+
+Speaker 5 (26:04)
+That was ATC. And this Yeah, let's just use that. And don't. 
+
+Speaker 5 (26:12)
+Okay, I'll change that. So we did a bit of progress. Let's do one thing. 
+
+Speaker 5 (26:20)
+Tell me if anything in green is yours. 
+
+Speaker 4 (26:25)
+1 0 4 3 5. I'm gonna do it, and I have lab, manage, pulled up next to me, that is ours. Yes, that is Emily. 
+
+Speaker 4 (26:32)
+Emily. 
+
+Speaker 5 (26:33)
+The first one, yes, okay. This one, don't don't look at this one, because I know that there is an old, a new method, so I don't know this one I will figure out what is old, what is new? 
+
+Speaker 4 (26:45)
+Yeah, as long as they want E1356, that's fine. Because there's two different glass transition methods, but they want E1356. 
+
+Speaker 5 (26:54)
+Very dest. 
+
+Speaker 4 (26:56)
+Yes, we do have the dse, so 
+
+Speaker 5 (26:58)
+So what is the second one? 
+
+Speaker 4 (27:01)
+I'm not sure, but what I mean is that the asm E1356, we have to make sure that that's the one that they want. 
+
+Speaker 5 (27:08)
+Yeah, okay. Yeah, yeah, so because they wanted also the other one to be run for the run Robin, but I don't know which method it is, so the whole I mean, I don't know if it's 
+
+Speaker 4 (27:21)
+There is a new one that's called E 26 0 2I don't know if you want to sit 26 0 2. 
+
+Speaker 5 (27:35)
+It's a yes, yeah. 
+
+Speaker 4 (27:37)
+Yes Yeah, E 26 0 2 yeah. 
+
+Speaker 5 (27:46)
+Yeah, yeah, and this is a new one, so the old one is actually this one. 
+
+Speaker 4 (27:52)
+Yeah, the old one is E1356. 
+
+Speaker 5 (27:56)
+Perfect, perfect. Okay, cool, so this is you also 
+
+Speaker 4 (28:01)
+That's right, Emily. 
+
+Speaker 5 (28:04)
+Who's do you have any of those? 
+
+Speaker 4 (28:08)
+We do have hardness. Yes, that's Emily. We do have tga, but family as well. 
+
+Speaker 4 (28:16)
+We also have hdt and we have israela. 
+
+Speaker 5 (28:20)
+Okay, well, what about those ones? 
+
+Speaker 4 (28:25)
+We do not have dnta. I don't know if Carla is running. Carlos teams running that 
+
+Speaker 2 (28:31)
+It is color those dta belong to color. 
+
+Speaker 5 (28:35)
+Okay, well, what about then? 
+
+Speaker 4 (28:39)
+Density density of a cured part 
+
+Speaker 5 (28:41)
+Both medals like those little metals 
+
+Speaker 4 (28:44)
+I'm going to say that's Eric and Alice. 
+
+Speaker 5 (28:48)
+That's who Eric canalis Eric, this guy, okay. 
+
+Speaker 4 (28:55)
+And yeah, and that might be the densimeter that you have below as well. 
+
+Speaker 5 (28:59)
+Yeah, yeah, so, but the weird thing is, you see here, oh no, it's good because I thought I had another okay world. And this one goes away. Well, okay. 
+
+Speaker 5 (29:13)
+So we have that guy here, what about you have a utm? 
+
+Speaker 4 (29:19)
+We do. 
+
+Speaker 5 (29:20)
+But you do just need to work composite, as well. 
+
+Speaker 4 (29:23)
+I believe we also do composites, yeah. 
+
+Speaker 5 (29:26)
+Well, you're going to do composite, I don't think 
+
+Speaker 4 (29:29)
+Okay, so there's tensile flex compression tensil. Yeah, flex compression, yeah, that should be all Emily, okay. 
+
+Speaker 5 (29:38)
+And the folk, just 2 seconds for the composites, you guys are looking to buy like a new load, I think the one that you have, I mean, the composite, you all need to pull way harder, and I don't think the current utm is able to once you run the test, you know, full composite, because of the composite nature right? But this is you also, you guys are looking 
+
+Speaker 4 (30:05)
+Yeah, that's in development. 
+
+Speaker 5 (30:06)
+Okay, okay, cool. 
+
+Speaker 4 (30:08)
+So you have 
+
+Speaker 5 (30:12)
+So where is this? Oh, what about this one? Will 
+
+Speaker 4 (30:18)
+That she wants to fracture toughness. I can't say that I have any information on the Okay. 5528. 
+
+Speaker 4 (30:30)
+Is that also using A? Utm? 
+
+Speaker 5 (30:33)
+I don't know. 
+
+Speaker 4 (30:37)
+2528. 
+
+Speaker 5 (30:44)
+Well, this one will be in ptl, as well as 
+
+Speaker 1 (30:48)
+So for the activities that don't yet exist in live vantage, what additional information do we need to get them into lab vantage? Oh, I mean that user or an sme, like, how can we progress those 
+
+Speaker 5 (31:03)
+Oh, yeah, yeah, yeah, yeah, we need, I think we need both analysts. And I would say sme. And we need, you know, all the all the classical master data, right? 
+
+Speaker 5 (31:18)
+Parameters output and 
+
+Speaker 1 (31:20)
+Okay. So in terms of prioritizing for the upcoming round Robin, if you scroll to the top, do all of the ones in the round, Robin, have SMEs, or are some of them missing. 
+
+Speaker 5 (31:30)
+I don't know where me saying we're missing, you know, we're missing But let's just finish these 2 brain, and then we can go get the remaining, so this one is, you don't 
+
+Speaker 1 (31:44)
+I think we're out of time unless oh I believe Miguel and senior can you stay on longer? 
+
+Speaker 4 (31:53)
+Yeah, that's fine. We kind of need iron this out a little bit. 
+
+Speaker 5 (31:57)
+So what about this one? You don't know, right this one? You don't know, so we'll, we'll follow-up and we try and figure this out. 
+
+Speaker 5 (32:08)
+Yeah, yeah, okay, what about rig test is something it's called friends wood. It's in. I don't mean a word that is, but Is it is yours? 
+
+Speaker 4 (32:27)
+I've never heard of the test. 
+
+Speaker 5 (32:29)
+Okay. 
+
+Speaker 3 (32:31)
+Fitch and friends would let me think who But where is maybe? In francewood, Texas, it 
+
+Speaker 5 (32:42)
+It's another place, right, yeah. 
+
+Speaker 2 (32:44)
+That's 
+
+Speaker 3 (32:45)
+Yes It's a small site that doesn't look like a site. It looks like Some warehouses put together I think chillsona. Maybe the person this way? 
+
+Speaker 3 (33:07)
+Yes, they may be either that person or Carla, are the first lines for the labs in In friends with 
+
+Speaker 5 (33:20)
+Well, I'll try to figure out also who uses that and what for and what's 
+
+Speaker 2 (33:27)
+Carla Dickinson, I don't think she has anything to do with French. 
+
+Speaker 5 (33:35)
+Oh, okay? Oh 
+
+Speaker 3 (33:36)
+Okay, the name I need to join 
+
+Speaker 5 (33:37)
+On your side, yeah, we'll put her up, so if we go back up Do you have analysts or contact that? You know, of four The ones that have your name here. 
+
+Speaker 2 (34:00)
+Does that organize the 
+
+Speaker 5 (34:03)
+This one. 
+
+Speaker 1 (34:04)
+What is the difference between analysts and contact here? 
+
+Speaker 5 (34:07)
+I think the analyst is more like the analyst on Emmy's side and the contact, maybe anybody you know, it can be a request, or it can be an sme, it can be whoever I mean, it's very big another way to fund, you know, I mean, because I don't really like when we have like V we have it 20000 times so I don't know if she's gonna know everything I don't know, but at least we haven't, but that's AI know Dustin, for example, is a requestor long dog. She's actually an analyst. Yeah So what about those ones? 
+
+Speaker 2 (34:54)
+Who were in that test? 
+
+Speaker 5 (34:56)
+Sorry. 
+
+Speaker 2 (34:57)
+For Pierre, casting radio C that Michael Econ 
+
+Speaker 5 (35:04)
+Michael Watts. 
+
+Speaker 2 (35:06)
+He can't. AK OMG yes. 
+
+Speaker 5 (35:14)
+Okay, so all and all those are those are all in ptl. This one? This new method will at least it will be I guess. 
+
+Speaker 5 (35:26)
+So I use Michael for all. 
+
+Speaker 4 (35:30)
+I don't know, no, no. So For the neat and then the new methods, it would be Michael. For hardness, sure, D would you say that's Karina, Emily or Karina karina with AK yeah, will Cox. 
+
+Speaker 4 (35:54)
+Cox XX. That's yeah, tga, I would. I would say, breonna is probably a better contact for them. 
+
+Speaker 2 (36:06)
+What TGI thought? Oh, that's 
+
+Speaker 4 (36:10)
+I mean, yeah, it's a bri. A. Una. 
+
+Speaker 4 (36:23)
+Yeah 
+
+Speaker 5 (36:24)
+And we can't give more than one I mean, we'll figure it out, right? I mean, there is Brianna, and someone else 
+
+Speaker 4 (36:32)
+You won our last name or Mackenzie. 
+
+Speaker 5 (36:35)
+Tell me the yeah, to 
+
+Speaker 4 (36:37)
+MMCKENZ. I. That's Emily at erson. 
+
+Speaker 4 (36:45)
+No, it's it's the same person, it's the same person it's just the last name in case you guys need a finder. 
+
+Speaker 5 (36:52)
+Yeah, okay, cool. What about the hctn, notch? 
+
+Speaker 4 (36:59)
+Emily, are you putting for htt, Brian? 
+
+Speaker 2 (37:04)
+It's Brian, the notch is Jason? 
+
+Speaker 5 (37:15)
+I'm not too worried about those ones because those are classical, I would say I doubt there's anything to do. Those are old. I mean, there's nothing different. 
+
+Speaker 5 (37:30)
+For proxima, you see what I mean, so I think there's nothing there won't be anything to do unless I'm wrong. But So it's a Brian and Jason, what? 
+
+Speaker 4 (37:43)
+And okay, yeah. Wil C UT. Our double LS are 
+
+Speaker 5 (37:52)
+Okay. Okay, and Jason. 
+
+Speaker 4 (37:56)
+I stuck away. As you QQQ8 Brian's name is also spelled a little Y. 
+
+Speaker 5 (38:07)
+Okay. Okay. What about those ones utm? 
+
+Speaker 4 (38:18)
+Carina. Is that okay, Emily? 
+
+Speaker 5 (38:25)
+Karina. 
+
+Speaker 4 (38:28)
+Yes, Karina. 
+
+Speaker 5 (38:31)
+Okay. Okay, well we get it all family. Okay. 
+
+Speaker 2 (38:41)
+Good. You talk about I know that in ptl, they do have a hunter collar testing, and I don't know if proxima, submit sample to that lab or not. 
+
+Speaker 5 (38:55)
+What Is the What is the lap? 
+
+Speaker 2 (38:58)
+It's for Eric's canala's lab, and they do have hunter color testing the call of testing, but the bread isn't 
+
+Speaker 5 (39:11)
+Okay, I think it will depend on the method that is being used. I know if it's, if it's the one I'm thinking about, I'm going to put here or and we'll figure out, just or is his name, Eric and I will figure this out. Because I think this is the estmd 1500 But since I'm not sure, we'll figure out 
+
+Speaker 2 (39:41)
+Yeah, the color testing the coloring major I think for supporting codings panels, right? But the hunter collar machine that they have in ptl, I believe that they testing some pellets. 
+
+Speaker 5 (40:00)
+So 
+
+Speaker 2 (40:01)
+So I'm just want to read it up. Let you know that the difference between the 2 and I still read my guests. 
+
+Speaker 5 (40:08)
+Yeah, I think it's known of them. Actually, I think it's for the it's for the Cotter of the resid. So it's, it's not a solid state, it's it's liquid. 
+
+Speaker 5 (40:26)
+The one I'm talking about, so I don't know Okay, I'm gonna, I'm gonna pull. Which application? When I was in But as in a low Well, we don't have pallets here, so Okay, we'll, we'll figure out okay. 
+
+Speaker 5 (40:52)
+Yeah, because there is also And/or etno okay, okay, okay. Okay. We're good. 
+
+Speaker 5 (41:07)
+Spencer. 
+
+Speaker 1 (41:09)
+I think so. So. It seems like the next step is going to be finding those rows that are through. 
+
+Speaker 1 (41:20)
+What 32, the ones that are being included in the round? Robin, prioritizing, those And It's figuring out well, now, we know who the contact is for all of Emily's work area, so reaching out to those guys and then finding the master data for activities that don't exist yet. So the ones where column M is blank. 
+
+Speaker 1 (41:46)
+Do I understand correctly? Yeah. Okay. 
+
+Speaker 5 (41:53)
+Good, and then there will be back-and-forth Emilio. Miguel, I mean, we're gonna need the, we need to check, you know, if we have clear SOPs, and so on and so on, right? So well. 
+
+Speaker 1 (42:11)
+How has that process been working? Because you said, yeah, I know you've been doing a lot of that, and I guess, Miguel, you've been participating in that process too. How's that going? 
+
+Speaker 3 (42:22)
+For Emily's area, Miguel has done the majority of the work. I don't know if I've created anything for your carrier. 
+
+Speaker 4 (42:30)
+I think one of the challenges was the master data for some of the ones that we talked about, like, yeah, S and like cathodic despondent. The other challenge is the, like the utm testing, like we don't have a lot of the fixtures, so it's kind of hard to get master data, right? Because we don't have anything to generate uh U. 
+
+Speaker 4 (42:53)
+For the viscosity tests We have most of the master data is just I don't think we have actually rammed the apparatus in the X lab so I don't know if anything has changed. 
+
+Speaker 3 (43:05)
+So I would say for those on this list or any list we may want to label those in development or you know, not start it or whatever the case is for each one. So we'll know that it's not just the master data that we're missing. It's the actual test is not Available yet? 
+
+Speaker 5 (43:29)
+Yeah, yeah, the composite one. For example, I know that There's a need for an equipment change, so this one I know. So it's not 
+
+Speaker 3 (43:45)
+Yeah, but Laurent, it's best for like, for Miguel or Emily, or someone from that group to give us that information to say, like, what Miguel just told us that way, we're not trying to chase down master data when the test is not even functional, so because he has like a lot of the things that have the master data available. He's already created the activities and stuff, so If it's not anything that Miguel, nor I can do to get it in production, then we need to make sure that that is known by whomever else sees these spreadsheets. 
+
+Speaker 5 (44:30)
+Yeah, yeah, so so I'm adding here kind of readiness or something, and we can say, if it's what's not ready right. So we don't have to. So here I could know, I mean need equipment, I just couldn't. 
+
+Speaker 1 (44:46)
+But don't you need that to be ready to do the round Robin? But 
+
+Speaker 5 (44:52)
+Oh, no, because for the run Robin, we're going to use a third party for this one. I see how you go. Yeah, yeah, because when you see it here, this is this is the third party here yeah, yeah, yeah. 
+
+Speaker 3 (45:07)
+Okay, so those are not a pride, well, even if they were priority, we can't do anything with them, that that's what I want to make sure that is flagged that it's not anything that on our end that 
+
+Speaker 5 (45:20)
+Yeah, but on my side I need to because then I'm going to go and push the host to get what they need because it's been quite some time that I think we the business has been asking for those to be in detect, and I don't know where it's being blocked. I mean, I don't know if it's a financial, I think a new headline for those utm is like a 100 KI don't know if this is the problem or so, I'll follow-up also on that. Yeah 
+
+Speaker 1 (45:57)
+But so for the other ones that don't have that blocker, sounds like Laurent, you and Miguel work together to define everything and get it into lav vantage. It was 
+
+Speaker 5 (46:12)
+I guess it's either Miguel or Well then I should use Miguel as contact. But yeah, we're gonna need to figure out. For the missing ones right? 
+
+Speaker 5 (46:26)
+For example Uh. 
+
+Speaker 1 (46:31)
+Like the first row. Yeah, that 
+
+Speaker 5 (46:33)
+Well, this is Matt. Okay. For example, this one, well, okay this one, yes, because I think they asked, actually. 
+
+Speaker 5 (46:43)
+That they're going to both so 
+
+Speaker 4 (46:47)
+So for that one, put one0522. 
+
+Speaker 5 (46:51)
+Oh, it's an acceptance or 
+
+Speaker 4 (46:54)
+It's in production. I think, by because you have new method right? So I know that proxima has been doing a tg a certain way, and then now, how they have a new way of doing it so yeah. 
+
+Speaker 5 (47:07)
+And there was, I mean, I know they were using a DSc, but then they were using the modulated dse or 
+
+Speaker 4 (47:13)
+Yeah, it's the same equipment the same dse. 
+
+Speaker 5 (47:16)
+Merits, modulated, or 
+
+Speaker 4 (47:18)
+Yeah, that's right, that's exactly right, it's modulated. The new method is modulated, yeah, yeah. 
+
+Speaker 5 (47:23)
+Okay. Okay, which one we had, because those ones have already is we're talking about, okay, those ones, those are the ones that we don't have. But I mean this one I don't know how we can have. 
+
+Speaker 5 (47:41)
+Oh, this is the iss. So this one is more for the The intrayer Strength, so this one I think may work this one. Basically, there's not the equipment ready, so it's normal. 
+
+Speaker 5 (48:02)
+This one's to this one. Yeah, we'll need to follow-up on those. Yeah, right? 
+
+Speaker 4 (48:09)
+Yeah, the pull off for both the coatings and the oil and gas. Yeah, for sure. I don't have any master data on those 
+
+Speaker 5 (48:18)
+Yeah, no worries, other unfollow. We knew on those ipod. 
+
+Speaker 4 (48:24)
+I will say that is that which is that dry heat. I don't know I don't know what that is, but instead of like, a specific oven or I believe. Do you know? 
+
+Speaker 2 (48:34)
+I believe so, that is not our one testing. 
+
+Speaker 5 (48:38)
+There is what? What you said? 
+
+Speaker 2 (48:44)
+It's open, it's yeah, we use the oven to put the panels in the oven. 
+
+Speaker 1 (48:51)
+Was that a make or a test? 
+
+Speaker 5 (48:55)
+That sounds like curing or aging or Yeah, well, we'll, I will. I will follow-up on this one. This one I will, I will. 
+
+Speaker 5 (49:07)
+Yeah like me? I'm changing, I'm in a good lawn. Were those? 
+
+Speaker 5 (49:16)
+Those ones. Wheelchick, also negal, you 
+
+Speaker 4 (49:22)
+So time to hard time to touch, I'm not sure the water immersion test. I'm not sure if that's the one that uses the polyscience bath, but Emily, I don't know if you're aware of the water emergence test. 
+
+Speaker 2 (49:39)
+Second water emotion, if this one is maduro, there is the water bath that they have in the X lab with the leave it in the hood, so that is correct, as is our, we can talk with Jose sings hit the supporting Madura in the past and dress for that test into Emilio's. What an emotion is and what time to hard time to touch? We recently just get trained on it. 
+
+Speaker 2 (50:14)
+I don't know we have procedure yet, but that is always well, but we need to talk with Emilio. Okay, so Tom to burn and time to touch you when you say Jeff Kay. Yeah, it should be my or so that's gonna be Emilio. 
+
+Speaker 5 (50:35)
+Who's the millionaires? 
+
+Speaker 2 (50:37)
+And it's under my team, but the analysts will be amelior Em IL. 
+
+Speaker 5 (50:44)
+My reading Jeff, yes. 
+
+Speaker 4 (50:50)
+Palomo. D-Day. It's me Palomo. 
+
+Speaker 5 (51:01)
+Okay. Okay. Okay. 
+
+Speaker 2 (51:08)
+Okay, hi, motion should be Amelia as well. Not the 
+
+Speaker 5 (51:16)
+Okay. And the other ones there is a lot of follow-up on these ones, you know which follow-up. I mean Yeah, waiting to figure out a little bit more about those. 
+
+Speaker 5 (51:31)
+Yeah 
+
+Speaker 4 (51:31)
+So Laurent, for the time to hard time to touch an adhesion. You want me to follow-up with Amelia on those too. 
+
+Speaker 5 (51:37)
+Yeah, chick tick yeah, I mean, yeah, yep, yeah, please. 
+
+Speaker 4 (51:41)
+Okay, I know the top ones are a little bit more priority because of round Robin, but I'll follow-up with him. 
+
+Speaker 5 (51:47)
+Okay. Good. Good good, good, good. 
+
+Speaker 5 (51:52)
+And And one thing that we're going to have to check you see here we do have some sample prep activities, and I put here a sample prep, so I need to push you know, to push those ones where they correspond. If there is a sample prepped, actually, we will need to figure this out. 
+
+Speaker 1 (52:22)
+Laurent, can you share this list maybe with Miguel at least so he can help clarify if sample prep is necessary for some of these additional activities and in his area and Emily's area, and then that can also help Miguel, you know, that way you have a document 
+
+Speaker 5 (52:44)
+You carry, that'sn't for crowd. I mean, I'm gonna send this list, so those ones are the clean ones this one, I'm gonna consider it clean, many of the other things I keep on the consolidating, so this one, for example, I'm killing it, it's already in there, so it's it's It's out. And then this is like some some other master data. 
+
+Speaker 5 (53:15)
+So okay, okay, yeah, I 'm gonna send you these and that's it. That sounds good. Thank you a lot. 
+
+Speaker 1 (53:34)
+Right, thanks, everyone really productive discussion. 
+
+Speaker 5 (53:38)
+Thank you, thank you, thanks, thanks, bye, bye, bye bye. 
