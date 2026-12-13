@@ -1,0 +1,785 @@
+EXXONMOBIL CAREER PLANNING
+Spencer Morris and ChatGPT
+
+This transcript covers the conversation through the request for text exports.
+Spencer’s messages are reproduced from this chat. ChatGPT’s responses and
+progress updates were assembled from retrieved passages. Some wording,
+formatting and citation details may differ from the original. Document and
+source links have been restored where possible. The two PDF texts are
+provided separately.
+
+========================================================================
+01   SPENCER
+========================================================================
+
+I want you to consider all of the context that I've provided you over the years about who I am, and in particular my interests, my career interests, my career history, what my capabilities are, the skills that I have, the things that I find interesting, the jobs that I've had in the past, the work experiences I've had, the education experiences I've had, etc. There's a lot there. I've shared with you a lot of information over the years about my interests in astronomy, for example. I've shared a lot about different job roles, starting as a technician in the microscopy lab, doing manufacturing support, coordinating with our customer-facing folks, having a global coordination role, rolling out the LIMS, the LabVantage LIMS, going back to grad school for the data science master's. I shared with you all of the projects that I did in those classes. I shared with you things that I liked and disliked about those classes. I shared with you my recent AI scientist role in the LCS organization and then most recently this new role that I took as kind of a LIMS application ecosystem lead. There's a lot there. You also know my interests, things that I've said that I'm interested in. You know, I've explored different possible jobs outside of ExxonMobil. And you've also heard me complain about the things that I don't like. And I think that's important too, right? It's important to contextualize what I say I like, but also what I say I don't like and what I don't say that I don't like. And also what I don't say that I do like. I need your help to frame it all. And process it all. And I need your help to contextualize it all, particularly in the context of these job roles that I recently had you update in my career dossier, right? Because that is a, those job roles have very specific measurables. They have descriptions. They have work experiences. They have skills. And I want you to help me kind of figure out like of those job roles that I shared with you, analytics advisor, applied physics scientist, research IT architect. There were 18 of them. I want you to help me, and maybe there are even more in that dossier. I don't know. But I want you to help me understand what is the end goal of my career, right? I'm literally being asked that at work. I need to provide them an answer. They want me to tell them my ultimate career objective job role, including the role itself as well as the level, right? And presumably my level will be either advanced, expert, or senior expert. Because that's the track I'm on So I need your help. Like, what do you think I should be shooting for ultimately at ExxonMobil? And the thing is I can always change my mind, and that's fine. But the other thing is each of, each of those roles has measurables. And so I want, I want to find the right role for me that has the right measurables, things that I can actually achieve over the rest of my career. Because I'm going to need to make a plan to get to my ultimate role. And that plan is going to require planning out the roles that I will have along the way, right? What is my next role? Which will last between two and four years? What's the role after that, which will last between two and four years? What's the role after that, etc.? Until I get to my final role, my final objective role. And so I really need to start with what is my final objective role? Where do I want to end up? What do I want to end up doing? I'm 41 years old. I've got at least, the way I see it, I've got at least 15 years left at ExxonMobil before I retire. So there are a fair number of roles available for me. You know, I've talked recently with a lot of people. And one thing that they always tell me is I've got a lot of runway. So it means I've got a lot of time. And I've been doing well enough that I can try different things out along the way to accumulate the work experiences and skills that I need to achieve my destination. But I kind of need to know what that destination is. Where am I trying to go? And then once I know where I'm trying to go, then I can figure out the details of how I get there. How do I, what roles will I need to have along the way to acquire the work experiences and skills that are required for my ultimate end objective role? So I kind of need you to help me contextualize this all, you know? What are my experiences? What are my capabilities? What are my work experiences? What are my skills? Are those work experiences within research or DSDA, digital science and data and analytics? Or rather digital data science and analytics, I think is what it is, DSDA. Anyway, whatever it is. Because that matters too, right? Where those work experiences are acquired. But ultimately I kind of need to figure out what my end objective job role should be for me. And I need you to help me look through all of those job roles that I shared with you. Think about the descriptions, think about the different levels. Think about my interests. Think about my real interests. Think about my implied interests. Think about my real complaints. Think about my implied complaints and dislikes. And help me, help me plan this out in a way that I am most likely to be successful in obtaining that end objective, but also successful in getting there, but also successful in loving it when I do get there. So can you do that for me? Can you think about all of that context? And that is a lot of context. It is a lot. I provided you my career dossier. There's all of my education stuff, there's all of my like resume stuff. There's all of the context that I've informally provided you throughout the years about my interests. And I want you to really review it all, you know, think about it all. And I'd like you to come back to me with your recommendation about maybe let's say the top three or four ultimate job roles that you think I'm probably most amenable or likely to achieve and agree to and love, truly love, not just imagine that I'll love it. But help me, help me figure out what that should be. And not just the job roles themselves, but also, you know, the level. What should I be targeting? You know, I'll be honest with you. My current, my organization currently believes that the highest level I'll achieve, at least on paper, is advanced. I'm already advanced. You know, I'm already the, my current job role, for example, is the digital business product management advisor at the advanced level. That's my new LIMS related role. I think I could get at least to expert there. But so I mean I'm just, I'm just being transparent with you. That's what, that's what it is on paper right now. That doesn't mean it's a real limitation. I could do anything. I could put any role that I want, any level that I want. But I want your help in figuring out what the right ones are. So if it's advanced, fine. If it's senior expert, fine. You know, maybe one day I'll come back and say I want to do something in management too. Again, I may change my mind. But I'd like your help in distilling that information, processing it, and coming back with that recommendation of the top three or four job roles with levels that you think I should put down because I'm going to have to develop a whole plan around how to get there in order to meet the required work experiences and skill levels. So help me think about this. And I want to hear your opinions about why. You know, what are your rationales? What are your justifications? So do that. Think about it carefully. This is extremely important for me. This is extraordinarily critically important for me because this is really a pivotal moment in my career when I need to plan, plan this out. And again, I could change my mind. But I really need your help to think very deeply about this and evaluate all of the information that I provided you over the years, which is probably gigabytes worth of information at this point, I would assume. And really think about it. So take your time. Really take your time. And work through this question with great thought, with expansive, comprehensive perspective. But also detail-oriented perspective. And I want you to do it with a critical perspective. And I want you to help me crystallize that information and clearly communicate your thoughts back to me. If there's any additional information that you think is absolutely necessary for you to perform this task, then ask me for it. If that means finding, you know, more information about the IDP career stuff, I guess I can do that. That is a very painful process, so I would prefer not to. But if it means answering questions, okay. Sure, I can do that. But I actually, you know, I want you to, I I want to limit the bias that I introduce. Because I really want a holistic perspective on this. And I'm giving you a lot of biased perspectives at fleeting moments throughout the years. So I would hope that you can consider those perspectives and really create like a comprehensive, holistic recommendation. Please proceed. Again, take your time. This is so important for me that it is not something that I want you to rush. Take your time. Think about all the information. Think about it all again. Sanity check yourself. And yeah, I'd like you to come back to me with that recommendation
+
+========================================================================
+02   CHATGPT  /  Progress update
+========================================================================
+
+I’ll start with the current dossier, then check it against your earlier accounts of the work you enjoyed, the work you found draining, and what others saw you do well. I’ll evaluate the role and level together, including what you’d have to spend the next 15 years doing to qualify.
+
+========================================================================
+03   CHATGPT  /  Progress update
+========================================================================
+
+I found 18 roles with 70 detailed levels, plus five older entries with less detail. The catalog names the work experiences for each level, but it doesn’t say which are mandatory or where they must be earned. I’ll keep that distinction clear so the plan doesn’t assume you’ve already earned credit or need a transfer you may not need.
+
+========================================================================
+04   CHATGPT  /  Progress update
+========================================================================
+
+Your December 3 conversation with Claudia helped clarify the choice. You described wanting to use laboratory measurements to model material properties and guide discovery. I also found a 2019 note where you were already weighing how much you enjoyed designing LIMS against the parts of rollout you found less appealing. I’m using both to test what you’d want to keep doing once you’re senior.
+
+========================================================================
+05   CHATGPT  /  Progress update
+========================================================================
+
+I found a planning gap worth flagging. The catalog lists Technology Program Development for AI Scientist at Expert, but it’s absent from both your current Advanced product role and AI Scientist at Advanced. I’ll show how to seek that experience in the work itself and what still needs confirmation from the Expert guide.
+
+========================================================================
+06   CHATGPT  /  Progress update
+========================================================================
+
+The two strongest contenders pull in slightly different directions. Computational Materials Scientist describes the work you’ve said you want most directly. AI Scientist has a closer match to the technical skills you’ve already chosen to develop. I’m working through what would make me favor one over the other, including how much simulation research or AI methods research you’d actually enjoy.
+
+========================================================================
+07   CHATGPT  /  Progress update
+========================================================================
+
+I’m putting the candid comparison and the 15-year route in a private report. I’m also drafting a separate one-page version for Claudia, so you can explain the objective and ask for a concrete development opportunity without sharing the personal assessment.
+
+========================================================================
+08   CHATGPT  /  Progress update
+========================================================================
+
+The comparison is complete. I’m checking the recommendations against the exact catalog wording and your recorded self-assessment, especially where they use different measures. I’m also checking that the one-page proposal stands on its own and keeps the private discussion of role fit separate.
+
+========================================================================
+09   CHATGPT  /  Reply
+========================================================================
+
+Spencer, I would put down **Artificial Intelligence Scientist – Expert** as your ultimate career objective at ExxonMobil.
+
+But I would attach a very specific professional ambition to that selection. I would pursue a career as a scientific machine learning specialist who uses experimental measurements, physical understanding and computational models to accelerate materials discovery and development.
+
+I think that distinction is extraordinarily important for you. You have already experienced what happens when the words *Artificial Intelligence Scientist* describe a job that bears relatively little resemblance to the work that motivated you to pursue data science in the first place.
+
+I've prepared two documents for you.
+
+- **[Spencer_Morris_Career_Decision.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-24bd69b2ab10819192010dca31b8616c_003bcb453bd881918146e25267e770a1&account_id=personal)** — My 12-page private assessment, including all 18 roles, the detailed proficiency requirements of the finalists, your experience history, a proposed 15-year trajectory and the reasons I might be wrong.
+- **[Spencer_Morris_IDP_Proposal.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-592454edcbfc8191b730200db563de96_003bcb453bd881918146e25267e770a1&account_id=personal)** — A separate, one-page professional proposal suitable for discussing with Claudia.
+
+I reviewed the latest version of your career dossier, encompassing **18 detailed job roles, 70 tiers, 480 responsibilities, 363 skill-proficiency mappings and 280 work-experience mappings**, along with the older role records. I also revisited your historical performance feedback, education, external career explorations, personal correspondence and earlier conversations. I even found your December 3 career-planning discussion with Claudia. I don't have a complete replay of every conversation we've ever had, and some of your historical coursework reflections remain inaccessible. Nevertheless, I found enough independent, longitudinal evidence to reach a fairly strong conclusion.
+
+# 1. My four recommendations
+
+These are ranked by my judgment of the combination of intellectual fulfillment, demonstrated aptitude, realistic attainability, sustainability and enjoyment of the journey.
+
+| Rank | Ultimate job role | Level | Intellectual fit | Attainability over 15 years |
+|---|---|---|---|---|
+| **1** | **Artificial Intelligence Scientist** | **Expert** | Exceptional, in scientific R&D | Credible with deliberate development |
+| **2** | **Computational Materials Scientist** | **Advanced** | Exceptional | Credible with a technical transition |
+| **3** | **Analytics Analyst** | **Expert** | Very high, in the right setting | Strong |
+| **4** | **Digital Business Product Management Advisor** | **Expert** | Moderately high, conditional | Strongest |
+
+The first two are very close. I could make a compelling argument for either one being your destination.
+
+The fourth is probably the easiest to construct a convincing advancement case around today. It is also the one I would be most cautious about committing the remainder of your career to.
+
+# 2. What I think I have learned about you
+
+I want to start here because this is where I believe the most important insights are.
+
+## You have been pursuing essentially the same intellectual ambition for years
+
+One of the most revealing documents I found was your [September 2022 statement of purpose](https://mail.google.com/mail/u/?authuser=jspencermorris%40gmail.com#all/1833d8316e0e8fec), written before Berkeley, before LCS, before your AI Scientist designation and before the recent difficulties at work.
+
+You opened with these words:
+
+> I am a professional physical scientist with a passion for measurement systems and the use of data-driven methods to develop knowledge about materials.
+
+You subsequently described the limitations imposed by small experimental datasets, your motivation for implementing LIMS, the opportunity to obtain higher-quality data, and your ambition to become a technical authority in chemometrics and multi-image analysis.
+
+**You were describing almost exactly what I would recommend for you today, four years ago.**
+
+Consider how consistently that theme appears throughout your life.
+
+| Period | What you pursued | What I think it reveals |
+|---|---|---|
+| Northeastern, QD Vision and Rice | Physics, mathematics, quantum-dot devices, instrumentation, experimental research | A fundamental curiosity about physical reality |
+| Early ExxonMobil | Microscopy, morphology, sample preparation, image analysis | Enjoyment of extracting information from physical measurements |
+| Manufacturing and customer investigations | Hypothesis development, root-cause analysis, combining analytical techniques | Enjoyment of scientific detective work |
+| Global coordination and LIMS | Data structure, harmonization, instrumentation, workflows and integration | A desire to make complex scientific information coherent and useful |
+| Berkeley | Astronomy, materials, spectral data, satellite imagery, computer vision, machine learning | A deliberate effort to acquire more powerful investigative methods |
+| CCS100 | Probabilistic modeling, uncertainty, economics and scenario analysis | An expansion of your quantitative reasoning and decision-making capabilities |
+| Current Research assignment | Laboratory data foundations and application harmonization | An opportunity to reconnect your computational training with your original scientific domain |
+
+Your formal CareerConnect interests independently corroborate this pattern. By early 2025, you had already documented three professional interests — computational and data science, characterization and materials science, and technical software and data foundations. What is striking to me is how these interests converge.
+
+I think you have spent much of your career acquiring different pieces of the same capability.
+
+## Astronomy is particularly revealing
+
+In April 2025, you described your Keck Planet Finder work as **“the most interesting thing I’ve ever worked on.”**
+
+I take that seriously.
+
+I also considered what you were actually doing. You were investigating radial-velocity calibration, unexplained error distributions, instrument behavior, correlations between sensors and the possibility of daily environmental effects. You were trying to understand what was physically happening behind the numbers. That distinction tells me something important about your interests.
+
+Yes, you love astronomy. You also appear to derive enormous satisfaction from encountering an unexplained phenomenon, collecting evidence, developing competing hypotheses, investigating them computationally and arriving at a deeper understanding.
+
+You exhibited remarkably similar behavior when working through questions involving SIMS measurements, NMR composition, variable numbers of replicates, measurement uncertainty and polymer characterization.
+
+I suspect you could experience much of the intellectual satisfaction of your astronomy work within ExxonMobil, given the right scientific environment.
+
+## You enjoy collaboration more than your recent experiences might suggest
+
+I would resist characterizing you simply as an introvert who needs to work alone.
+
+Your employment history contains substantial evidence of:
+
+- Cross-functional scientific collaboration.
+- Customer engagement and technical consulting.
+- Global coordination.
+- Informal leadership and mentorship.
+- Translating complex technical subjects for others.
+- Building relationships across organizational boundaries.
+
+Your 2026 knowledgeable-others feedback specifically recognized your analytical rigor, listening, handling of assumptions, reliability and ability to transfer knowledge. My interpretation is that **you enjoy collaboration when it serves a meaningful intellectual purpose and you have a legitimate sense of ownership over the problem.**
+
+You appear to have considerably less appetite for sustained interpersonal negotiation, competing demands, ambiguous authority, unnecessary urgency and being publicly accountable for decisions you have limited control over.
+
+That has substantial implications for choosing between scientific leadership and product leadership.
+
+## Your relationship with LIMS is more complicated than it appears
+
+I found a particularly valuable [personal note from March 2019](https://mail.google.com/mail/u/?authuser=jspencermorris%40gmail.com#all/1696502f6447dd67).
+
+You wrote that you genuinely enjoyed much of your job and wanted to retain the opportunity to shape how the organization conceived of ordering and accessing data.
+
+In the same note, you expressed reservations about training people, concern about a crisis-driven alternative assignment, and some growing boredom with analytical chemistry.
+
+Then, almost immediately, you began developing a detailed proposal for redesigning how LIMS represented complex experimental activities.
+
+That last part is especially interesting to me. You were voluntarily thinking through a difficult information-design problem in considerable detail.
+
+Fast-forward to September 2026. You described how the previous LIMS assignment had ultimately become exhausting through decision-making, conflict, technical underutilization and being the face of an unpopular product.
+
+Both accounts are credible.
+
+I think you genuinely enjoy designing scientific information systems. I am less convinced that you enjoy the full organizational responsibility of managing those systems indefinitely.
+
+And your [March 2026 correspondence with Periodic Labs](https://mail.google.com/mail/u/?authuser=jspencermorris%40gmail.com#all/19cc3ecb44951944) reinforces this distinction. You specifically redirected that conversation toward experimental workflows, data quality, downstream modeling and the tools scientists interact with.
+
+There is a very consistent preference here.
+
+# 3. Why Artificial Intelligence Scientist – Expert wins
+
+**Capability:** Data Science, Digital & Analytics (DSDA)
+**Job group:** Computational & Data Sciences
+**Specialization:** Artificial Intelligence
+**Objective:** Expert
+
+The catalog's Expert description involves identifying significant opportunities, leading challenging AI solutions, conducting innovative research, developing technical practices and mentoring junior scientists. That combination is attractive because it offers a path toward genuine intellectual authority while retaining substantial technical involvement.
+
+### How achievable are the measured skills?
+
+| Measured skill | Advanced | Expert | My assessment of your development challenge |
+|---|---:|---:|---|
+| Applied Software Engineering for Data | L2 | L2 | Achievable. Your CCS experience materially strengthened this foundation. |
+| Bayesian & Causal Inference | L1 | L2 | Significant development opportunity. Particularly relevant to your scientific interests. |
+| Deep & Reinforcement Learning | L2 | L3 | Substantial gap. Requires purposeful specialization and applied experience. |
+| Machine Learning | L2 | L3 | Ambitious and highly aligned with your interests. |
+| Mathematical Framing of Business Problems | L2 | L3 | One of your most promising strengths, especially after CCS. |
+
+These are the catalog's proficiency levels for the respective tiers. I compared these against Meenakshi's more granular competency framework and your recorded self-assessment.
+
+The latter contains an especially useful clue.
+
+| AI specialization | Recorded L1 progress | Recorded L2 progress |
+|---|---:|---:|
+| Computer Vision | 100 | 49.5 |
+| NLP / Generative AI | 86.6 | 33 |
+| Autonomous Reasoning & Planning | 33 | Unrecorded |
+| Time Series | 22 | Unrecorded |
+
+These are your historical self-assessment scores for coverage of individual proficiency definitions. They do not represent certified competencies or probabilities of advancement. My proposed specialization strategy for you would be:
+
+- **Primary specialization — Computer Vision**, particularly quantitative microscopy, morphology, multispectral imaging and physical characterization.
+- **Secondary specialization — NLP and Generative AI**, particularly scientific information extraction, experimental records and research knowledge.
+- **Supporting depth — Bayesian inference, uncertainty quantification and statistical modeling**, which would differentiate you from many conventional AI practitioners.
+
+You have a genuine competitive advantage here. Someone can acquire computer vision skills without ever operating a microscope. You have experience understanding how the image was physically generated, what artifacts might be present, what sample preparation did to it, and which features might have scientific significance.
+
+That combination is valuable.
+
+### Why Expert instead of Advanced?
+
+Advanced is a meaningful accomplishment in this discipline. You have not yet established all the professional evidence I would want to see for Advanced AI Scientist, irrespective of your current Advanced product-management designation.
+
+However, you have approximately 15 years.
+
+Your trajectory already demonstrates considerable capacity for reinvention. You went from laboratory technician to scientific specialist, global implementation leader, graduate data science student, computational modeler and now application ecosystem lead.
+
+I think Expert is a **credible developmental ambition** if you deliberately accumulate scientific ML research, methodological innovation, technical mentorship and independent problem ownership.
+
+It will require more than completing courses or accumulating projects. You will eventually need to demonstrate that other scientists benefit from methods and technical judgments you originated.
+
+### Why I would hold off on Principal or Senior Expert
+
+Interestingly, AI Scientist – Principal has the same five measured proficiency levels as Expert in your catalog.
+
+The distinction is substantially in the responsibilities, including multidisciplinary leadership, senior stakeholder engagement, external scientific presence and additional experiences.
+
+Senior Expert introduces L4 requirements in machine learning and deep and reinforcement learning, alongside broader strategic and organizational influence. I would revisit those levels once you have experienced technical leadership at Expert scope.
+
+I see considerably more evidence that you want to become an outstanding scientist than that you want to spend the latter portion of your career shaping enterprise AI strategy.
+
+# 4. Why Computational Materials Scientist – Advanced nearly wins
+
+This is the most difficult decision in my assessment.
+
+If I were choosing solely on the basis of the description of the work you would most enjoy doing on an ordinary Tuesday morning, **Computational Materials Scientist – Advanced might be my first choice.**
+
+Its description explicitly incorporates physics-based and data-driven modeling, experimental data, collaboration with experimental scientists, materials discovery and the development of digital capabilities to make scientific data more accessible.
+
+It is almost uncannily aligned with the ambition you described to Claudia.
+
+The reason I place it second becomes apparent when examining the actual measurables.
+
+| Measured skill | Advanced | Expert | Senior Expert |
+|---|---:|---:|---:|
+| Compositional Representation of Complex Mixtures | L2 | L3 | L4 |
+| Computational Chemistry | L2 | L3 | L4 |
+| Hybrid Materials Modeling | L2 | L3 | L4 |
+| Materials Design | L2 | L3 | L4 |
+| Multiscale Materials Modeling | L2 | L3 | L4 |
+
+The Expert description also introduces considerable responsibility for simulation methodologies, advancing simulation tools, external research collaboration and advising the company on the capabilities and limitations of first-principles simulations.
+
+Here is where I deliberately became skeptical of the apparent fit.
+
+You have demonstrated sustained interest in **learning about materials through experimental data**. I have considerably less evidence that you would enjoy devoting the next decade to developing deep expertise in computational chemistry, molecular simulation and multiscale modeling.
+
+You might absolutely love it. We have insufficient evidence to assume that.
+
+This is also why I would select Advanced for this particular role. Advanced would already represent a substantial and intellectually rewarding transition into a specialized scientific discipline.
+
+**What would change my recommendation?** If you discover that ExxonMobil has Computational Materials Scientists whose actual assignments predominantly involve experimental data, machine learning, structure-property relationships and collaboration with laboratory scientists, I would seriously consider moving this to first place.
+
+I would happily recommend taking such an assignment before accepting another generic AI Scientist position.
+
+# 5. The two other finalists
+
+## Analytics Analyst – Expert
+
+This was something of a surprise.
+
+I initially expected Analytics Advisor to be the better fit. After comparing the responsibilities, I favor Analytics Analyst for you.
+
+At Expert, the Analyst explicitly creates, validates, manages and optimizes analytical models while providing technical leadership and setting practices. The Advisor places comparatively greater emphasis on business relationships, translating requirements, training and facilitating delivery. This could be an excellent destination if you discover that your greatest satisfaction comes from applying established quantitative methods exceptionally well to consequential scientific problems.
+
+It would also be a credible intermediate assignment on your journey toward AI Scientist.
+
+The principal risk is ending up in another environment dominated by urgent business analysis, reporting and incremental software maintenance.
+
+## Digital Business Product Management Advisor – Expert
+
+I believe this is your strongest immediate advancement opportunity among the four.
+
+Your previous LabVantage experience gives you an unusually extensive foundation. You participated in selection, design, global requirements alignment, testing, master data, integration, training, deployment and sustainment. Your own historical records describe a launch across four technology sites affecting more than 800 users. The Expert role elevates responsibility toward portfolio strategy, investment prioritization, governance, organizational adoption and benefits realization.
+
+There are no measured skills listed in the supplied catalog for any tier of this role. Expert maps Technology Deployment & Integration and Technology Program Development. You could become very good at this.
+
+My concern is that the responsibilities you would acquire with increasing seniority overlap substantially with the responsibilities that previously exhausted you.
+
+I would give the current assignment a fair opportunity. You have a different manager, a different organizational context, greater experience and a potentially more strategic remit than before.
+
+But I would want to observe your actual satisfaction over the next year before building your entire remaining career around it.
+
+# 6. Why several seemingly obvious roles didn't make my top four
+
+| Job role | My reasoning |
+|---|---|
+| **Characterization Scientist** | Your closest exclusion. Excellent historical foundation, but the Expert catalog lists eleven analytical disciplines at L3. I would reconsider it for an assignment explicitly centered on computational characterization. |
+| **Applied Physics Scientist** | Your educational identity makes this emotionally attractive. The actual catalog emphasizes recovery, subsurface physics, transport, sensing and geospatial monitoring. |
+| **Computational Scientist** | Attractive mathematical content, but significant emphasis on high-performance computing, numerical methods, parallel algorithms and multiphysics simulation. |
+| **Research IT Architect** | A logical progression from LIMS, with greater distance from scientific investigation and additional architectural, vendor and technology-strategy responsibilities. |
+| **Data Architect** | Potentially very satisfying if designing scientific information structures becomes your primary passion. You would probably miss the downstream modeling. |
+| **Polymers Product Development Technologist** | Particularly interesting because it explicitly includes performance prediction from composition. Broader responsibilities incorporate scale-up, product programs and competitive intelligence. |
+| **Data & Information Governance Advisor** | You possess considerable relevant experience, but I suspect governance is something you value primarily because of the scientific work it enables. |
+
+The complete comparison, including the remaining seven catalog roles and the additional historical role entries, is on pages 10 and 12 of the assessment.
+
+# 7. How I would think about your next 15 years
+
+You have enough time for approximately five meaningful assignments of three years each, including the current one.
+
+I would tentatively structure them as follows.
+
+| Approximate age | Assignment | Principal development objective |
+|---|---|---|
+| **41–44** | Digital Business Product Management Advisor – Advanced | Establish scientific data foundations, demonstrate program leadership and obtain ownership of a modeling use case |
+| **44–47** | Research-based analytics or scientific modeling assignment | Independently own an experimental modeling problem from conception through validation |
+| **47–50** | Artificial Intelligence Scientist – Advanced | Establish specialized expertise, develop new approaches and mentor others |
+| **50–53** | Technical lead for a scientific ML research program | Develop Expert-level evidence through innovation, program ownership and cross-organizational adoption |
+| **53–56** | Artificial Intelligence Scientist – Expert | Become a recognized internal technical authority in scientific modeling and measurement data |
+
+These are proposed development stages. Actual positions, availability and timing remain uncertain.
+
+I would be particularly protective of the transition between your current assignment and your next one.
+
+**I would be reluctant to see you spend another six to eight years exclusively in LIMS, product management or data governance.**
+
+By then, you could become exceptionally valuable to the organization in those capacities while progressively losing opportunities to practice the scientific modeling skills you invested so much effort in acquiring.
+
+That is probably my single greatest concern about your current trajectory.
+
+# 8. Research versus DSDA matters
+
+There is a useful distinction in your existing records.
+
+Your September 2026 CareerConnect profile explicitly showed:
+
+- **Career orientation:** Research.
+- **Job group capability:** Data Science, Digital & Analytics.
+- **Job group:** Computational & Data Sciences.
+- **Job role:** Artificial Intelligence Scientist – Associate.
+
+These classifications coexisted. Your current situation presents another example of this distinction. You work within the Research organization, while your stated Digital Business Product Management Advisor role sits within the DSDA capability in the catalog.
+
+For historical experience mapping, I would provisionally classify your career as follows.
+
+| Experience | Likely capability association |
+|---|---|
+| Microscopy technician and analytical characterization | Research |
+| Manufacturing investigations and analytical coordination | Research, with potential broadening experience |
+| LabVantage product ownership and implementation | DSDA digital enablement, subject to retrospective mapping |
+| Laboratory master data, integration and governance | DSDA data management, subject to retrospective mapping |
+| Scientific image processing and polymer modeling | Research and/or DSDA, depending on the actual assignment |
+| CCS100 computational and data science | DSDA |
+| Current LIMS ecosystem leadership | DSDA role within Research |
+
+I would avoid mechanically assigning all experience according to the organization that employed you at the time. In fact, Claudia's explanation during your December 3 discussion specifically supports reconstructing the historical work according to the closest contemporary job role and adding substantiated experiences that fall outside the default mappings.
+
+### One important gap I identified
+
+The AI Scientist – Expert catalog maps three experiences:
+
+- Advanced Analytics.
+- Technology Deployment & Integration.
+- Technology Program Development.
+
+You have persuasive evidence for the first two.
+
+**Technology Program Development is the one I would investigate most carefully.**
+
+It appears in neither the Advanced product-management role nor the Advanced AI Scientist role's mapped experiences. Your current assignment could nevertheless give you an opportunity to acquire it if you actively participate in defining a technical program, its objectives, resources, milestones, investment justification and success criteria.
+
+There is one limitation to the analysis. The December catalog screenshots identify mapped experiences, while the separate Experience Guide establishes the required, priority and preferred classifications and their timing and capability restrictions. I recovered the earlier AI Associate and Advanced planning records, but I could not establish those exact rules for Expert. You have already supplied enough information to choose a destination. When we develop the detailed IDP, the only additional material I would prioritize retrieving is the **Experience Guide for Artificial Intelligence Scientist – Expert**.
+
+# 9. What I think you should do in your current job
+
+I want to return to something you told Claudia on [December 3](https://mail.google.com/mail/u/?authuser=jspencermorris%40gmail.com#all/1a23edfb31c92388), approximately 23 minutes into your afternoon conversation.
+
+You explained that your longer-term ambition was to use machine learning and laboratory physical-property data to establish product-property relationships and accelerate next-generation materials discovery.
+
+You then described your return to Global Laboratory & Operations as an opportunity to establish trustworthy processes and data that could eventually facilitate that modeling.
+
+That is an excellent rationale for taking this assignment.
+
+My concern is the word *eventually*.
+
+I would try to negotiate a modest, explicitly supported scientific project within your LIMS responsibilities during the first year.
+
+For example:
+
+> Can harmonized laboratory measurements, processing histories and characterization data be used to predict a polymer property or identify samples requiring additional investigation?
+
+You could use that single project to develop evidence in:
+
+- Experimental data governance and harmonization.
+- Measurement uncertainty.
+- Statistical and machine learning modeling.
+- Reproducible scientific software.
+- Cross-site validation.
+- Technical program development.
+- Scientific communication and leadership.
+
+Even a result showing that the available data cannot support reliable prediction could be extraordinarily valuable to the LIMS harmonization effort.
+
+I would want you to have protected time for this work within your assignment. I would strongly discourage turning it into another unofficial evening-and-weekend responsibility.
+
+# 10. My candid assessment of your potential
+
+I do not regard the organization's current Advanced assessment as a reliable ceiling on what you could achieve over the next 15 years.
+
+I also wouldn't dismiss it entirely.
+
+You have recurring development themes going back more than a decade. Assertiveness, participation, prioritization, delegation, proactive engagement and communicating the larger recommendation have appeared in different forms throughout that period.
+
+Your most consequential development challenge may ultimately be **making your intellectual contribution visible early enough to influence the direction of the work**.
+
+You are capable of extraordinarily detailed analysis. But an Expert is expected to help determine which questions the organization should be investigating in the first place.
+
+That means speaking before everything is resolved. Expressing a preliminary judgment. Challenging assumptions. Inviting disagreement. Making recommendations when uncertainty remains.
+
+And, knowing your lifelong pattern in group settings, I want to emphasize this particularly strongly.
+
+**Start as you mean to go on. Speak early in every new technical group you join.**
+
+You do not need to become the loudest or most charismatic person in the room. You do need to become someone whose scientific judgment others encounter consistently.
+
+That is an achievable form of leadership for you.
+
+---
+
+# 11. What I would actually enter into your IDP
+
+| Field | My recommendation |
+|---|---|
+| **Career orientation for the proposed path** | Data Science, Digital & Analytics |
+| **Career objective** | Expert |
+| **Development path** | Professional |
+| **Target job group** | Computational & Data Sciences |
+| **Target specialization** | Artificial Intelligence |
+| **Target job role** | Artificial Intelligence Scientist – Expert |
+| **Preferred application domain** | Research, materials science, characterization and experimental data |
+
+And I would describe your ambition in these terms:
+
+> My ultimate career objective is to become an Expert Artificial Intelligence Scientist specializing in the application of machine learning and computational methods to experimental and materials data. I aspire to integrate my background in physical science, analytical characterization, laboratory informatics and data science to develop predictive models that accelerate materials discovery, product development and experimental decision-making. I also intend to develop reusable scientific capabilities, provide technical leadership and mentor others in the effective application of these methods.
+
+## My final thought
+
+Spencer, there is something I think you are particularly vulnerable to, precisely because of your breadth of experience.
+
+You are very good at making it possible for other people to do science.
+
+You understand the laboratory. You understand the instruments. You understand how scientists think. You understand the information systems, data quality, workflows and organizational coordination necessary to make scientific research successful.
+
+That makes you enormously useful in enabling roles.
+
+But I think you also want to **be the person who gets to make the discovery**.
+
+To investigate something genuinely unknown. To develop a model. To uncover a relationship. To understand why a physical system behaves as it does. To experience that moment when an unexpected pattern begins to make sense.
+
+I think that is the ambition you should protect as you plan the second half of your career.
+
+I would choose **Artificial Intelligence Scientist – Expert**, keep **Computational Materials Scientist – Advanced** very much alive as an alternative, and use your current assignment to deliberately create the opportunity to practice the science you have spent so many years preparing yourself to do.
+
+========================================================================
+10   SPENCER
+========================================================================
+
+I want to be transparent about something. I've been in my new role for a few weeks now, and I'm learning what the job is that they envision. It seems very much like they want me to be a liason between the business (lab operations who generate data, but also groups who request data) and research it. My scope is lims, but really the job is to enable a sustainment mode for thr next few years before a single harmonized lims is rolled out globally. It's very much about being a liason between the business and it, coordinating, and not being as technically involved in technical solutions such as data architecture, or software development solutions. It's more about workflows and business processes. My scope is all lims. By the way, I'm still learning a lot, so I could be wrong. But my supervisor, Claudia, seems to have some sort of clear idea about what she wants, and she constantly talks about scope and remit... I'm worried she's going to fiercely guard boundaries and limit my ability for any sort of technical projects... (which sounds like, would be harder than during previous lims role anyway, given the specifics of the job mandate.) by the way, Claudia has a background in it (which is not the same as dsda), and also as a change manager, and also has been involved in the global lab ops (glo) digital transformation as part of project aurora. By the way, I've dumped a lot fo audio transcripts of discussions from the past few weeks into the context.
+
+So now, based on your recommendation to ultimately target an Ai scientist role, I am worried making this move was a mistake that's going to be detrimental to my career. What are your thoughts? 
+
+========================================================================
+11   CHATGPT  /  Progress update
+========================================================================
+
+I’ll check whether I can read the transcripts and revisit the assumption behind my earlier advice that you’d have room for technical work. I’ll also separate whether leaving CCS was a sound decision from how long this particular role is likely to serve you.
+
+========================================================================
+12   CHATGPT  /  Browser update
+========================================================================
+
+Confirmed public access to transcripts
+
+========================================================================
+13   CHATGPT  /  REDACTED
+========================================================================
+
+
+
+========================================================================
+14   CHATGPT  /  Reply
+========================================================================
+
+Spencer, having read several of your recent meeting transcripts, including your December 8 one-on-one with Claudia, the digital governance meeting, your December 10 evening conversation with her and your December 11 discussion, **I think your interpretation of the role is substantially correct. And it changes my assessment of your career trajectory.**
+
+I am more concerned than I was yesterday about how this assignment fits into your long-term scientific ambitions.
+
+However, I would distinguish between three questions.
+
+- Was leaving LCS a mistake? **Probably not.**
+- Was accepting this particular position the optimal move toward becoming an AI Scientist? **Probably not.**
+- Has accepting this position materially damaged your ability to achieve that objective? **I don't believe so, although there is a genuine risk if you remain in this type of work for too long.**
+
+Let me explain why.
+
+
+# 1. Your interpretation of the new role is accurate
+
+The December 8 Digital Governance Team meeting was particularly illuminating.
+
+At approximately 26–28 minutes into the meeting, the division of responsibilities was explicitly described. It was elaborated further around 1:31–1:33.
+
+My interpretation of that operating model is as follows.
+
+| Responsibility | GLO Digital & Business Enablement — your team | Research IT |
+|---|---|---|
+| Identifying business needs | Primary | Consulted |
+| Defining business requirements | Primary | Consulted |
+| Understanding laboratory workflows | Primary | Supporting |
+| Prioritization and investment justification | Primary | Supporting |
+| Technology architecture | Consulted | Primary |
+| Software development | Limited | Primary |
+| Data integration implementation | Limited | Primary |
+| Data requirements and quality expectations | Significant accountability | Technical execution |
+| Application deployment and reliability | Supporting | Primary |
+| Adoption and benefits realization | Primary | Supporting |
+| Application selection | Shared | Shared |
+
+The distinction was quite explicitly articulated as your organization owning the **why and what**, with Research IT owning the **how**.
+
+There was even discussion of a future Research data office potentially assuming some accountability for data quality and governance.
+
+That last point is especially relevant to your ambitions.
+
+When I made yesterday's recommendation, I envisioned you potentially using your position to establish laboratory data foundations through some combination of technical design, data integration, analytical development and scientific experimentation.
+
+I now think I was overly optimistic about how much latitude you would have to do that.
+
+Your previous LIMS assignment appears to have been considerably more technically expansive in certain respects, despite your new assignment having broader organizational responsibility.
+
+**You may have moved into a position with greater organizational authority and less technical depth.** Both can be true simultaneously.
+
+# 2. I have a somewhat different interpretation of Claudia
+
+I understand why you're concerned about her emphasis on scope, remit, governance and responsibilities.
+
+But I would be careful about interpreting this as evidence that she intends to restrict your professional growth.
+
+Several things in the transcripts actually impressed me favorably.
+
+### She appears to want you to exercise genuine authority
+
+In your December 10 evening conversation, around 15:33–17:00, Claudia explained that the digital business lead positions had been established specifically to give you and your counterparts opportunities to exercise judgment and leadership.
+
+She also expressed a desire for you to feel that you own your area.
+
+Later, around 20–23 minutes into the conversation, she discussed ensuring that people involve you in decisions before independently settling on solutions.
+
+She was effectively advocating for your inclusion, visibility and authority.
+
+Consider how different that is from some of your complaints about LCS, where you felt that your access to stakeholders and opportunities to shape work were being filtered through others.
+
+### She appears willing to protect you
+
+In the December 8 one-on-one, around 1:08–1:10, she explained that she had expressed concern to Anita about the expectations being placed on you so soon after your arrival.
+
+She also indicated that she didn't want to create unnecessary reporting work for you.
+
+And in the earlier MIDAS transition meeting, around 33 minutes into the discussion, she explicitly expressed concern about you becoming first-line support, emphasizing that she envisioned your responsibilities as more strategic.
+
+Those are encouraging signs.
+
+### But I share your concern about technical boundaries
+
+I suspect Claudia has a fairly coherent philosophy of organizational design, informed by her IT and change-management background.
+
+She wants defined accountabilities, appropriate governance, clear interfaces between teams, sustainable processes and organizational ownership.
+
+She may well view a situation in which you independently develop a technical solution as a failure of that operating model, even if you're perfectly capable of developing it yourself.
+
+**My working hypothesis is that Claudia wants you to have considerable autonomy within a relatively well-defined professional domain.**
+
+The question is whether that domain contains enough of the work you find intellectually rewarding.
+
+I haven't seen sufficient evidence yet to conclude that she would oppose a separately agreed technical development opportunity.
+
+# 3. Was moving from LCS a mistake?
+
+I want you to remember the actual circumstances under which you made this decision.
+
+In September, you were experiencing an extraordinary degree of distress at work. You were considering medical leave. You were concerned about reaching the point of impulsively resigning from a company where you had spent more than a decade building a career.
+
+You described:
+
+- Dreading daily meetings.
+- Losing confidence in your abilities.
+- Feeling excluded from meaningful ownership.
+- Working excessive hours.
+- Finding the prevailing culture exhausting.
+- Disliking the financial and commercial subject matter.
+- Feeling increasingly unable to contribute in group settings.
+
+And importantly, your LCS work was itself considerably removed from the scientific machine learning work you wanted to do.
+
+You were learning valuable things — Monte Carlo simulation, software development, optimization, economic modeling, uncertainty analysis and increasingly sophisticated AI-assisted programming.
+
+But there was no established guarantee that remaining in CCS100 would lead you to scientific machine learning.
+
+Here is how I would compare the two assignments today.
+
+| Dimension | Previous CCS100 role | Current LIMS role |
+|---|---|---|
+| Hands-on programming | Strong | Likely limited |
+| Mathematical modeling | Strong | Likely limited |
+| Machine learning development | Limited | Probably very limited |
+| Proximity to physical science | Indirect | Greater |
+| Access to experimental scientists | Limited | Potentially excellent |
+| Independent business ownership | Constrained | Potentially substantial |
+| Strategic decision-making | Emerging | Central responsibility |
+| Stakeholder visibility | Mixed | Potentially excellent |
+| Technical skill development | Stronger | Weaker |
+| Leadership development | Mixed | Stronger |
+| Sustainable working environment | Poor in your experience | Still uncertain, with encouraging signs |
+| Direct preparation for AI Scientist | Partial | Limited |
+| Preparation for senior product leadership | Partial | Strong |
+
+If you had been choosing between this LIMS position and an available, well-supported scientific ML position in Research, I would have strongly preferred the latter. But that wasn't the choice available to you. I would caution you against retrospectively comparing the job you accepted with an idealized alternative that you didn't actually have.
+
+# 4. There is nevertheless a serious career risk
+
+This is where I want to be particularly candid.
+
+You spent a substantial portion of your career becoming an expert in laboratory information management systems.
+
+Then you invested roughly two and a half years of considerable personal effort completing a master's degree at Berkeley.
+
+You finally secured an assignment in computational and data science, spent approximately 18 months acquiring professional computational experience, and have now returned to laboratory information management.
+
+From the perspective of someone responsible for staffing future positions, there is a potential narrative developing.
+
+> Spencer is our experienced laboratory digitalization and LIMS professional who also has a data science background.
+
+Whereas I think the narrative you ultimately want is closer to:
+
+> Spencer is a scientific data scientist with unusually deep expertise in experimental measurement, laboratory operations and scientific information systems.
+
+That difference could become consequential.
+
+Every successful year in your current position could make you more attractive for the next digital product management, governance, transformation or application leadership opportunity.
+
+Meanwhile, other people in the AI Scientist career track will be accumulating experience developing models, implementing research papers, validating algorithms, publishing technical work and mentoring junior data scientists.
+
+I am particularly concerned because **your AI specialization had only just begun developing professionally when you left LCS.**
+
+You don't yet have ten years of established data science experience to fall back on following a broadening assignment.
+
+That makes the timing of your next move especially important.
+
+# 5. What this changes about my recommendation
+
+I would retain **Artificial Intelligence Scientist – Expert** as your ultimate career objective.
+
+In fact, I think explicitly selecting that objective is arguably *more important* now.
+
+Your current assignment will naturally generate development opportunities toward Digital Business Product Management Advisor – Expert. You probably don't need to designate it as your ultimate objective to develop in that direction.
+
+You do, however, need to deliberately create opportunities to develop toward an AI Scientist position.
+
+I would revise yesterday's proposed timeline.
+
+| Period | My revised recommendation |
+|---|---|
+| **First 6 months** | Establish credibility, learn the ecosystem, demonstrate ownership and understand the organizational boundaries. |
+| **6–12 months** | Establish a technical development relationship with a scientific modeling team and identify an appropriately sponsored opportunity. |
+| **12–18 months** | Begin substantive conversations about your next technical assignment. Evaluate how much technical development is actually occurring. |
+| **24–36 months** | Ideally transition into a position with substantial hands-on scientific modeling responsibilities. |
+| **Subsequent assignments** | Develop AI specialization, independent research ownership and technical leadership. |
+
+These are my proposed planning checkpoints, not ExxonMobil staffing requirements.
+
+I would currently prefer **two to three years in this assignment over four**, assuming your description of the technical limitations proves accurate.
+
+I would become uncomfortable with a second consecutive nontechnical digital business assignment.
+
+# 6. There may be a genuine opening for technical work
+
+Something in your December 8 conversation with Claudia caught my attention.
+
+Around 1:31–1:34, you discussed the differences between how MIDAS and LabVantage handle master data responsibilities.
+
+You brought up your interest in machine learning and the importance of data quality. Claudia subsequently expressed interest in understanding whether the data being entered were reliable, whether subject-matter experts maintained them accurately and whether users trusted the resulting information.
+
+She also described hearing concerns that existing laboratory data could not be trusted.
+
+**That is a legitimate business problem within your apparent remit.**
+
+I would approach it differently from how I suggested yesterday.
+
+I wouldn't begin by proposing a scientific machine learning project. I would begin by proposing a quantitative assessment of whether the existing laboratory workflows produce usable, reliable scientific data.
+
+For example:
+
+- How frequently are laboratory results missing essential experimental context?
+- How consistently are the same measurements represented across different laboratories?
+- What proportion of historical measurements can be meaningfully compared?
+- How often are tests repeated because existing information cannot be trusted or located?
+- How much variation in reported results is attributable to inconsistent methods, instrumentation or metadata?
+- What is the measurable cost of inadequate data quality?
+
+There is considerable opportunity for statistics, exploratory data analysis, uncertainty analysis and scientific reasoning in those questions. You could potentially own the analytical investigation while Research IT retains responsibility for accessing data, developing production solutions and implementing changes. That would respect the operating model. I would still want you to distinguish that experience from genuine machine learning development. It could help preserve your quantitative capabilities and establish credibility for a subsequent assignment.
+
+# 7. What I would say to Claudia
+
+Your IDP discussion is an unusually good opportunity to address this concern without creating the impression that you're already unhappy or looking for an exit.
+
+She explicitly told you during your [December 3 discussion](https://mail.google.com/mail/u/?authuser=jspencermorris%40gmail.com#all/1a23edfb31c92388) that she wanted to construct your development plan around your aspirations, including aspirations that differed from your existing organizational assessment.
+
+I would take her at her word.
+
+I would say something along these lines:
+
+> I've given considerable thought to my longer-term career objective, and I'm leaning toward Artificial Intelligence Scientist at the Expert level, particularly within scientific and materials research.
+>
+> One of the things that appealed to me about this assignment was the opportunity to bring together my laboratory background, previous LIMS experience and data science training.
+>
+> As I'm developing a better understanding of the role, I recognize that much of my responsibility will involve business processes, stakeholder alignment, governance and sustainment. I think there are some really important leadership skills I can develop through that work.
+>
+> One thing I'd like to discuss as part of my IDP is how I can continue developing my computational and scientific modeling capabilities during this assignment, while respecting the boundaries between our organization, Research IT and the other technical groups.
+>
+> I'd be interested in identifying opportunities either within my responsibilities or through a complementary development assignment that would allow me to maintain and build those skills.
+
+Then I would listen very carefully to her response.
+
+How she responds will tell you considerably more about your long-term prospects under her leadership than her repeated references to scope and remit currently do.
+
+# 8. One possibility I want you to remain genuinely open to
+
+There is also a chance that you will discover that you actually enjoy this particular form of leadership.
+
+You have spent considerable time wanting greater independence, earlier involvement in decisions, more direct access to customers, greater visibility and the opportunity to exercise your own judgment.
+
+Claudia appears to be actively trying to establish those things for you.
+
+It is possible that some of what you have interpreted as an overwhelming need for technical work reflects an equally strong need for **intellectual autonomy, professional respect and ownership**.
+
+The current assignment gives you an opportunity to distinguish those needs.
+
+I wouldn't prematurely conclude that you will dislike it. Nor would I assume that the relief of being out of LCS means that you have discovered your ideal career.
+
+Give yourself enough time to distinguish those experiences.
+
+# My bottom line
+
+Spencer, I think you made a very understandable decision under genuinely difficult circumstances. You preserved your employment, returned to Research, acquired a position with global responsibility, moved into an Advanced role and obtained a supervisor who, at least so far, appears interested in empowering and developing you.
+
+Those are meaningful accomplishments.
+
+But your concern is justified. This assignment is considerably more oriented toward business enablement and organizational leadership than the scientific trajectory we identified yesterday.
+
+I would now regard it as a **deliberate career-broadening assignment**, with a planned return to technical scientific work.
+
+And I want to emphasize one last thing.
+
+You have approximately 15 years of career runway remaining. You have time to spend two or three years developing leadership capabilities that could eventually make you a substantially more effective senior scientist.
+
+You have much less room to spend another seven or eight years hoping that scientific opportunities will eventually emerge from your LIMS responsibilities.
+
+**I don't think you have made a career-defining mistake. I think you have made a move whose long-term value will depend disproportionately on what you do next.**
+
+========================================================================
+15   SPENCER
+========================================================================
+
+Please export the full transcript of this conversation into a single txt file.
+
+Please also export both of the pdf files you made before (career decision and idp proposal) as text files. 

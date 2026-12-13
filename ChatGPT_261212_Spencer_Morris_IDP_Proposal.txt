@@ -1,0 +1,37 @@
+J. SPENCER MORRIS     /     RESEARCH      INDIVIDUAL DEVELOPMENT PLAN
+
+Artificial Intelligence Scientist – Expert
+
+Proposed target / Data Science, Digital & Analytics / Computational & Data Sciences / Artificial Intelligence
+
+CAREER OBJECTIVE
+
+I want to lead the development and validation of models that connect laboratory measurements to material structure, processing and performance. My goal is to help research teams choose their next experiments, accelerate materials development and establish methods that other scientists can trust and reuse.
+
+How my current assignment contributes
+
+As LIMS Application Ecosystem Lead, I can help establish consistent test definitions, sample histories and data quality controls across laboratory systems. This builds on microscopy and analytical investigations, global LabVantage deployment, graduate training in data science and probabilistic modeling in CCS. I would like to connect one harmonization decision to a measurable research outcome.
+
+Development priorities
+
+Expert catalog measures  |  Proposed evidence
+
+Machine Learning L3
+    Deep & Reinforcement Learning L3  |  Develop depth in scientific imaging. Benchmark methods on independent samples, document failure cases and transfer a reviewed method to a second user.
+
+Mathematical Framing of Business Problems L3  |  Define the research decision, cost of error and evidence that would change the recommendation before starting a study.
+
+Applied Software Engineering for Data L2
+    Bayesian & Causal Inference L2  |  Deliver a reproducible workflow with tests and documentation. Quantify measurement uncertainty and test a proposed relationship with a designed experiment.
+
+Proposed first-year contribution
+
+Partner with a scientist and a DSDA technical mentor on one sample-testing workflow. Agree on the scientific question and baseline, validate the data and model, then recommend whether to expand, revise or stop. Track data completeness and reproducibility, and record the decision the analysis informed.
+
+FOR DISCUSSION
+
+Can we identify a lab partner and agree on time for this project within the LIMS plan? I would also like to confirm the Expert experience requirements, how cross-capability work is credited, and what evidence would demonstrate readiness for independent scientific modeling.
+
+Planning reference • AI Scientist – Expert catalog mappings include Advanced Analytics, Technology Deployment & Integration and Technology Program Development. Specific path requirements and current proficiency remain to be confirmed.
+
+DISCUSSION DRAFT   /   DECEMBER 2026      J. SPENCER MORRIS

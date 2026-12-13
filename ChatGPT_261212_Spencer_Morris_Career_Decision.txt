@@ -1,0 +1,449 @@
+J. SPENCER MORRIS     /     CAREER DECISION      01   /   RECOMMENDATION
+
+A career in scientific modeling
+
+If I had to enter one role today, I would choose Artificial Intelligence Scientist – Expert. I would ask for a Research assignment where laboratory evidence shapes a materials decision.
+
+THE WORK I WOULD AIM TO OWN
+
+A scientist brings you a surprising result. You establish whether the signal is real, build the simplest model that explains or predicts it, then work with the lab to choose the next experiment. Over time, other teams trust you to decide when that method deserves to be used.
+
+Four destinations, in order
+
+Role and level  |  Why it makes the shortlist  |  What could make it wrong
+
+1 Artificial Intelligence Scientist – Expert  |  Build useful methods for scientific ML and teach others how to validate them.  |  An AI title can still mean general business software. Insist on scientific questions and experimental partners.
+
+2 Computational Materials Scientist – Advanced  |  Closest description of an ideal working week. Integrate models with experimental results to guide materials R&D.  |  Chemistry and simulation may dominate the job. Check the team’s recent studies.
+
+3 Analytics Analyst – Expert  |  Most credible alternate route to hands-on applied modeling if a Research team owns the analysis.  |  Urgent commercial reports could crowd out the science.
+
+4 Digital Business Product Management Advisor – Expert  |  Best use of the global rollout experience you already have.  |  Portfolio investment, adoption and conflict resolution may crowd out the investigation you want to do.
+
+Why the first two are so close
+
+For your plan, the AI skill list aligns better with how you have been investing your time. For a specific assignment, I would take a materials role with real experimental model ownership over a generic AI post.
+
+WHAT I WOULD TELL CLAUDIA
+
+I want to become an Expert AI Scientist specializing in materials and measurement data. I want to build and validate models that guide product development, and help scientists decide which experiment to run next.
+
+Basis • December 11 catalog, career_dossier.json v0.17, and the dated records on page 12. The ranking is a judgment about fit. It does not certify readiness, openings, formal credit or promotion.
+
+PRIVATE   /   11 DEC 2026      01
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      02   /   PERSONAL EVIDENCE
+
+What you keep choosing
+
+The most persuasive evidence comes from choices you made years apart, under different managers, while solving very different problems.
+
+Before ExxonMobil
+    Physics and mathematics at Northeastern, applied physics research at Rice, and automated optical and electrical measurements at QD Vision put you close to the instrument. The recurring question was how to get reliable evidence from a physical system.
+
+2013–19
+    Microscopy and investigations
+    You went from preparing and examining samples to developing imaging methods, calculating orientation from grayscale images and helping others design tests. The 44 customer cases in your 2019 draft show breadth. The stronger clue is how often you worked upstream of the test, deciding what evidence would discriminate among explanations.
+
+March 2019
+    A candid note
+    You wanted to shape how data were ordered and accessed. In the same note you sounded lukewarm on training, wary of a crisis-driven job and already restless with analytical chemistry. Then you sketched a way to represent complex experiments in LIMS. That last detail tells me what held your attention.
+
+2022–24
+    Why you studied
+    Your 2022 statement linked small datasets to limited scientific conclusions. You described LIMS as a way to improve the data and named chemometrics and multi-image analysis as ambitions. Later you explored what unequal numbers of SIMS replicates meant for predicting NMR composition. That is a measurement question before it is an algorithm question.
+
+2023–25
+    Berkeley and Keck
+    You chose projects on steel, galaxies, exoplanets, multispectral images and chemical text. At Keck you pursued calibration error, sensor relationships and daily patterns. Your Homiere role included model development and retrieval. You can deliver outside science, too.
+
+2025–26
+    CCS and Research
+    You learned an inherited model, changed and tested code and explained why deterministic and risked results diverged. In March you steered an external conversation toward experiment design, data quality and modeling. In December you told Claudia you wanted laboratory property data to accelerate discovery. Those signals agree across settings.
+
+THE INFERENCE I TRUST MOST
+
+You seem most engaged when you can trace a result back to the measurement or assumption that produced it, exercise judgment and change what happens next. Astronomy is a clue to that pattern. It does not establish that every physics job will satisfy it.
+
+Evidence • Annual records 2015–26, March 2019 LIMS note, September 2022 statement, Berkeley portfolio, Keck discussions, Periodic Labs correspondence and December 3 discussion. The interpretation is mine.
+
+PRIVATE   /   11 DEC 2026      02
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      03   /   FIRST CHOICE
+
+Artificial Intelligence Scientist – Expert
+
+Data Science, Digital & Analytics / Computational & Data Sciences / Artificial Intelligence. My first specialty to test is computer vision for materials characterization.
+
+What Expert adds
+
+Advanced scientists define problems, select methods, apply current research and mentor. Experts also originate significant opportunities, lead difficult AI research and set practices others use. That gives you a say in both the question and the standard of evidence.
+
+Catalog skill  |  Adv.  |  Expert  |  Evidence now and the next demonstration
+
+Applied Software Engineering for Data  |  L2  |  L2  |  CCS code changes, tests and handover are useful evidence. Own a reproducible training and evaluation workflow through independent reuse.
+
+Bayesian & Causal Inference  |  L1  |  L2  |  Steel regression is relevant. Monte Carlo alone does not show Bayesian inference. Test a causal claim with an experiment.
+
+Deep & Reinforcement Learning  |  L2  |  L3  |  Vision and chemical NLP provide deep learning examples. RL evidence is limited. Ask how the combined skill is assessed before choosing a project.
+
+Machine Learning  |  L2  |  L3  |  Film-defect work is relevant. Improve on a baseline across batches or sites and show reuse by a second team.
+
+Mathematical Framing of Business Problems  |  L2  |  L3  |  Blue Sky is a strong foundation. Define the objective, decision threshold and cost of errors before modeling. Show what decision changed.
+
+A second rubric tells a different part of the story
+
+Your September workbook recorded L2 progress averages of 49.5 in vision and 33 in NLP/GenAI. Fundamentals averaged 41.25 at L2. These are self-ratings of rubric coverage. They cannot be converted into a percentage of readiness for Expert.
+
+Meenakshi’s Expert mapping calls for L3 fundamentals, one core field at L3, another at L2, the other two at L1 and Bayesian skills at L1. A plausible order is vision, then NLP, with time series and autonomous reasoning at foundation level. Keep the catalog’s separate Bayesian & Causal Inference L2 visible.
+
+WHY STOP THE PLAN AT EXPERT FOR NOW?
+
+Principal shows the same five skill levels, with broader team leadership, external scientific visibility, IP and vendor experience. Senior Expert raises ML and Deep & Reinforcement Learning to L4 and puts more weight on company strategy. Revisit when you actively want those duties.
+
+Sources • Catalog IR001, all five tiers. 04_AI_Scientist_Skills_and_IDP.txt, sections 2–4. 03_CCS100_Role_and_Annual_Review.txt, PDS and KO summary. No current catalog skill level has been awarded in this analysis.
+
+PRIVATE   /   11 DEC 2026      03
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      04   /   CLOSEST ALTERNATIVE
+
+Computational Materials Scientist – Advanced
+
+Research / This is the most direct match to the scientific outcome you described to Claudia. It could become the first choice with one piece of evidence about actual assignments.
+
+Why I would happily take this job
+
+At Advanced you can pair experiments with physics-based models, data-driven models or both. It also includes helping researchers access data, working with experimentalists and integrating existing methods across scales. Few roles make your laboratory history, LIMS design and MIDS training so complementary.
+
+Why I would hold the level at Advanced
+
+Expert adds new simulation-based solutions, leadership of internal and external research, and advice about the limits of first-principles simulations. At Senior Expert you help set enterprise modeling strategy and have an external scientific reputation. I see much stronger evidence of curiosity about measured data than of choosing to spend years developing simulation methods.
+
+Measured skill  |  Adv. / Expert  |  What you can build on and what to test
+
+Compositional Representation of Complex Mixtures  |  L2 / L3  |  Relate spectra and comonomer content to formulation. Ask a materials scientist to review how you represent a mixture.
+
+Computational Chemistry  |  L2 / L3  |  The least substantiated link. Co-own a small calculation with a specialist and explain its assumptions and limits.
+
+Hybrid Materials Modeling  |  L2 / L3  |  Compare a physics-informed predictor against an empirical baseline, then use a new experiment to check both.
+
+Materials Design  |  L2 / L3  |  Move from explaining an existing defect to recommending the composition or processing condition to test next.
+
+Multiscale Materials Modeling  |  L2 / L3  |  Connect morphology at one scale to macroscopic performance with a justified model and validation across scales.
+
+All five rise to L4 at Senior Expert. All three tiers map Advanced Analytics, Intellectual Property and Technology Program Development. Your QD Vision patent record is useful history. Ask what the Research guide accepts for IP and in-capability work.
+
+WHAT WOULD PUT THIS FIRST
+
+If a Research lead can show two recent projects in which the scientist owned experimental prediction and validation, and offers a credible route into the chemistry and multiscale skills, I would favor this path. I would raise the level to Expert after testing whether you enjoy the simulation work itself.
+
+Sources • Catalog IR014. See also C018–C020, C078, CareerConnect interest tracks A7CI01–02 and the December 3 discussion at 22:53–25:33. L2 and L3 are catalog entries. The proposed tests are personal development ideas.
+
+PRIVATE   /   11 DEC 2026      04
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      05   /   OTHER FINALISTS
+
+Two credible alternatives
+
+These options rise if you discover that the part you most enjoy is applying established methods or choosing which laboratory tools the organization should invest in.
+
+3 Analytics Analyst – Expert
+
+This was the surprise in the catalog. The Analyst at Expert leads development and personally creates, validates and optimizes models. The Advisor at Expert has a stronger ML target but emphasizes connecting business leaders and delivery teams, training users and monitoring impact. Your record supports both. The Analyst description better protects direct ownership.
+
+Catalog measure  |  Analyst, Expert  |  Advisor, Expert
+Applied Software Engineering for Data  |  L3  |  L3
+Data Architecture & Strategy  |  L1  |  L2
+Data Integration  |  L2  |  L3
+Data Management  |  L2  |  L2
+Data Modeling  |  L3  |  L3
+Data Visualization  |  L3  |  L3
+Machine Learning  |  L1  |  L2
+
+Both map Advanced Analytics at Expert. Your CCS comparisons, charts and tool stewardship are credible evidence. The Analyst role lists L3 software engineering. Check how much time goes to new models versus urgent reports. Choose this if applying a known method well gives you more satisfaction than developing a new one.
+
+4 Digital Business Product Management Advisor – Expert
+
+At Advanced you translate strategy into a roadmap, prioritize requirements, lead readiness and steward benefits. Expert moves up to a portfolio, deciding what to fund, defining governance and making leaders accountable for outcomes. Earlier rollout, master data, power-user and integration work make this your most continuous path.
+
+The catalog shows a dash for measured skills at every level. Expert maps Technology Deployment & Integration and Technology Program Development. To build a case, own an investment decision spanning systems, document what you deferred, and measure adoption and research value after launch.
+
+A FAIR TEST OF PRODUCT LEADERSHIP
+
+Compare two days under the same supervisor. On one, you settle competing priorities. On the other, you investigate a data discrepancy. If both went well and got equal recognition, which would you choose again?
+
+Sources • Catalog IR017, IR018 and IR023. CareerConnect A7WH01–02 and A7GE02. 03_CCS100_Role_and_Annual_Review.txt, lines 16–35. The catalog’s dash leaves proficiency unspecified.
+
+PRIVATE   /   11 DEC 2026      05
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      06   /   WORK HISTORY
+
+Where your experience belongs
+
+An organization, a career orientation and a role capability answer different questions. Classify the work you actually did, keep the record of where you did it, and let the target guide determine credit.
+
+Period and work  |  Best working classification  |  Evidence to bring into the IDP
+
+2013–15
+    Microscopy technician  |  Advanced Characterization, Chemical. Research laboratory technician work is the closest match.  |  Instrument ownership, sample preparation, improved microscopy and image quantification. Preserve technician titles. A later scientist label cannot establish historical level.
+
+2015–19
+    Analytical liaison and investigations  |  Advanced Characterization. Research / Characterization is a plausible match, with manufacturing and customer exposure.  |  Hypothesis design, test strategy, cross-site interpretation and 44 customer investigations in the draft. Candidate Project Technical Support and opportunity work.
+
+2019–25
+    LabVantage design, test and rollout  |  Analytical Sciences and Global Lab Operations. DSDA product and data roles are plausible retrospective matches.  |  Separate five-site test scope from the four-site launch reported to reach 800+ users. Document deployment, change, vendors and decisions you actually led.
+
+2023–25
+    Scientific and data projects  |  Research / Technology work with modeling and informatics components. Classify individual deliverables.  |  NMR phase correction, TOF-SIMS work, film-defect clustering, SQL/Python linkage of MAKE and TEST records. Preserve your contribution and who reviewed it.
+
+June 2025–Nov 2026
+    CCS100, LCS  |  Data Scientist, then AI Scientist – Associate from March 2026. DSDA capability. September orientation was Research.  |  Advanced Analytics and Opportunity Evaluation candidates. Capture assumptions, code, tests, use by others and decision impact. Treat this as one assignment.
+
+From Dec 2026
+    LIMS Application Ecosystem Lead  |  Research / Global Laboratory & Operations. Your stated Advanced product role is in DSDA in the catalog.  |  Confirm the assignment mapping with Claudia. Track actual delivery and benefits. Seek a defined program-development contribution with a Research counterpart.
+
+TWO CAUTIONS ABOUT THE RECORD
+
+The saved self-maintained assignment list ends in 2022. Reconstruct CCS and the new assignment from dated records. Historical ratings include L4 in Analytical/Research Laboratory Data Management and a 2020 L1 in Machine Learning (Data Science). Neither establishes proficiency against today’s differently named catalog skills. Education and external patents support your case separately.
+
+Sources • Dossier assignment history A7WH01–08, general experience A7GE02–04, profiles CCS01–02, ratings and discrepancies A7D01–04. December 3 career records and your current title update take precedence for the new role.
+
+PRIVATE   /   11 DEC 2026      06
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      07   /   PLANNING EVIDENCE
+
+The gap most likely to get missed
+
+The catalog shows experiences a position can provide. The separate Experience Guide specifies which ones a path calls for, when and where. Keep both lists.
+
+Start with four experience records
+
+Experience  |  Best available evidence  |  What still needs establishing
+
+Advanced Analytics  |  CCS scenario modeling, seven East Texas cases, sensitivity to assumptions and the Blue Sky comparison.  |  Strong candidate. Document a study you framed, the method you chose and how the decision owner used the result.
+
+Opportunity Evaluation  |  Lead analysis for EOR and Louisiana sequencing. Later presentation of contract alternatives and assumptions.  |  Show that you evaluated alternatives and recommended action. This item is in the earlier AI guide, outside the three Expert role mappings.
+
+Technology Deployment & Integration  |  LabVantage launch, instrument connections, data integration, training and CCS tool handover.  |  Strong delivery history. Identify the accepted capability of each example and your individual part in moving a solution into use.
+
+Technology Program Development  |  Global lab design and group leadership suggest possible examples. The least clear evidence is your ownership of the program itself.  |  Find or create an approved proposal with a technical objective, alternatives, milestones, resourcing, success measures and a decision to continue, change or stop.
+
+Why the distinction matters for your next move
+
+The September AI Associate guide listed the four items above as required, with the first two in either setting and the last two in-capability. It also names Business Transformation and Management of Change as priorities, and vendor management, market insight and risk work as preferred. Treat those as leads until you see the Expert version.
+
+The December AI Expert catalog maps the first, third and fourth rows. The Advanced AI and Advanced product roles both map deployment. Neither lists Technology Program Development. Ask explicitly for program design responsibility. Claudia’s example allowed adding substantiated experiences outside a role’s default list.
+
+THE ONE ADDITIONAL SCREEN WORTH RETRIEVING
+
+Select Artificial Intelligence Scientist – Expert in the development path and retain the center Experience Guide, including Required, Priority, Preferred, When, Where and comments. If it takes multiple views, capture only that panel. Confirm how a DSDA role hosted in Research is credited.
+
+Sources • Catalog IR001 and IR023, September toolkit images 161147 and 161252, 04_AI_Scientist_Skills_and_IDP.txt lines 18–24, and December 3 discussion at 46:48–47:45 and 54:53–59:14. Expert path rules remain unverified.
+
+PRIVATE   /   11 DEC 2026      07
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      08   /   ROUTE TO EXPERT
+
+Five assignments over 15 years
+
+These are illustrative three-year assignments, starting with your current role. Actual timing depends on openings, evidence of readiness and the kind of work you want to repeat.
+
+Illustrative window  |  Assignment to seek  |  Evidence to bring to a review
+
+2026–29
+    Ages 41–44  |  Digital Business Product Management Advisor – Advanced Pair LIMS delivery with a lab pilot.  |  A harmonized test record used across sites, a measured improvement in data usability, a program proposal with a sponsor and your own reviewed analysis.
+
+2029–32
+    Ages 44–47  |  Scientific modeling assignment Target AI Scientist – Advanced or a Research analytics role with model ownership.  |  Own a question through validation on new material. Show reproducible code, literature comparison, transfer to a scientist and one decision the study changed.
+
+2032–35
+    Ages 47–50  |  AI Scientist – Advanced Specialize in imaging or spectra. Test Computational Materials Scientist – Advanced if available.  |  Replicate on a second instrument or site. Teach the method and its limits. Ask a senior scientist to review the innovation.
+
+2035–38
+    Ages 50–53  |  Technical lead for a scientific ML program Build Expert evidence while retaining technical ownership.  |  Set milestones and resources, originate a difficult method improvement, coach a colleague and make a defensible investment decision. Seek formal calibration against the Expert guide.
+
+2038–41
+    Ages 53–56  |  Artificial Intelligence Scientist – Expert Aim to own a specialty that multiple research teams rely on.  |  Other teams extend your methods. You set standards of evidence and coach junior scientists to work independently. Revisit Principal if the scope appeals.
+
+What would change this route
+
+If a strong materials opportunity appears sooner, take it seriously. If your current job offers only coordination after a year, arrange a jointly staffed study or make a role with model ownership your next priority. Do not spend two consecutive moves waiting for data to become perfect.
+
+KEEP ADVANCEMENT AND CAREER DIRECTION SEPARATE
+
+Ask what evidence would move the organization’s current Advanced assessment toward Expert, who would review it and when. Seek feedback from someone who assesses AI scientists before the next staffing cycle. Your level in product management cannot establish your AI level. Your job role, its tier, and your compensation level are distinct.
+
+Basis • Your stated 15-year horizon and two-to-four-year cadence. The sequence and review points are proposals. See dossier PR001–06 for the separate advancement framework.
+
+PRIVATE   /   11 DEC 2026      08
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      09   /   FIRST-YEAR EXPERIMENT
+
+A test you can run in the new role
+
+Use the sample-testing work already in scope to find out which part of scientific work you would choose repeatedly. Agree on the time and the trade-off with Claudia first.
+
+Proposed pilot / Can a polymer test travel between labs?
+
+Choose one material family, one partner lab and one result that researchers actually use. For example, can an image or spectrum flag a sample for confirmatory testing? If comparable images are unavailable, start with one scalar property and a reference method. A useful negative result is welcome.
+
+First 90 days
+    Agree on scope
+    Ask one scientist which decision they would change. Trace a sample from preparation and processing history to instrument, method version, units, replicates and reference result. Agree on acceptable errors and who can make the next decision.
+
+Months 3–6
+    Own the analysis
+    Build a baseline with a scientist. Keep replicates from the same sample together. Hold out a new batch, site or instrument when feasible. Compare performance and uncertainty with a simple alternative. Identify when measurement variation overwhelms any apparent model gain.
+
+Months 6–12
+    Decide and transfer
+    Ask a second user to reproduce the result. Document the change in usable records, analyst time or errors and the next experiment selected. Recommend expansion, revision or stopping. If justified, propose a staffed program and invite review from Research and DSDA.
+
+Use the study to test your own preferences
+
+For eight weeks, keep a short note after comparable blocks of investigation, method development, data design and stakeholder decisions. Record what absorbed you, what you voluntarily returned to and what you could sustain. Mark whether the day had adequate time and clear authority. A rushed day and a well-supported day are poor comparisons.
+
+If the hardest part you want to repeat is improving the method, stay with AI. If you care most about the material and the next experiment, investigate Computational Materials. If a well-validated standard model is enough, consider Analytics. If choosing investments is the best part, raise Product.
+
+Agree on a real boundary. For example, propose one protected half-day a week for a quarter, with one lower-priority task deferred. If new modeling is outside the remit, co-design a test of data quality and ask the modeling team for an explicit role in validation.
+
+ONE PRACTICE FOR EVERY PATH
+
+Speak in the first five minutes of the review. Try “My current recommendation is X. It depends most on Y. The experiment that would change my mind is Z.” Make one early contribution before the group settles into its usual speaking pattern. Then invite a challenge.
+
+Basis • December 3 discussion of sample testing and harmonization at 1:25:21–1:27:28, 2026 KO development themes and your account of speaking early in new groups. The pilot, time allocation and metrics are proposed.
+
+PRIVATE   /   11 DEC 2026      09
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      10   /   CATALOG SCREEN
+
+Why the other 14 ranked lower
+
+A role can be useful for one assignment without being a good destination. Each comparison below turns on a recurring duty or a specific measure from the catalog.
+
+Role  |  What decided the comparison
+
+Characterization Scientist  |  Closest exclusion. Expert leads multi-technique programs and lists 11 skills at L3. A quantitative imaging or spectroscopy remit could move it into the top three. Routine sample service would not.
+
+Applied Physics Scientist  |  Sensing and inversion appeal. Expert emphasizes subsurface processes, recovery, transport and monitoring. Storage economics gives business context but does not establish subsurface physics expertise.
+
+Computational Scientist  |  Forward and inverse modeling fit. Expert lists L3 high-performance computing, multiscale or multiphysics modeling and multi-fidelity AI surrogates. Parallel algorithm development is a substantial bet.
+
+Computational Engineer  |  High-performance code, testing and model productization dominate. Your record shows ability in software delivery and less desire to make it your specialty.
+
+Materials Research Scientist  |  Microanalysis fits. The catalog also emphasizes aqueous and high-temperature corrosion, damage mechanics and integrity.
+
+Polymer & Novel Materials Scientist  |  A plausible collaborator. The Expert job centers on novel polymers and synthesis pathways, beyond your stronger measurement and prediction record.
+
+Polymers Product Development Technologist  |  Expert explicitly includes predicting performance from composition. Global product programs, capital equipment, scale-up and competition account for much of the rest.
+
+Polymers Application Development Technologist  |  You know customer investigations. This path shifts toward key accounts, applications, external representation and market opportunities.
+
+Analytics Advisor  |  Useful if you prefer translating requirements and enabling other users. The Analyst role gives you a stronger claim to creating and validating models.
+
+Data Architect  |  Strong alternative if experimental data structures become the goal. Expert emphasizes strategy and high-level designs, with L3 integration, modeling and integrated development strategy design.
+
+Research IT Architect  |  The sole Expert skill shown is vendor lifecycle strategy at L2. Six mapped experiences cover architecture, requirements, design, lifecycle, deployment and program work.
+
+Data & Information Governance Advisor  |  Trusted data and harmonization fit. Expert makes procedures, representation, governance maturity and quality programs central.
+
+Data & Information Management Advisor  |  Knowledge discovery is attractive. Repositories, access controls, content stewardship and vendors reduce direct scientific work.
+
+Digital Transformation Advisor  |  Leverages rollout experience but makes enterprise change, executive influence and benefits realization the main work.
+
+Sources • Dossier job_role_catalog, both December batches. Role names use the catalog headings. Screening judgments assume the normal responsibilities shown, with no guaranteed scientific placement.
+
+PRIVATE   /   11 DEC 2026      10
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      11   /   PERSONAL FIT
+
+The conditions for doing your best work
+
+I would take your recurring discomfort with certain kinds of work seriously. I would be equally careful about treating a hard year as a reliable assessment of your potential.
+
+Leadership is a real strength with a specific cost
+
+Your record includes advising people on what to measure, coordinating across labs, leading power users, helping colleagues take over complex code and explaining Blue Sky to leadership. The recurring positive feedback concerns precision, listening, learning, reliability and useful explanations. Those qualities are a credible foundation for technical leadership.
+
+The concerns are equally consistent. Assertiveness and participation appear early in your record. Prioritization, delegation and negotiation recur. Recent reviewers wanted earlier contact, a clearer initial recommendation and more curiosity when an assumption was challenged. These are consequential at Expert because you must shape the question before someone else fixes the scope.
+
+My reading is that you like collaboration when it helps resolve a question and dislike becoming the permanent point of conflict for decisions you cannot fully control. Your past LabVantage experience supports that distinction. The new assignment can test it under a different manager.
+
+What I would look for in a prospective assignment
+
+Actual authority
+    Ask who chose the last project’s question, baseline, stopping rule and final recommendation. If your future peers only ran scenarios or prepared slides, the title is unlikely to give you the ownership you want.
+
+A sustainable pace
+    Ask to see how the team handled its last urgent request. What moved off the schedule? Look for a manager who sets priorities, treats questions respectfully and protects time to think. Keep the pilot inside your work plan.
+
+Technical growth
+    Ask a practicing scientist to walk you through a recent failure and how it changed the next experiment. Look for direct access to the laboratory, peer review of your work and an opportunity to teach another person.
+
+Influence early
+    Before an unfamiliar group meets, send a short hypothesis to one person and arrange to introduce the technical question. Speak early, then ask which evidence could overturn your view. Delegate one clearly bounded part of the study.
+
+THE RISK OF BEING USEFUL
+
+You can make a research program work even if someone else gets to do the science. At the start of your next assignment, agree on one scientific finding, model or experiment recommendation that you will personally defend.
+
+Sources • Feedback themes T001–10, including earlier annual materials, the 2026 KO summary and November closing discussion. Personal accounts of group participation and past LabVantage and LCS duties inform the interpretation.
+
+PRIVATE   /   11 DEC 2026      11
+
+========================================================================
+
+J. SPENCER MORRIS     /     CAREER DECISION      12   /   EVIDENCE AND UNCERTAINTY
+
+How I checked this recommendation
+
+I gave most weight to what you repeatedly chose and did. I used feedback to judge demonstrated performance and your own experience to judge what it cost. Neither answers both questions.
+
+Three ways this judgment could be wrong
+
+Subject matter
+    Keck may have been compelling because the subject was exoplanets. The similar questions you pursued in microscopy, spectral analysis and polymers make the wider inference plausible. A lab pilot tests it more fairly than another course.
+
+Work setting
+    CCS offered learning and real responsibility under conditions you found draining. The same work with clearer authority and a different cadence might feel quite different. Your earlier reservations about crisis-driven work predate LCS.
+
+Recognition
+    Expert is an aspiration. Ask whether you would still want to teach methods, defend results and set practices if the title stayed the same. If you would choose a harder materials question instead, the second path rises.
+
+Source notes
+
+Catalog and history. career_dossier.json v0.17, December 11, 2026. The two catalog batches cover 18 roles, 70 tiers, 480 responsibility bullets, 363 skill-level entries and 280 experience mappings. The counts include repetition. I used the current tier details ahead of older role summaries. The screening combined task fit, evidence, learning demands, sustainability and access to relevant work.
+
+Earlier index entries. IR002 groups two computational roles now treated individually. IR003 Machine Learning Engineer and IR004 Operations Research Engineer / Scientist are adjacent options with less comparable detail. IR005 Digital Product Enablement Advisor is an older separate label. IR008 Chemical Composition Technician helps interpret early work. None adds a stronger evidenced destination.
+
+Career evidence. The December 3 files 03_CCS100_Role_and_Annual_Review, 04_AI_Scientist_Skills_and_IDP and 05_Career_Achievements_and_Project_Evidence clarify lead versus support roles, recorded self-ratings and attribution. I also used the September planning records. Some earlier annual materials are drafts. The 2026 reviewer record is a consolidated summary.
+
+First-person checks. March 2019 “LIMS comment”, September 14, 2022 “Statement of Purpose v02”, March 6, 2026 Periodic Labs reply and December 3, 2026 planning discussion with Claudia. The latter is an automated transcript. I used the sense of the discussion, with your latest account taking precedence.
+
+CONFIDENCE
+
+High in the kind of work. Moderate in the exact catalog home. The available record is selective, with uneven coverage of course reflections and position availability. Absence of a complaint or a skill entry is weak evidence. No numerical odds of promotion are implied.
+
+Personal decision memo • The companion IDP proposal is written for a development conversation. This assessment is for your own use.
+
+PRIVATE   /   11 DEC 2026      12
