@@ -1,0 +1,1121 @@
+Speaker 1 (00:35)
+A lot of it was like really expensive pieces. 
+
+Speaker 2 (00:41)
+Back to mark pieces in the 
+
+Speaker 1 (00:52)
+I do I do, but I feel bad walking. You know? 
+
+Speaker 2 (01:00)
+You can remember me, it's gonna do that, lady. 
+
+Speaker 1 (01:03)
+I used to love. I used to love it. I really I have my girl but no I was looking at like pottery in that kind of kind. 
+
+Speaker 2 (01:11)
+Yeah, I'm trying to do it really into that every year. Like she And there's like A I guess some sort of a conference. There's some sort of a art to Related that in Houston, I don't know there's several, but there's definitely a large one that shoot out. 
+
+Speaker 2 (01:36)
+I went one time, and I did, I didn't say like, you know, artists or artists that are in the lines or And the guy who likes sketched me and I was like, oh, that's me, that's awesome. Yeah, yeah 
+
+Speaker 1 (01:50)
+Do you still have that? Yeah, so that's really cool. I've always wanted one of those 
+
+Speaker 2 (01:58)
+So I looked at the stuff, and let me 
+
+Speaker 1 (02:05)
+I talked with Keith, he was pretty unhappy about it. Largely because there were changes to What he considered to be standardized formats 
+
+Speaker 2 (02:23)
+So 
+
+Speaker 1 (02:24)
+Which is totally legitim? 
+
+Speaker 2 (02:26)
+Let me share with you that that was one of the I just think, you know, I'm on the same page with here's here's why. Okay, so this is So I see one of the things that has been insane with this group with this conference. Things like you're changing all of the time, and there's been a lot of structure. 
+
+Speaker 2 (02:57)
+The sponsors sometimes have set on the side. Do I really like this is really confusing that every time we come, it's like The structure is totally different. You know, we don't really know what we're approving here, what's the what's the concern? 
+
+Speaker 2 (03:12)
+Why is this being brought forth? So all of that had to do with me when I came in, and that's what that's what I heard right. So I know that I know all of them quite well, I've worked with them years, Craig Anita, and I think there was 1 other one. 
+
+Speaker 2 (03:30)
+I don't have what we're doing about it while But there were comments from at least a couple of them, that it was very instructured, very messy, you know, and we kind of needed to kind of Really give a structure down, and that's why I had created the initial slides that I share with you guys at the, you know, at the, you know, it interface meeting that we had last week, right? Because not even like this, that kind of says, when do we go to the governance was like, clear it was like. There was a bunch of different charts and we talked a lot about it speak about like, you know, and by the way, I know it speak really well, because I'm from it right, so we talk about epics and we talk about features and we talk about prioritization and we talk about nobody cares. 
+
+Speaker 2 (04:19)
+About that, I'm sorry to say it's 
+
+Speaker 1 (04:21)
+Well, I mean, I'm sure they care about it, but that's not like the type of information. 
+
+Speaker 2 (04:28)
+So, you know about their pipelining, and about that, getting to know, you know, so my thought process right was I needed to kind of structure this. So this is why I came up with this decision brief, right, which is A 
+
+Speaker 3 (04:41)
+The chocolate that's all it is, it's a chocolate. It's 
+
+Speaker 2 (04:43)
+We should present, and this is fed by some existing templates, and those are the 3 templates that we talked about, right, which is, you know. You know, this. Clean canvas, and then this thing that's the architectural proposal. 
+
+Speaker 2 (05:00)
+And then this thing which is what Keith had shared with you right? That you said, hey, it's missing lots of stuff, right. Look, I don't mind any of these existing templates to be used in other words, I'm not hung up on using on this aggregated version, the only reason, and let me share with you my thought process of why an aggregated version. 
+
+Speaker 2 (05:26)
+Because there's stuff in here. And there's stuff in here, and there's stuff in here, and there's stuff in here. You will need to present to the sponsors and so instead of presenting three different templates, I'm like, okay, let's aggregate the most important stuff that the governments would care about into the decision brief. 
+
+Speaker 2 (05:49)
+That's the only I guess feedback that I would have, but like, for instance, if you said Claudia, listen, I'm not going to do the decision, but we're not ready for the decision brief right now we're going to use our solution proposal right down with our, and I'm going to change the steps, and I'm going to put the steps that I think are the ones that I'm fine with that. 
+
+Speaker 4 (06:07)
+I mean, I don't really care, but 
+
+Speaker 1 (06:09)
+I think actually Keith is not fine with that. 
+
+Speaker 2 (06:13)
+Okay, we're to see 
+
+Speaker 1 (06:14)
+So he thinks right like We need we need. He says that we need free alignment, which is totally fine. And I don't disagree with that either. 
+
+Speaker 1 (06:24)
+So that's something that I didn't do this time. I mean, if I change those steps right? Like whatever. 
+
+Speaker 1 (06:32)
+All the sun doesn't hot bees if I think that these need to change then. We need to prealign with Keith, I think he said, Austin, and Juan and The weather The other architect. 
+
+Speaker 2 (06:50)
+I think in Japanese changes. Like, so tell me, so okay, let's let's start here, okay, cme, I mean, let's, you don't have to worry about slides or anyway, yeah, so what's going on with the Bedford data situation? 
+
+Speaker 1 (07:07)
+Nothing has happened with the Bedford data situation. So Right, so I don't know. Yeah, so nothing has happened. 
+
+Speaker 1 (07:19)
+The only thing that we know we have plans. The only thing we know is that Bedford is producing data for 4 tests, and that Connie would in the business ultimately would like those data to be They're doing, they're doing Lotus notes, I think, is what it's called, okay. They're storing the data and lot 
+
+Speaker 2 (07:43)
+Okay, and do we have a client to take it out of it with 
+
+Speaker 1 (07:46)
+My recommendation and I aligned with the quality group on this as well as usenia, for feasibility, would be to roll out lab damage the lab bantage. And train their only their lab supervisor to minimize the number of trained 
+
+Speaker 2 (08:04)
+So this is what I would say is that is the status The status I would say for that piece is we are exploring whether you know, my advantage would be a good option to take out the data from Lotus notes. We've discovered that data for Bedford is in Lotus notes, right? And you know, we are exploring how that data is structured in Lotus notes, and if there's a possibility that that data could go into a lab vantage, we have to do the configurations for lab vantage, in order to get that data in there, and then we'd have to load the historical data into lab bandage, so that to me is a status update. 
+
+Speaker 2 (08:45)
+Yeah, and we have a plan. So I don't think that you don't have a plan, you have a plan. 
+
+Speaker 1 (08:50)
+Well, I have an option, and then that was that was something that's what this is trying to show. We need. A decision like is that actually going to happen, right? 
+
+Speaker 2 (08:58)
+No, no, but we don't need a decision from this group. Okay? Right? 
+
+Speaker 2 (09:01)
+I mean, because if you think about difficult, let's go back to see what this group does, okay, what this group does right is they decide. I should say this, okay, you do need a decision from this group if and only if you know we've had kind of some. So, this is your proposal. 
+
+Speaker 2 (09:21)
+Have we had any discussions with anybody other than As in the business, I'm like, okay, is this? Is this the direction we should go? 
+
+Speaker 1 (09:30)
+I don't know how you're defining business in that term. But I can tell you, is that weird? 
+
+Speaker 2 (09:34)
+With Connie, and with that one 
+
+Speaker 1 (09:36)
+We've talked about it with Connie, we've talked about it with Austin, we've talked about it with Austin austin thinks it's good we've talked about it with evident. We've talked about it with Evan. We've talked about it with the lab supervisor there at Bedford, and this is an equality group. 
+
+Speaker 2 (09:57)
+Has Keith been any discussions on this or not? 
+
+Speaker 1 (10:00)
+No, he doesn't care about that. I mean, I told him that he yeah. 
+
+Speaker 2 (10:05)
+We should, you know what? Because he already has the pipeline. From lab vantage to map hub or whatever exist already, so he should, because that means he doesn't have to create an integration from a lack of a lot of stones or wherever order to I don't even know this is within our network to be honest with you is better within our network. 
+
+Speaker 2 (10:30)
+Exxmobil, network. 
+
+Speaker 1 (10:31)
+I don't know what I do know is that they have. What is it CM, the cloud machines? 
+
+Speaker 2 (10:40)
+Yeah, yeah, but what I mean within our network is do they work within the ExxonMobil? Infrastructure network. Can they access, you know, our systems? 
+
+Speaker 2 (10:55)
+I don't know 
+
+Speaker 1 (10:58)
+I know that they can access lab damage. I don't know if they can access. 
+
+Speaker 2 (11:02)
+So they can access that advantage, and they broadcast it, access our systems, but with as Lotus notes within the same 
+
+Speaker 1 (11:11)
+That's, that's what I'm saying. I 
+
+Speaker 2 (11:13)
+So that then then your status is I need to I need to explore where this Lotus notes. Instances, athlete. And you know, if you're certain that they can access rl advantage, how come you're certain of magisters? 
+
+Speaker 1 (11:31)
+Um, I checked with Austin, we were not sure, so we got him. Set, we got the contact there, set up with an account, and then he was able to use his. I think it's cloud machine. 
+
+Speaker 4 (11:44)
+What is it is it in the cloud? It's live and just in the cloud. Yeah. 
+
+Speaker 1 (11:47)
+I didn't know that. 
+
+Speaker 4 (11:48)
+You know, oh so it's a browser. 
+
+Speaker 2 (11:50)
+But you are okay, anybody can access, as long as we have access. 
+
+Speaker 1 (11:54)
+Yes, exactly. Okay. 
+
+Speaker 2 (11:57)
+I didn't realize I thought it was AI thought they were. They were servers on premise's servers. 
+
+Speaker 1 (12:03)
+I don't think so I thought they were awesterners, but I could be wrong. I mean, I don't know. 
+
+Speaker 2 (12:07)
+Yeah, yeah, even if they're AWS servers depends on how they set them up right? Okay. Yeah, so AWS is weird, so even if stuff is on AWS, it doesn't mean it's browser. 
+
+Speaker 2 (12:21)
+They could have set it up, just like they had set up on promises. I don't have right I mean, so I don't know these things, right, and this is what Austin and the it team were supposed to be there to help us with right now. Those things 
+
+Speaker 1 (12:31)
+Yeah, I mean, that was that was a question that I did pose, I would say, a couple times to Evan. 
+
+Speaker 2 (12:39)
+And you can say, we're exploring it, there's nothing to talk with that. I mean, that's the status, the statuses we're exploring, you know, we know that they're capturing it in some Lotus notes database. You know, at this juncture, we don't know where that Lotus notes database. 
+
+Speaker 2 (12:53)
+Lives we're exploring to figure out where it lives, and what does that structure of that data look like, you know, going in or proposing that, you know, they use lab vantage, our lab, vantage instance, right to get their data in of course, you know, we would have to set up master data, whatever. It's called advantage in order for them to be able to do that, right? I'm guessing we can't do I don't know when you tell him we don't, and you know, once we do that, then we can go ahead and get them get the data. 
+
+Speaker 2 (13:23)
+You know, in there right and what's the name of the lab of the back for lab has agreed that, you know, they would be willing to explore that with us or whatever, right. And you know, our next steps is to better understand you know, there are Lotus, no data structure, you know, in a story. But that's the bet. 
+
+Speaker 2 (13:46)
+For data that's where we're at with the bed for data, and then you know, the other data, you know, from for Avery on, I we're also going to get that loaded into 
+
+Speaker 1 (13:59)
+Yeah, vantage. So my recommendation there is this is actually very straightforward, just loaded as a third party. Lives tests and then set up the master data. 
+
+Speaker 1 (14:11)
+And 
+
+Speaker 2 (14:11)
+Let's step back a little bit, so I'm just I'm just giving you those as examples. My question to you is okay, so tomorrow's presentation, right? II I do cringe a little bit at introducing a new template. 
+
+Speaker 1 (14:28)
+Also, this is what I was trying, I was trying to 
+
+Speaker 2 (14:33)
+Yeah, I migrated you, but this guy here, he's not using our temples. Okay, right, wrong. We're indifferent. 
+
+Speaker 2 (14:39)
+He's not using our temples, okay, but we want to be using our templates, right, whether it's one of the 3 templates for M or whether it's the brief, but we gotta get stuff in our templates, right, and why? Because more and more, you see this guy, if you go all the way up, Don right? Don is really just, you know, saying, hey, what is the work that I'm doing in the data foundation? 
+
+Speaker 2 (15:05)
+Which really doesn't, at this point, has already been approved. He's just kind of giving us an update, right? So that's kind of different here with us. 
+
+Speaker 2 (15:12)
+This stuff, some of the stuff that's been approved, I think proxima has been approved. 
+
+Speaker 1 (15:16)
+But what do you mean by approved? And when 
+
+Speaker 2 (15:20)
+Yeah, so this is what the government's all about, right? So the idea behind the governance right? Is that they are going to review requests, you know, that, come in, right, and these requests will go through this approach of 
+
+Speaker 1 (15:38)
+But what was the request? 
+
+Speaker 2 (15:42)
+The first was yeah, so that was the slides that I had sent to you over, so let's take a look. So it's like so for proxima, right? This was the if you will problem or use case that they were pretty. 
+
+Speaker 2 (16:01)
+They were improving, you know, to remove data, I guess into in a way. That's not like instance right from some of our systems right? So you know that I think in the email that I sent to you, they actually 
+
+Speaker 1 (16:22)
+Can I ask, did they approve a timeline or any sort of like commitment? For Like, I'm just trying to understand 
+
+Speaker 2 (16:31)
+A pretty good time and they just approved that this does not contrary in concept. This is not contrary to what we don't do with our work. God, right? 
+
+Speaker 2 (16:38)
+That's what they've proved. And so, you know, this whole, this sheet was supposed to be kind of if you will the timeline, but it's not completed as you can see, target delivery, isn't there? Right and and so this is why Keith was saying, well, these are my items, but these are items, you know, aren't my items so I don't know when they're going to get done. 
+
+Speaker 1 (17:01)
+Or so, and so what Keith said is he he cannot provide this until these are delivered? Well, it's a little bit different, he can't 
+
+Speaker 2 (17:14)
+Yeah, he would provide his timeline if he had this stuff, but because he doesn't control this stuff, this is the data. Yeah, so if the data doesn't, he doesn't know when he's going to have the data, then he can't say when he's going to do these days. 
+
+Speaker 1 (17:27)
+It does, but These are also There are just so many more there are like, these are actually well. This one is very easy. But is it I think so. 
+
+Speaker 1 (17:48)
+I think some. Now 
+
+Speaker 2 (17:52)
+What do we know if we're going to bring that into advantage? Or if we're going to 
+
+Speaker 1 (17:56)
+That would be my recommendation. My recommendation would be to bring it into lab, vantage and into a PDF. Whatever format that they're providing it in 
+
+Speaker 2 (18:09)
+Well what that matters, right? Because I think, you know, if they provided in PDF, then have we investigated, if you know, that would allow, you know, this project to be able to do the analysis that they need to in snowflake and in a match h*. 
+
+Speaker 1 (18:27)
+If it's brought into lab, manage via a parser, yes. 
+
+Speaker 2 (18:31)
+Of course, it's partially the same thing as a pedi. 
+
+Speaker 1 (18:33)
+No, it would require a Item right for research IT to develop that purser, that would be like an additional mineral for them. 
+
+Speaker 2 (18:42)
+Okay, so then is that pediatric format or like, actually beta into lab advantage? And the reason I'm asking that question is because I've talked to you saying it And yes, andia has told me that historically. Vendors were providing their data and pediatric format, but that that in and of itself is not super helpful. 
+
+Speaker 2 (19:05)
+Because they are not able to analyze the data, you know, to the degree that is, you know, I guess that you're able to, if you actually bring the data into that vantage. And so what she was testing is she was testing that somebody in South America, I don't know for what project or for what equipment to actually put the data into lab bandage, instead of doing the PDF so that they are able to aggregate and show the data and analyze it better in Matt hubb, or any other place where they're going to do a data analysis. 
+
+Speaker 2 (19:43)
+So she had said she had told Connie, I think you mentioned this too, last week she told Connie that, you know, hey, let's go ahead and do it the same way. My, you know, kind of concern is, are we sure that we should be doing that? Because Connie brought that up as a question, if you remember Connie said, hey, are we should we be doing that as a go forward approach and just putting it into lair vantage, or are there some things we need to worry about so that, you know, we don't end up in trouble, like not me quality safety compliance things right that we typically meet with our data so, you know, we've got to be careful that you know, whenever I'm whatever you're telling me, I want to do the right thing, Qualia, I remember, she told me her vo I want to do the right. 
+
+Speaker 2 (20:25)
+I want to, that's why I'm asking you, why I don't know what to do with this thing, right? And I said, ooh, it sounds like we need to kind of validate that putting vendor data that we're able to, you know, clearly. Demonstrate, this is whether or not data, our data says that we're not held to the same standard as we would be held for our data. 
+
+Speaker 2 (20:45)
+Now, whether all of that has been looked at what agreed upon all of that. That's why I'm saying, when I said the statement, you said this is easy. And I said, I don't know, I would think that we'd have to kind of do some of that lead work. 
+
+Speaker 2 (20:58)
+Yeah 
+
+Speaker 1 (20:59)
+I think you're so we did so I did meet with Connie and yassenia to revisit this topic a couple of times and we The PDF sensitivity around parsing pdfs wasn't brought up, so I'll test that again. What I did here is that it should be straightforward to extract the data using a parser. Coming from the third party, I also checked with our quality team to validate some of the other things you were just talking about. 
+
+Speaker 1 (21:29)
+And that that is that's a go forward. There's no issues there they gave. They gave direction around how we could accomplish that. 
+
+Speaker 2 (21:38)
+Okay, and is that is that what? Yes send is doing or 
+
+Speaker 1 (21:44)
+I didn't hear about the south Americans. 
+
+Speaker 2 (21:46)
+Well, even just as a pattern right? I mean And like, you know, so then let's just pretend for 5 seconds that she didn't do it for South America, because she didn't know, but now that she knows, you know, to make sure she uses that pattern for everything going forward, that's external, yeah, so that we don't end up. Feeding ourselves into Bind. 
+
+Speaker 1 (22:07)
+Yeah 
+
+Speaker 2 (22:08)
+So that's why my thought process is like when you're providing kind of this update, it's really about that, right? Hey, you know, we still have to validate XY and Z right? And we're going to do that. 
+
+Speaker 2 (22:17)
+That's going to be part of our approach, our part of our process, right? But that's really what 
+
+Speaker 3 (22:21)
+Hang up is right and getting this data. 
+
+Speaker 2 (22:23)
+Ready to go right and the same thing for number two, hey, you know, we have some steps here that we need to do. We need to figure out what this latest notes data is we're going to kind of figure out what it looks like, I'm making these things up, I'm guessing 
+
+Speaker 3 (22:33)
+This is what needs to be done right, just based on what you're 
+
+Speaker 2 (22:36)
+Let me write, and then we kind of figure out, you know, what masturbated, do we need to put into or comp? 
+
+Speaker 1 (22:42)
+That's kind of what this is showing, though Qualia, it's in a different format, right? 
+
+Speaker 2 (22:48)
+Okay, you can take it from here and just kind of 
+
+Speaker 3 (22:50)
+Structure it that way, right. But I'm suggesting we don't. We don't introducely yet another template right? 
+
+Speaker 3 (22:58)
+That we, I don't care what template you use either. This one of the 3 from it right or the or the You know, I guess brief write decision brief, I don't care, right, but let's kind of stick to our already established ways of I guess articulating this data. So that 
+
+Speaker 2 (23:20)
+I don't introduce yet another one. 
+
+Speaker 3 (23:22)
+And then we get input, like, okay, well, I don't understand where we're at with this yet, you should understand we're at because we're using this format that you said, and then we could usually articulate what's missing. Okay. 
+
+Speaker 1 (23:35)
+Yeah, I guess II was just trying to I was trying to stick with a single format, but not one of the brief ones and Keith's keith's additional comment was that really? I shouldn't be using any of the like. Really? 
+
+Speaker 1 (23:56)
+I shouldn't be using. This one, this one This one or this one, because they all know 
+
+Speaker 2 (24:06)
+And that's true. 
+
+Speaker 4 (24:07)
+That's true. Now. All that said he already gave you this one, and the other one, and so my thought process was leave his stuff alone I wouldn't overwrite his stuff, but if like you wanted to add additional context here you could Could I? 
+
+Speaker 4 (24:24)
+You wanted to add, you know, you know, lines 1 through 50, and then say 51 through 54. Its, I think that's perfectly fine or something wrong with that right. I mean, at this end of the day all you did was explode these to be more detailed right. 
+
+Speaker 4 (24:40)
+But you wouldn't take away their stuff because their stuff is their stuff I totally agree with that, and I mean, we shouldn't be They know what they need, right? I mean 
+
+Speaker 1 (24:49)
+That's what I'm saying like the parcer, for example, that that's nowhere on here. 
+
+Speaker 4 (24:54)
+Yeah, but that's okay, right, is that is that something ID needs to do something with the purser. 
+
+Speaker 1 (24:59)
+Yeah, that's well, I guess that's a question. And I assumed I mean, who was, who was making the pursuits, its research. It isn't So we're 
+
+Speaker 4 (25:10)
+We're exploring. Okay. So then that's another question of Michael Hugh, and we kind of figure out, you know, how we're going to get a parcer. 
+
+Speaker 1 (25:16)
+So I don't know, yeah. 
+
+Speaker 4 (25:18)
+So what is the person supposed to do? 
+
+Speaker 1 (25:21)
+It's just extracting the data from the PDF for Excel file or CSV, file or whatever and then converting it into a format so that it can be loaded into the database. Right? 
+
+Speaker 2 (25:31)
+Imagine that we have a standard parcel. So every time a vendor sends it something, the purse is different. 
+
+Speaker 1 (25:41)
+The parser itself is different. Yeah, yes. 
+
+Speaker 2 (25:45)
+He allowed them to extend out the data. They want And so like we don't send them a territ. 
+
+Speaker 1 (25:49)
+The data is quite the laboratory. Data is highly. It's not a single parser, can't accommodate it, so 
+
+Speaker 2 (25:59)
+Oh, 1980, so it might be 50 parts, or it's more okay, so it might be 500 parts, but the thing is I'm trying to understand are we allowing vendors to give us their data. However, they want and we create a new departure every time or are we sending them a template? This is how your data should look like so that we can consume it within our systems. 
+
+Speaker 1 (26:18)
+I think. I think we do allow them to send whatever they want historically. And that, and II chatted with Aaron chatting with Aaron, that's a problem for other reasons because it, I guess they rolled out this minus functionality. 
+
+Speaker 1 (26:37)
+And that problem, the thing is like third party labs have their own safety standards and their own requirements. 
+
+Speaker 2 (26:45)
+Absolutely, but that shouldn't, that should not impact what we put into our system. 
+
+Speaker 1 (26:50)
+Right? 
+
+Speaker 2 (26:50)
+We need what we need. And that's what we need right. I mean, I want to say that and this is weird, why wouldn't we provide them like the standard format? 
+
+Speaker 2 (26:58)
+But okay, if we create, when then that's fine right, I mean, so I mean, if that's our standard approach right now, that's fine. Right, but then the thing that I would say up at the top is hey, you know what we are. Whatever it is that we're doing with this number one, right? 
+
+Speaker 2 (27:15)
+We're exploring, you know? You know, whether everyone's going to bring it in in PDF format, or if we're going to enter it directly in by advantage, we're leading towards PDF, and if we do, we're going to also need to explore, you know, availability of it to create parser, blah, blah, blah. Blah, right. 
+
+Speaker 2 (27:37)
+I mean, that's, that's to me. The update, right? 
+
+Speaker 1 (27:42)
+Yeah, I'm trying to find There's something else that this Kind of brings brings to mind I'm trying to find the presentation from. Here's So I was looking I was looking through this again. And I think I think this is Where's the presentation philosophy? 
+
+Speaker 1 (28:29)
+This is wrong. All right, I don't know if it's wrong, but I really have serious questions about this. So and I think Anita voiced the same concern when she was calling out applications. 
+
+Speaker 1 (28:42)
+And actually it doesn't match this slide doesn't match this slide slide. This is saying applications, limbs, why are these not part of limbs? Right good question over here. 
+
+Speaker 1 (28:55)
+If we look at this right we see Like intake form over here. This, what this means faa, my understanding is that there are 2 developers, and primarily what this faa thing ISIS developing pursuers, that's what they're doing, they're not really adding functionality to faa, they're developing pursers, or at least configuring them. 
+
+Speaker 2 (29:26)
+That may be true that Austin doesn't have his organizational chart, correct, but help me understand what does it have to do with Our situation 
+
+Speaker 1 (29:39)
+Well, because it is a line item for research it to do that. 
+
+Speaker 2 (29:45)
+Okay, and does have you talk to Austin? For example, about that. 
+
+Speaker 1 (29:53)
+No, no, no. Hey, I'm like things are coming in and Okay, so he's out this week, okay? 
+
+Speaker 2 (30:01)
+I hadn't talked to anybody and I can do it, too. 
+
+Speaker 1 (30:06)
+Evan is aware, yes, okay? 
+
+Speaker 2 (30:10)
+You've talked that one7 anyway is going to be developing everything, right? 
+
+Speaker 4 (30:13)
+It's Sean Hendrick, faa. 
+
+Speaker 2 (30:15)
+So fine, you know, and we're not making a commitment here, right? All you're saying is you're exploring with it, that a carcer is going to be needed, or you're talking to it, or you're going to engage with it about a parser and see what 
+
+Speaker 4 (30:30)
+That in you're not adding to their green items that keeps green items, right? 
+
+Speaker 2 (30:34)
+Such out we're at what we're saying is this is what we're doing now. As a result 
+
+Speaker 4 (30:40)
+After that might, we need an agreement agree On the update that we're getting right now, right? Paul. 
+
+Speaker 2 (30:48)
+What we're doing is we're checking into it. 
+
+Speaker 4 (30:51)
+We're gonna engage. I need to have a discussion 
+
+Speaker 2 (30:55)
+Okay. 
+
+Speaker 4 (30:56)
+I'm not adding though to their work yet until it actually becomes a reality. Then it would add into their work. So to me, I mean, I see it at this is pretty fooled. 
+
+Speaker 4 (31:07)
+In terms of How we articulate what we're doing right, and I do want to use the template so that there's not being perception that we're adding yet another way to talk about this stuff. This is the same way the same way what we agreed on, that's the way we're going to talk about this stuff, right where we're at is where we're at and right now, we don't have alignment with it, that they're going to create a parser, but we think this is what they need. So we're going to put on there, we're going to have a conversation with it to kind of align on whether a parser's needed, or when the parser can be done or whatever it is that we're thinking about right and then we give them. 
+
+Speaker 4 (31:44)
+In that way, we're giving them a status update that we're going to be coming back to you to get, you know, endorsement on this stuff. But we're still in the exploratory phase of these things that's why we 're not coming back to you yet. The likely decision that we'll need is we're putting, you know, we're putting data into lab, manage. 
+
+Speaker 4 (32:09)
+Right? That's the likely decision that we'll lead from the Counsel, right, and this is the CMB. 
+
+Speaker 2 (32:22)
+Come on, right, making sure that I know what I'm talking about here. 
+
+Speaker 1 (32:27)
+But I want to I want to make sure, yeah, well, you're playing 
+
+Speaker 4 (32:41)
+Yeah, see that's in question here in this architecture background so badford. Use limbs in question. 
+
+Speaker 2 (32:51)
+We're still validating whether they should or not. That's what you're doing. 
+
+Speaker 4 (32:55)
+You're validating and then at some point you're going to come back to this committee and say, hey, we're going to go ahead and put bad for data into limbs. Wear vantage. What's the other one st C and B&B.Tech, we're working on configuration, and a status update would be okay. 
+
+Speaker 4 (33:15)
+You know what, we've configured by of the 50 master data things that we have to do you know, we intend to finish the other? I don't know 45, you know by the end of Genuine and that's the sad something right, and then at that point we'll come back to you and let you know, hey, you know, all of the data is in lab bandage, including the Bedford Park beta, and you know, we're going to bring in the third party data instead of to a share. Point we're thinking to bring into lab bandages, so we're going to meet your approval to bring Bedford, and the third party data into lab bantage, that's our go forward approach, right? 
+
+Speaker 4 (33:51)
+I mean, so that's kind of what we want to be telling 
+
+Speaker 1 (33:54)
+Yeah, and I feel like Correct me if I'm wrong. But this slide does capture that essential information. I'm not sure if you had a chance to review. 
+
+Speaker 1 (34:05)
+But There's there's a task. There's what is the current status as far as my understanding, and then what's the path forward with that? What are the likely you know, deadlines that I've discovered? 
+
+Speaker 1 (34:19)
+And what are the things that I'll, I'm likely to ask them in the future. Fortress, now it's in the wrong format. Yeah 
+
+Speaker 4 (34:29)
+So I would say, yes, the only thing is when you verbalize this right, like, let's just say the SDC and the V tech right bet beta right that you're looking at there. Number one and number two, let's go with number one okay, you said 8090% R lab. Bantage in production today, right? 
+
+Speaker 4 (34:51)
+Yes, and there's there's no blocker. Is there a reason why There's 10% not in lab, Manchester City. And you like, talk about that 
+
+Speaker 1 (35:03)
+You have to. 
+
+Speaker 4 (35:04)
+Talk about, you know, hey, you know, the 10% is not there because wow, I don't know whatever the reason ISIS because we haven't done. You know, we have 15 methods, and we've only really worked right now Chess for 10 methods, but the other five are going to go in that bench. So we can deal with, I mean, that's going to happen. 
+
+Speaker 4 (35:18)
+So I don't think we have a block order for us to see whatever these story is right. When we should be able to kind of get the story, the other thing that I think is missing here is, you know, whenever you're talking to leadership, I mean, if you know this, and you probably know this better than by me, right? You kind of have to do a reconnect. 
+
+Speaker 4 (35:34)
+They're not going to remember all of this stuff. So you have to do some sort of a reconnect, right? This is why the template that I had put together is helpful, right, because and I'm not saying this is the only way to do it. 
+
+Speaker 4 (35:45)
+There could be a million ways to do it. Okay? But The reason it's helpful is it brings back into The 4, the forefront of what is this thing? 
+
+Speaker 4 (35:59)
+What is it that we're trying to do here? Why is this thing a bit valuable, right? What's the problem that we're trying to solve here right? 
+
+Speaker 4 (36:05)
+And then, and then we can go into, you know, an assessment summary that says, hey, this is where we're at, you know, these are the options. We're considering, you know, we're not ready for you guys yet, you know, but we'll probably be ready for you in another month. You know that that's kind of what I'm thinking is like, because nobody's going to remember, it's really hard to remember. 
+
+Speaker 4 (36:28)
+Like when we talk about 23 weeks ago or a month ago, short I like I like your summary. But just do the reconnect piece, right? Right, so that people kind of and he's one of these, I don't care whether you use, you know, peed's template, this template, I don't care, just as long as we use one of the agreed upon templates, right? 
+
+Speaker 4 (36:48)
+Because if we introduce yet another way of sharing this data, I think it is confusing, so 
+
+Speaker 1 (36:55)
+So my thinking going forward is basically one slide perturb. This digital governance scheme, no, no, but but I am 
+
+Speaker 4 (37:08)
+Because I think like, for example, it could be very. Let's just say you have a lot to communicate if I say I'm gonna add, you know, 4 points. Okay, but what's like that may be a lot of lots 
+
+Speaker 1 (37:17)
+If I can finish, so I was just gonna say one slide of this digital governance decision brief per each of those 3 topics, and then having a second slide immediately following with some of these details reformatted and appended, or added to the original format that like this one. Do you think that would be a good way of doing it that way? I can have the reconnect. 
+
+Speaker 1 (37:46)
+I can have the kind of high when you go out of it. Have the high level overview. Do the explanation of what are we even talking about? 
+
+Speaker 1 (37:57)
+What are the main things that we found, and if they have questions, we can go to the next one, which is one of the kind of artifacts I guess of the decision brief, which would be this dbat 1. 
+
+Speaker 2 (38:13)
+Yeah, yeah, I think that's fine, but I guess what I was trying to say with my statement. 
+
+Speaker 4 (38:20)
+Right, which I think is the same thing. You're saying, okay, so if you have this slide here. This decision request, why are we bringing this to the to the what decision do we need? 
+
+Speaker 4 (38:35)
+Why is it governance review needed? Because we intend to put additional data into lab vantage, we're going to be coming to you with approval for that. But we're still in the exploratory state, the stuff you have on the right hand side of your slide that goes. 
+
+Speaker 4 (38:51)
+There is that going to fit in this tiny box? No. I mean you're going to be a lot more, you can call it one decision requested and say yeah, you know, but but it's going to cover an entire slide almost right where half a slide to kind of just even state that and then like a business need and propose change you can say hey, you know what just to kind of reconnect with what we're trying to do here, what we're trying to do here is you remember, we had a diagram, what we're bringing in data, if you want to send a business scene and propose change. 
+
+Speaker 4 (39:19)
+If you want a state in there, we're bringing in data, you know, from various sources, so that we can create a do some analysis in snowflake, and under here under number two, if you want to also add the diagram that we use before right to kind of reequate people of all the sources of data, you know, here it is, right, you can do that, right? I mean, in other words, I'm not trying to confine you to what this page, what I'm trying to say is this type of content in a format that kind of follows a structured approach of what do we need from you, a reconnect of some sort that says, this was the need, right? 
+
+Speaker 4 (39:59)
+You can use a diagram you can, you can verbalize you can whatever, right, and then the third is kind of an assessment summary. In this case, you're not going to have all these components, because you're still exploring, you're not, you're not there yet, right, so, you know, instead of having all these. Components, maybe what you have is hey, these are the things that we're looking at, you, can you can say, hey, you know, what assessment, summary and options being considered. 
+
+Speaker 4 (40:23)
+And you can kind of say these are going to assess this is what we're, you know, considering, and this is this is probably when we're going to what we're going to do, right? These are probably our next steps. 
+
+Speaker 1 (40:35)
+That's this one, right? I mean, II guess I hear you, but I'm a little bit confused. I mean, you're saying we need to constrain the variance of the way that information is presented, and I totally agree with that. 
+
+Speaker 1 (40:52)
+These are the formats, right? We do want to be constrained. 
+
+Speaker 2 (40:56)
+Don't worry, but what I'm trying to say is not constrained to a one pages. We could be as many pages as we need if we need 10 pages to articulate. 
+
+Speaker 4 (41:04)
+That is fine, we need TED babes to articulate it. Where are we going to say one page? No, no. 
+
+Speaker 4 (41:10)
+I mean, if it 
+
+Speaker 2 (41:11)
+Into signs that this template, you know, that they're going to this is going to take an entire page and those others are going to take it a second page, okay, knock ourselves up, you know, I mean, why should that stuff trying to say with my statement, I wasn't really trying to say that you shouldn't have this context. This content is the right context of these issues. 
+
+Speaker 4 (41:30)
+He's in these templates, but not necessarily, because we're showing. If you're a single page, do you have to feel like, oh gosh, I can't say anymore? And I have so much more to say 
+
+Speaker 2 (41:40)
+Do it, do what say whatever you need to say, right? The only thing is I don't want to introduce a new format. This is that then people are like, well, what format does this fit into I thought I thought we all agreed that we were going to use these four things, these four differents, and now we have to. 
+
+Speaker 2 (41:52)
+Yeah. 
+
+Speaker 4 (41:53)
+Like this way of doing this right? That's the only that's the only thing that I'm trying to avoid here. Right? 
+
+Speaker 2 (41:57)
+And it's not because when it comes, it's just 
+
+Speaker 4 (42:02)
+What's very confusing? 
+
+Speaker 2 (42:04)
+It's different, and I just I don't know where we're at 
+
+Speaker 1 (42:07)
+Yeah, so let's tell you how 
+
+Speaker 2 (42:09)
+This is how, you know, you're at where you're at, this is why we need you. If you remember, this is what the problem was, and by the way, this is what we've done. These are the options we're considering, and we're going to come back back in. 
+
+Speaker 2 (42:21)
+Once again, more information about this, but I wanted you to know we have a plan. A big part of this is so that it knows Ig's boss, right? Which, in this case is correct, right? 
+
+Speaker 2 (42:35)
+He knows, hey, we're working on our side to give you what you guys mean, so that you can do, your green items that keeps your life. That's really what our intent goal is to face. Right, and it's more than the partnership too, right? 
+
+Speaker 2 (42:52)
+I think it's also, you know, doesn't know how short, you know, maybe she's busy with other stuff right now. She's insight, unlike what I'm doing, and you've done a lot of good like, showcasing. Coordinate with all these people trying to figure out, hey, where is and where's that? 
+
+Speaker 2 (43:08)
+What are we going to do with this that should reflect here somehow, yeah. 
+
+Speaker 1 (43:15)
+Yeah, I agree with all of that, I just, I want to make sure You know, clearly there's some history here, and I'm not privy to that history. And I'm getting like bits and pieces from different people Uber time, right? And the feedback you just shared was very similar to what Keith said about consistency in the way that information is being communicated to make it more efficient for people like Anita and Craig to quickly digest it, and that all makes sense. 
+
+Speaker 1 (43:46)
+I just want to make sure, and I really appreciate that, and I put these slides together before, you know, before I had internalized that so it's all coming together, like it's taking, I don't know, I feel like I feel like it's not taking too long like it's part of yeah, yeah. It's part of the process, but I just do want to make sure so from a an operational perspective, right, like operationalizing this, executing this That's my plan forward, but yeah, I'm gonna make one of these decision briefs for each of those 3 streams, and then I'm going to I guess I'll link to the different slides I'll put links in there. 
+
+Speaker 1 (44:30)
+I'll try the problem that I have now is, like heat seemed really like I guess I won't touch these. I won't touch this even though I do recommend changes here, but I can still walk through what. My thing, what my thoughts are right like, I think I showed you in the other one I guess I won't change this either. 
+
+Speaker 1 (44:50)
+Even though a lot of this is outdated, in my opinion, based on what I've found, but talking with Keith and Austin, they both have no update both of them said no updates. For last time. So that is their, and by the way, neither of them will be there tomorrow. 
+
+Speaker 1 (45:06)
+So neither of them can speak to that. I can at least add what I'm hearing what I feel like without stepping on anyone's toes that I can legitimately do, which is within my boundary, is I can at least add some information as far as I understand it to this slide, and I can certainly talk through my understanding of this one. And why I think it's wrong, or why I think it needs to be updated. 
+
+Speaker 2 (45:34)
+I'm curious you're asking, what do you think it needs to be up there? 
+
+Speaker 1 (45:40)
+Well, I don't think this one is correct. This is being explored as well right, like sending this emags, Kentucky, pilot data lab data to lab Dante. This is this is really a binder. 
+
+Speaker 1 (45:57)
+This is this is a question as well, right? Because there's an additional variant of sample manager, sample manager is a limbs, by the way. 
+
+Speaker 2 (46:07)
+What is writing up there? 
+
+Speaker 1 (46:09)
+Not ready. 
+
+Speaker 2 (46:10)
+No, the red line. 
+
+Speaker 1 (46:13)
+Strategy choice, not existing currently I assume that means Yeah, so I would certainly 
+
+Speaker 2 (46:24)
+And you're proposing that it doesn't exist, right? But you're proposing that that's the way it works. 
+
+Speaker 1 (46:29)
+Yeah, and I'm i'm I'm proposing adding one of these right? Decision boxes in there I don't think I I don't think it, I mean, based on what I've discovered so far. It seems like there is another limbs sample manager, which is possibly used across pilot plants that may be a better fit for this type of data. 
+
+Speaker 1 (46:54)
+And so I think that's something that We're exploring, but I that's missing from here. Okay, fair enough. 
+
+Speaker 2 (47:04)
+To apple managers at the top, they just put the commercial lab data, but not the pile label 
+
+Speaker 1 (47:09)
+But this is the nuance. It's a different sample manager, so this is kind of an important wrinkle. It's the same vendor apparently it is a different instance, different variant, different version, and it is not maintained or sustained by either operations, IT or research it that is part of the question. 
+
+Speaker 1 (47:32)
+So I'm trying to figure out who is actually sustaining. This seems like ericano's group I've been trying to find Nobody knows, but it seems like David's stunning. 
+
+Speaker 2 (47:51)
+I don't think so. 
+
+Speaker 1 (47:54)
+I thought he was in David or Eric. The king was great. 
+
+Speaker 2 (47:58)
+Oh, did he go to superficial? 
+
+Speaker 1 (48:03)
+Regardless, I mean, Austin doesn't know Austin explicitly, when I asked him, he said, we do not, we do not, that is not under our Sustained, that we do not have control or purview. 
+
+Speaker 2 (48:15)
+What's the outcome of going there instead of going to July 9th? In other words, or do they have to create another pipe into the data foundation? 
+
+Speaker 1 (48:27)
+II I don't know, but presumably, instead of going here, it would go up here right? Presumably, it would be a similar data model, similar data schema to this one so it would be this would need to get pulled forward in time, right, developing this 
+
+Speaker 2 (48:46)
+I don't know because I don't know what cph. I you're saying it's a different sample manager, right? I don't know if cdh is set up to take data from that sample manager from that other instance. 
+
+Speaker 2 (49:03)
+Yeah, so I think there's some exploring to be done right. If we go that route to Understand What It Means, but that's fine. I mean, we're, I mean that's what we're at right now, right? 
+
+Speaker 2 (49:12)
+We're exploring the stuff right to see if we have the right answers here, right? And if we don't have the right answers, then we change it. Right So I mean, I think It's okay, that for you not to change this, right? 
+
+Speaker 2 (49:24)
+I mean, or it could be, you know, that There's nothing wrong with you changing this either right, that you do know that right, but but but you would have to say there's so much you don't know, right. So in other words, if you were to change this, right, you can have your own. This is not change, but this is your own. 
+
+Speaker 2 (49:45)
+Right, your own could be like, hey, you know what, you know, you can take the same one and say, you know, hey, I'm not, I'm not sure we're going to go put a little X there, and say, I'm not sure we're going to go there. I'm not sure, where we're going yet, right? I mean, we may go to another sample manager, I'm still trying to kind of figure out where we're going, there's nothing wrong with doing that right? 
+
+Speaker 2 (50:05)
+But I mean, it's also nothing wrong with articulating it and just saying, hey, you know what I know this is what this chart that we showed before, but we're still kind of figuring out if you know, there are other tools that would be better suited for what we're trying to do here, you know, that's something I'm working, you know, working in partnership with keys. With what's Eric's group? Yeah Engineer, yes, global engineering, you know, to kind of figure out what are the right tool sets, right? 
+
+Speaker 2 (50:40)
+And by the way, I sent I sent the lady it wasn't Connie the other lady. I sent her to Eric's team Because she asked the lady who's running. This can't remember what are running this? 
+
+Speaker 2 (50:57)
+She engaged us, I guess, maybe a couple weeks ago, maybe right before you came and she so I told that to kanye, when we were talking about it. But I didn't even remember me right now. And I sent her over to Eric's team So they were presumably supposed to be having conversations with us. 
+
+Speaker 1 (51:16)
+But that's where the commercial lab you're talking 
+
+Speaker 2 (51:19)
+I wasn't involved at all commercial like I was a normal title. In the pilot plant And so I send them over pilot plant pilot lamb, I send them over to aeroc. Is that I knew that because I talked to Anita, I said, Anita, for what are the tools that should be used for child care for private lab, private planning? 
+
+Speaker 4 (51:42)
+And she said, oh go to Jose and Eric's team, you'll be able to kind of decide what are the right? The right setup for our pilot planes? He works for erkror. 
+
+Speaker 1 (51:55)
+That's one of the best people. So okay? Yeah, so I was talking with Seth Talbot. 
+
+Speaker 1 (52:04)
+I had been trying to understand yeah, he seemed a little bit confused about this piece as well, right? So I think we're all trying to 
+
+Speaker 2 (52:16)
+I don't know what the difference between a pilot plan and a pilot lab is. 
+
+Speaker 1 (52:20)
+Pylophine is where they may get pile albums where they test it. 
+
+Speaker 2 (52:25)
+Okay? And that gets the question that I would have, is So why would 
+
+Speaker 1 (52:33)
+Why would why would yeah, my my thinking 
+
+Speaker 4 (52:36)
+The data goes different ways. 
+
+Speaker 1 (52:37)
+That's my thinking as well. My thinking is, if there's a pilot plant, they're already generating samples, and presumably they Could be using sample manager, just like the other pilot plants, as far as I understand and we certainly know the pilot that commercial labs and commercial plants use sample manager, I don't understand why we would be funneling the data to lavage or anything other than sample manager, if that is kind of the standard. Approach that we used across the company, which is my current understanding, which is not to say that that's Tr. 
+
+Speaker 2 (53:15)
+It's your your logic is in any kind of logic is very sound, so I think we just say that, right? You know, we're still exploring whether it makes sense to have any of the Kentucky data go through that vantage. We may go through sample manager, right? 
+
+Speaker 2 (53:30)
+Even if it's a different instance, I would just simplify it and go a sample manager, right. There's some nuances you may want to say, if you want to say it, you can either have some nuances. On instances, the number of instances, we have a sample manager and how they're maintained or managed. 
+
+Speaker 2 (53:44)
+Right? So we're going to have to work through that that might create some complications or delays, but you know, the reality is that's what we think is the right stuff 
+
+Speaker 1 (53:53)
+So how does I mean? Here's a question that gets raised in my mind, because if it's true that glo engineering supports this other instance of sample manager, right? Which is a lens. 
+
+Speaker 1 (54:07)
+And They sit within glo, then doesn't that doesn't that kind of open up our scope considerably, because that is a limbs application. Within glo, yeah, yeah. 
+
+Speaker 2 (54:22)
+Now, but I think we've kind of made a come, I guess if you will. An arrangement right that they 're gonna keep that stuff right? So I mean As long as we work with them, and we're part of all under this group, right? 
+
+Speaker 2 (54:35)
+I mean It's okay, and we'll let them keep that expertise. That's fine, as long as we collaborate with them when there are needs that are going to use the tools that make sense right? In this case, sample manager. 
+
+Speaker 1 (54:50)
+Which totally makes sense to me, but I guess I guess I'm just trying to understand the discrimination between Different places, Claudia, like Bedford Park. Is that going to be a global I guess it is, it's an it's going to be M.Tech lab right like we acquired them. Is it glo, presumably I assume so same thing for 
+
+Speaker 2 (55:15)
+I mean, we'd have to ask her. I mean, I don't know that we are the ones to To know what the state of Africa and Sony and the This project, I don't know that I don't know who that's right. What's the state of the bears with effort markets? 
+
+Speaker 1 (55:34)
+Yeah, I just these are the types of questions that I just, I don't know the answer. 
+
+Speaker 2 (55:38)
+Yeah, and I think I would imagine that the right people to know what we intend to do with beffort park and what the state of business affairs with them ISIS the business project point. Okay, I mean, where's Connie worth? What's her? 
+
+Speaker 1 (55:55)
+But. She Yeah, she's in. She's part of the venture. 
+
+Speaker 1 (56:01)
+If that's what she means. I think it's Mike richen's crew. 
+
+Speaker 2 (56:19)
+They wanted the portfolios. Yeah, they wanted portfolios. 
+
+Speaker 1 (56:23)
+How do you know that because they're under Elizabeth, you know, because they're under David hurrigan. That's why. Okay, yeah, I'm just, I'm learning the organizational stuff. 
+
+Speaker 2 (56:43)
+In no context, you're right, I'm worse than you. Okay, I don't have any any context into 
+
+Speaker 1 (56:50)
+I feel like I feel like my experience in lcs, considerably improved my context for understanding. Yeah, mtec, so I actually think that I mean Having what having like an understanding of different or is actually really useful. And so after all 
+
+Speaker 2 (57:13)
+Imagine that Connie has some context into what are we dealing with? For park, what is it? Where does it fit into the grand scheme of things in our business? 
+
+Speaker 2 (57:26)
+It's going to be a blow business, a third party left. But what is this I mean, she should be able to tell us that case, and that should, that should guide us right? 
+
+Speaker 1 (57:37)
+I asked her and she didn't seem to she didn't 
+
+Speaker 2 (57:41)
+Then, Michael, you know. 
+
+Speaker 1 (57:42)
+Okay, but I can ask him. So yeah, it's a lot of you know, I didn't ask him yet. I don't. 
+
+Speaker 1 (57:55)
+I don't know if it's 
+
+Speaker 2 (57:56)
+Michael doesn't know I would check with Jose. That's why. Because of the work we do Low engineering have low Yeah, flow engineering has context into these labs. 
+
+Speaker 2 (58:14)
+They work in all these labs. So they might have some knowledge of like what is these. So that's the way I would navigate it right. 
+
+Speaker 2 (58:24)
+Yes, and it is our kind of role to kind of understand from the business perspective, what are we doing here? 
+
+Speaker 4 (58:29)
+So when we go back to navigating it, we do have to kind of figure out. Yeah, yeah, yeah, that's what is this? What is this thing, right? 
+
+Speaker 4 (58:34)
+I mean, I've never heard of bad football park, either. To be honest. 
+
+Speaker 2 (58:37)
+So remember I think I told you that when we told you this, so I said we can't tell you something. Park members 
+
+Speaker 4 (58:49)
+Everything into Into 
+
+Speaker 2 (58:54)
+I'm technically springing. 
+
+Speaker 4 (58:58)
+Those are the only thing you let your locations are supposed to be left now. We have this bed for park thing, I'm like, where did this come from? 
+
+Speaker 1 (59:04)
+Although it is scheduled for retirement 
+
+Speaker 2 (59:07)
+Maybe that's what it is for. I just I don't know, I don't know that it's an ex on mobile place. But 
+
+Speaker 1 (59:17)
+Yeah, it's really, it's interesting, I mean, and this is something again I'm talking with Connie and Austin and Japan and We acquired them. We acquired nothing, so it's not a joint venture. Well, that's so that I think it. 
+
+Speaker 1 (59:42)
+Yeah, I mean, it's an it's weird, though, because they have like weird email addresses. It's like at ExxonMobil emacs or something like that.com. So it's not at exxonmobil.com. 
+
+Speaker 1 (59:56)
+They have weird email addresses, and we find certain people 
+
+Speaker 2 (01:00:07)
+But anyway, I mean, that's a question, yes, Mike, will she be able to answer, I mean, this is their project. Who else because I don't be able to answer that. I don't know why I'm another person by the second 
+
+Speaker 4 (01:00:18)
+Check checkbook is hopefully and CV has contact. They go and set up stuff all over the labs right in globe, so they should have 
+
+Speaker 2 (01:00:25)
+We have never worked in 
+
+Speaker 4 (01:00:27)
+And they say that that's a red flag right? Never worked at Bedford Park, and that's a red flag. But we probably don't own this day, a 100% I don't know. 
+
+Speaker 4 (01:00:40)
+I wouldn't speculate about it that 
+
+Speaker 1 (01:00:41)
+Yeah, I mean, so the point is like lots of questions. I don't have the answers yet, I just don't know yet. 
+
+Speaker 2 (01:00:49)
+That's okay. We could just like I said in our birthday tomorrow, but I would do You know, he's one of the templates, probably the I'm guessing the easiest point to use I sent you, I think, but I what I filled out right. Yeah, so that's an example you see how I didn't use one page. 
+
+Speaker 2 (01:01:05)
+I used 2 pages, we didn't fit. 
+
+Speaker 1 (01:01:08)
+Yeah, you know, oh, that's what you mean. Yeah, yeah, yeah. 
+
+Speaker 2 (01:01:10)
+And you know, I didn't fit, I mean, I'm not going to put it all on one page, just because 
+
+Speaker 3 (01:01:14)
+I come up with a stack of it, you know, and it's just so happy. 
+
+Speaker 2 (01:01:17)
+Who that we haven't 
+
+Speaker 3 (01:01:18)
+The approval for this one if you don't have it here. 
+
+Speaker 2 (01:01:22)
+We're just gonna include these guys. 
+
+Speaker 3 (01:01:29)
+And so like, if you go back to my example 
+
+Speaker 2 (01:01:33)
+You probably, you know, instead of Assessment, summary, right? You might not have everything that's in the assessment summary. Because you haven't recommended solution. 
+
+Speaker 2 (01:01:49)
+We don't have one right. Do you just have what you have? And just make sure you're really clear in what you're providing, hey, this is just the status update, we don't yet have a solution. 
+
+Speaker 2 (01:01:57)
+We haven't gotten the architects involved, because we're still in an exploratory state. Right? That means that it doesn't make sense for us to do the bdak. 
+
+Speaker 2 (01:02:05)
+You know, the B dad assessment, which includes the architects right? So we haven't done that yet. 
+
+Speaker 1 (01:02:15)
+Yeah, but having that activity breakdown? Okay, maybe it's not needed that level of detail. This stuff right is kind of this year's 
+
+Speaker 2 (01:02:27)
+So if you have a chirp Use it, put it in there, put it in that assessment. Section. Okay, this is what we have so far. 
+
+Speaker 2 (01:02:40)
+We haven't landed on a final solution, but this is what so far. This is what we have in order for us to explore and land on a final solution. Yeah, so you don't have to tab exactly what I had. 
+
+Speaker 2 (01:02:51)
+We just put whatever is true. 
+
+Speaker 1 (01:02:53)
+There you go. 
+
+Speaker 2 (01:02:54)
+That's what I was trying to say about that. Right? And if like, you see nobody, you know what I need backslides, because I'm going to use one slide or 2 slides for this, and then I'm going to use, you know, 2 slides for this, and that's what I mean, sorry, whether you do that. 
+
+Speaker 1 (01:03:19)
+So I Let me work on revising, as Before tomorrow's correct. And as far as like, how this is going to go, right I mean, I can't. I can't pull up a presentation right now. 
+
+Speaker 1 (01:03:48)
+So I mean, here's what you here's what I have, right? This is the one that's on there, I'll revise it. But So okay? 
+
+Speaker 1 (01:04:00)
+What did you say? His name was dying dying? Don won't go ahead and do we'll talk through this. 
+
+Speaker 1 (01:04:07)
+Am I leading the whole discussion? You're leading it. Okay, okay, good 
+
+Speaker 2 (01:04:16)
+So I run, it apparently, I would say, that's what I heard 
+
+Speaker 4 (01:04:21)
+I wasn't running it last time. By the way, but I'm running it as 
+
+Speaker 1 (01:04:25)
+One more thing about that, so because I was talking did the connect with Keith, and he did mention he had no knowledge of this. He didn't know. So he's, he's not he of this meeting tomorrow, so he's not on the invitation, I don't know if he should be. 
+
+Speaker 1 (01:04:42)
+He asked me to forward it to him. I said I would check with you because I'm not sure if that's the intention or not, but he's gonna be out tomorrow anyway, like I said so he won't be there. Oh, okay. 
+
+Speaker 2 (01:05:01)
+Maybe it was boarded to him because I don't see him as a standing. Remember 
+
+Speaker 1 (01:05:08)
+Yeah, I just told him I wasn't sure about the intended audience specifically, so I wasn't, I didn't forward it to him because I wasn't sure. So anyway, that's That ball was in your court. You can decide what you think is supposed to football with there. 
+
+Speaker 2 (01:05:26)
+So So I took the insight that Anita had 
+
+Speaker 1 (01:05:36)
+I just 
+
+Speaker 2 (01:05:42)
+I just copied it. 
+
+Speaker 2 (01:05:55)
+I shouldn't hear this correct. But correct? 
+
+Speaker 1 (01:05:58)
+That's why I don't know. 
+
+Speaker 2 (01:06:06)
+Well, because Juan juan is not part of it, but I just asked, it's not so I assume that. 
+
+Speaker 4 (01:06:22)
+Being in like that, I need to have this bright foot time. 
+
+Speaker 1 (01:06:30)
+Okay. Any other advice? 
+
+Speaker 2 (01:06:40)
+Morning, I was just at the only thing I would tell you is, you know. 
+
+Speaker 3 (01:06:51)
+In yourself too, like it's So we should have, you know, what is going to cause you issues later on with, like, I'd say, hey, well, we didn't agree on that. And when you put the word that I'm exploring it, we're figuring it out, I still have, you know, it's an interface with the or whatever you kind of are putting it, you know, as a maybe. 
+
+Speaker 2 (01:07:17)
+For my personal pay for sure. 
+
+Speaker 1 (01:07:19)
+Yeah, and also I don't want to ruffle any feathers by Overstepping, the artifacts that I edited, so I'll try to keep those any alterations, highly surgical and targeted, and 
+
+Speaker 3 (01:07:40)
+And you can, and this one you, this is, this is yours. This one is mine. I'm sorry, this one's yours. 
+
+Speaker 3 (01:07:45)
+This one's yours, you do whatever you want with it. Anyway, just as long as you cover these components. 
+
+Speaker 1 (01:07:53)
+Yeah Got it. Yeah. 
+
+Speaker 3 (01:07:58)
+And if I mean, if it makes sense, I don't know if you In case of question comes up, I mean, maybe another good approach would be to keep some of those slides in the background. You didn't create, but they created for the ones that exist, right? And all the ones I sent you to you. 
+
+Speaker 1 (01:08:14)
+Yeah, yeah, I kept those in arch. 
+
+Speaker 4 (01:08:17)
+Yes, it's a wild yes, yes. Yeah, just, you know, well, not like all right, let them hear 
+
+Speaker 1 (01:08:28)
+Wait, this is no, this isn't even one? No 10 no. 
+
+Speaker 4 (01:08:30)
+Oh, that's a November 1. 
+
+Speaker 1 (01:08:33)
+Anyway, yeah? 
+
+Speaker 4 (01:08:34)
+Anyway, sorry I know what you're saying, as long as you put them, there, you know, I mean, and did you did you? So you only have the chart you only have these 2. I'm saying like the B dad thing and the right if you want to put them in there, too, just in case you get asked questions. 
+
+Speaker 2 (01:08:50)
+What is that? You know, you never know that I can come back and say hey, you know what about last time we sent blah, blah blah and then you can say, yeah, we did, but 
+
+Speaker 4 (01:08:57)
+You know? Yes, I know. We 
+
+Speaker 2 (01:08:59)
+This is what we said. But you 
+
+Speaker 4 (01:09:01)
+This time we found out that's 
+
+Speaker 1 (01:09:04)
+Yeah, and I would also suspect Claudia that this doesn't go perfectly, the first time I mean. There's going to there's gonna be like It's not going to be exactly what people want. So There's just going to be an iteration, so anyway. 
+
+Speaker 4 (01:09:23)
+Well, and the other thing is, you're going to find out big new things. Every Yeah, right, like right now, you're exploring these things. And the next time that you present this, you found out that this can't be done and that can't be done. 
+
+Speaker 4 (01:09:33)
+But this other thing can be done. So I mean, so then it's gonna evolve. That's why at this point, it's just like a summary, right? 
+
+Speaker 4 (01:09:41)
+This is where I'm at right now. I may not be the same place next month. 
+
+Speaker 1 (01:09:53)
+Sounds good. Thank you for meeting. Thank you for your for the feedback it was. 
+
+Speaker 1 (01:09:56)
+I'm glad it, yeah, I'm glad we talked. I don't want to disrupt progress that's been made or at least I want to minimally. 
+
+Speaker 2 (01:10:06)
+You have made yourself a lot of progress. Sometimes Beyoncé. I mean, like I said, coordinating with other people, it's a lot of work Because it's like 
+
+Speaker 4 (01:10:17)
+A bunch of people 
+
+Speaker 1 (01:10:18)
+It's a lot of people. 
+
+Speaker 4 (01:10:21)
+And I understand that trust me 
+
+Speaker 1 (01:10:23)
+Yeah, I'm sure. 
+
+Speaker 4 (01:10:30)
+We're our own worst planet. 
