@@ -1,0 +1,461 @@
+Speaker 1 (00:28)
+Will we 1 or 2 more minutes? I think we're missing Why did a person 
+
+Speaker 1 (01:05)
+If we did not have just started some worrying, if we had everybody joining, so thank you so much for making the time to be here this morning. The 3 topics to cover today in our digital conditions. Connect me for this month. 
+
+Speaker 1 (01:16)
+All of them are updates, so I think the good news is we're not making decisions this month, but we are just hearing where the initiatives that we have discussed in the past. Today, so we have gone here with us is going to share a little bit about the embassy data update, share a little bit of this progress and upcoming activity. We will also revisit the CMB and approximate requests that we talked about, I guess a couple of times now during our sess. 
+
+Speaker 1 (01:40)
+We're going to review progress. We're really going to hone in on data captured in limbs and where we are with that, and that's just going to be taking us through that update, and then we're going to review a recent request that just come in related to a new lab portal. For French, one for non metallic, this is initially with a project request to create this portal, but, you know, we were able to come into the scene and talk a little bit about the need, understand a little bit better, and also kind of chime in in terms of what might be the right solution. 
+
+Speaker 1 (02:09)
+When I say wait. I'm talking about our partnership here, right folks, it and digital business enablement, right, so we'll talk a little bit about what that is, what it entails, and what the value of that is and how we're going to proceed. What are the solutions that work towards those are the 3 plans topics. 
+
+Speaker 1 (02:25)
+For today, any common detection related to the agenda Are we good? Let's go ahead and jump into the first topic, which is the efficacy data update, and I'm going to go ahead and pass it to you, John. 
+
+Speaker 2 (02:40)
+Here I've been 20 years, all this thing was going to cover this, but the haze out to him building it on his behalf, even though it's for embassy just to provide some background. We had initially submitted 2 embassy use cases one was for rich compliance, and the other was for occupational exposure limits. And they asked were to aggregate their product and at the time when this was first brought to I think the determination at the time was it wasn't necessarily within the scope of Marty Garner that we needed to work this side of base. 
+
+Speaker 2 (03:09)
+So that's the path that we had pursued, so I had worked with on stand with one with Eileen and a few waters, you know, to just kind of scope and get us to where we are based off of the last discussion or alignment meeting that we had in the past that we agreed and it made the most sense was for us to essentially temporarily bypass the research foundation that still didn't work just because they're inventory is in place, you know, processes are in place in the world at the point of where we can move and you know, waiting for the foundation to be in place, you know was obviously going to slow the state. 
+
+Speaker 2 (03:40)
+Yeah, so this is a tactical solution to allow us to. Get something that's more of a minimum, valuable product, you know that we can later integrate into the research data foundation so with that being the case, the agreement was, let's make sure that we create our inventory net with the business glossary that the tree has been working on for all the research and whether we're not going out and doing something different, you know, so we use that same construct to map our data to the research business blossom, and then we identify gaps, you know, we call it that the gaps and our gaps, which essentially are the advance majority of embassy data, has been accounted for within the business global service. 
+
+Speaker 2 (04:16)
+Collaborative effort that we had with Denmark, one, we also mapped elevator elements, you know, to the model that dmitrii had put together, so you know, we're not deviating from there, and we're at the point where one can now be able to conceptual model for the aggregate data product that we're working on, and then eventually get the logical and the physical that one of the delivery teams will work on the other thing that we aligned on is, rather than use the core rte contained st and with snowflake for the data ingestion, we were going to use the exploration zone that way we don't interfere with, you know, the redo that, you know, both Juan and Massey all are trying to do with the core inventory. 
+
+Speaker 2 (04:52)
+So basically we're working, you know, you know, a different landing zone, and then once the eventual zone is in place, then we'll move, you know, all data into the rt zone, the other thing that we agree to was rather than do the curation within the research foundation itself, we will do that at the aggregate product level you know so the applying of the business rules, you know, the complaint, the data downsampling, the implication and all the things that typically would happen at the foundation level won't happen at the aggregate at the aggregate data product level, and it will document everything that we do obviously working with the architects and the msca it team to ensure that we're in alignment with what particular art is trying to do, and that once that's in place. 
+
+Speaker 2 (05:32)
+And there is a foundation is ready. Then the integration would be, hopefully a simplest, you know, activity you know, so this allows us to get, you know, the mdp that we're going for and not necessarily digging it from what the roller is doing it at the end of the day, or we also learn from whatever. We're doing, and I think it's making surely beneficial for all bodies. 
+
+Speaker 2 (05:49)
+So that is the alignment that we have, and at the moment we are currently in the process of now, you know, planning to ingest the data from our sources and the discussion that we had with Keith and Juan and Austin was rather than relying on the beta platform team, where we're going to leverage the embassy it team. So this is a team that's responsible for splitting the vast majority of embassy applications, and it will challenge that team to help us with the data intention process that we're not logging down the black and team. 
+
+Speaker 2 (06:15)
+So let's get around where we are. 
+
+Speaker 3 (06:17)
+Yeah, for dealing with support, and this is aligned with the long-term kind of vision of what's the discovery, your exploration zone, and then the other promotion to the information is also in the iPad, it's a food process that Eileen has laid out in teamwork set, so we 're trying to follow our whole responsibilities here, and this has been a good one to stress us. And we're 
+
+Speaker 4 (06:32)
+I don't know how it's like the interim solution, and then longer term you know, you want to get this to the research data foundation, how do you guys plan to govern the data, right? Because we're going to promote that to the foundation, we want to make sure we're governing it correctly. Out of the game, even in the interim phase. 
+
+Speaker 4 (06:45)
+How do you guys go to govern the data? 
+
+Speaker 2 (06:46)
+You know, that's a good question. So in the discussion we had, we are coming to identify what our core process is, you know, will be. So from what the maturity had laid out, I don't believe there are 5 or 6 lab processes that map to the various domains the way we envision this as well, at probably 2 or 3 core processes that are embassy focused that would come, you know, that would be appended to that table, we will provide lead data support, we will also provide, and we will own those processes, and then, from our understanding, other entities or other groups that rely on our data set will provide data steward. 
+
+Speaker 2 (07:17)
+You know, for our core processes and our data data attributes, but yes, we will provide the leave data storage as well as the process of 
+
+Speaker 4 (07:25)
+So the data governance will be in line with like the CEO data governments by book. Okay, that's right. Follow the question that so we touched on aggregated data products, and it's kind of my surface level, it's an understanding of how the different data products work actually was. 
+
+Speaker 4 (07:40)
+You started with a foundational data product, you have integrated data product, and you have an aggregated data product sounds like we're jumping to aggregated data products. 
+
+Speaker 2 (07:47)
+Yes 
+
+Speaker 5 (07:47)
+But actually actually updated the slide 
+
+Speaker 3 (07:49)
+Today, number one to be very clear on that, and we put it actually in, the slides had aggregated, but that implies that it's governed by reo, right. This is interim, it's not that yet, it will have to be promoted and endorsed when the time comes in step 3, there. 
+
+Speaker 4 (08:00)
+We eventually have like a foundational data product that this would eventually 
+
+Speaker 6 (08:06)
+Actually, that incorporation into the foundation, but that was referring to luxury consists of replacing the source data that make that final load and from foundational advocatory integrated roads. So Yeah, that is what right. But what modified these Datasets as an aggregate, the product is that the lineage and then how it's built respects the structure I would bring together. 
+
+Speaker 6 (08:30)
+That's why yeah, we're cautious about paying it narrated problems to make it clear that even if we have some Local Gordon's, or even if the data set looks, let's say like a very development. 
+
+Speaker 7 (08:45)
+You know, a big question for you, on step 6 in the left hand block the right, and this might be premature. And if so just like, you know, we can talk later, but I'm curious what you mentioned, providing a realization to link the different analysis is that is that talking about reexisting tools that we already have access to, is that building something new? Is that is it buying or rent, you know, bringing in something new. 
+
+Speaker 7 (09:00)
+What's the thought? 
+
+Speaker 2 (09:01)
+You know, another question that's existed too. So today, we have 2 key dashboard. One is you'll click, you'll click fizz, so we would redo how the data feeds into the dashboard. 
+
+Speaker 2 (09:10)
+You know, using data coming from the data product Vs the district resources that we have today, that's the first one and the other one is our study index. So this again it's a combination of both metadata and you know, after they come in for different so that we would map directly to the What do we call it their aggregated, their product when they're into the global matter to that 
+
+Speaker 5 (09:28)
+I know this RBI, that's where it's screen. 
+
+Speaker 1 (09:31)
+I just said that if you're healthy back on the I guess if you will covering the data you mentioned on that you have like an office owner and data sports today, or we'll stand this up right? And I'm curious, like kind of looking forward do we kind of if you will bring in that data store or do your stores and process somewhere into our greater. If you will data foundation governance is that the extent they will be the same people, they will be the people that join centers, you will that overall, that overarching governance structure or our data foundations 
+
+Speaker 2 (10:00)
+Yeah, so for clarification, not for what I said, but for clarification, we will provide the lead later. This is based off the discussion I had with the literary we don't have that name yet, but we will, and it will also provide process owner for whatever those processes you know, were aligned on, which are still in the process of figuring out and then once we have that in place and I say no reason why they wouldn't be quarantilled. The brother, you know, research, you know, comfort, that would be the intent to begin with. 
+
+Speaker 2 (10:23)
+So yeah, I don't see it for I don't see any kind. Of obstruction weekend, that's integrated with whatever comes from the audio comes up with 
+
+Speaker 1 (10:29)
+But there's not that much thing like Barbie intramurally permits, it sounds like you're looking for somebody who will permanently be in those court. 
+
+Speaker 8 (10:37)
+Yeah, I mean something that the way I've been thinking about it is that you will end up having a table that says, oh I didn't remain so whatever traditional I just got characterization, you want to have there, you would have the leader, the steward and some other key roles. So what this would mean is, yeah, we will start to find a populist table, we'll have some names in better names that relate to the NC data. And we're going to have to do the right sport, you know, we're going to have to start building that table. 
+
+Speaker 5 (11:01)
+As we as we bulged out 
+
+Speaker 8 (11:03)
+Data products for a while 
+
+Speaker 4 (11:06)
+I go to calibra jj is where across the cup. This is my following the CEO of principles, everything the table you're talking about. All of that is that we go to galibra. 
+
+Speaker 4 (11:13)
+That's what we should be talking about. In 
+
+Speaker 5 (11:15)
+Yeah, yeah, it's conceptual table. I'm not saying it's an excellent movie. 
+
+Speaker 1 (11:21)
+The tournament also be an accelerated. 
+
+Speaker 9 (11:26)
+Just remember how many understood I eager this does this fundamentally just kind of get the embassy data like data foundation ready. And so when then it's ready to be adjusted into the data foundation, there's like it's just connecting the data pipeline, and then we don't have to do any additional work. Or I'm just trying to understand like how much of this is like stuff that would be taking anyway, if the time was right to get into the data foundation Vs stuff that we were kind of like moving forward on and then wanted to come back and rework. 
+
+Speaker 9 (11:48)
+And then before we're 
+
+Speaker 2 (11:49)
+Yeah, so our objective was to minimize any kind of future rework. That's the reason why we're trying to work in lockstep, with, like our order is trying to do, but as far as the specifics that I'll defer to want in terms of what that integration into the research foundation would look like is I don't know the technical 
+
+Speaker 6 (12:05)
+Yeah, so trying to necessarily do work. But let's call it the kind of delayed effort so that delay of foundational interprets that we refer to. It requires some But some people need to be completely that the database we complete before so and that's what was not referred to as like waiting for the for the foundation. 
+
+Speaker 6 (12:26)
+So basically what like once the foundation stood up, we have consolidated data model. And that's Let's call it AD1 anniversary, we should be able to start building those foundational developments. And the thing is that those additional developments, some of them will be part of this latest set of credit building, and that is like over time, how will that by the word that is proposed here will be incorporated into I think one of the Depends on these situations that we cannot anticipate all the missing pieces because that is actually additional amount of time or dependencies are going to use. 
+
+Speaker 6 (12:58)
+So there is a little bit of an uncertainty in work, exactly a little bit of the foundational intervals that we can come up. I will eventually be part of this, but what we kind of landed upon based on the work that mostly images doing on the gossip is that the data that will make this will be part of foundation development. The answer so the amount of rework I kind of also in that sense could be also answered. 
+
+Speaker 6 (13:22)
+That theory is on what are these particular problems, or whether we require interpols at set of middlepoints or not. So these questions will be answered the underlying once we consolidate those other elements. 
+
+Speaker 8 (13:39)
+Yeah, I mean, I would just say that we need to really strive for minimizing paywork. I mean, that's that's an obvious thing. But if it can really make like 
+
+Speaker 5 (13:47)
+Their foundation rating, we should just do it 
+
+Speaker 8 (13:49)
+If someone is taking the time to build these data in front of them, the way that we can take 
+
+Speaker 5 (13:53)
+I need to be bumped. 
+
+Speaker 4 (13:55)
+What's the? What's the missing piece for us to build a data foundation ready to figure our Airbnb and visit? My work on video officer reads like, what's the missing? 
+
+Speaker 6 (14:03)
+So it's like we're finding like we find water diversity, or it's also building those foundational data problems. And that is, I think the big, the big chunk of work, and for those databases to be the same place production to produce them, we also require the appointed data limit owners and stores. And all these dependencies that are part of our efforts within the data track of project Coronavirus. 
+
+Speaker 6 (14:26)
+So that's why I think it is the timeline confident that need like, I let's say, push us to go into this and tactical data assertion. 
+
+Speaker 9 (14:36)
+So this does not build foundational data products. No 
+
+Speaker 5 (14:40)
+I think a lot of always trying to say guys 
+
+Speaker 3 (14:41)
+Because we want to get our kind of key use cases in baseline for Aurora, for starting with the nerve and madame pestel Maine, see what we learn, get them, govern, get them documented, we're going to learn things it will change likely, so doing this one now is premature. 
+
+Speaker 4 (14:53)
+Marilyn. 
+
+Speaker 6 (14:54)
+I get not a little I was taking a Thanksgiving. 
+
+Speaker 2 (15:01)
+Any other questions? 
+
+Speaker 1 (15:03)
+But surely it's still this is for colleagues, education, but surely it's still the right thing to do because there's going to be some learning to come out of this, and those aren't the learning that are applicable to building the foundational airbus. 
+
+Speaker 4 (15:17)
+Yeah, my broader question is, you know, like we're saying we're giving this, and it's worth a prioritization of resources perspective, is there maybe sounds like a party line that the embassy product team will do the majority of the work, but there is other work that has to happen right with folks like wand yourself and others on Aurora, how would you assess that amount of work to do is just match your size is like, really small amount of work, small amount of effort to engage it right? Essentially, because we're going to go do this network advertising mess, you know, ahead of maybe similar things. 
+
+Speaker 4 (15:43)
+Is this a relatively small amount of work we have? This kind of With resources that are also working on other things like 
+
+Speaker 3 (15:49)
+That's okay, that's one thing that we took consideration and embassy teams actually in a lead in charge in this because it's in the discovery zone and their platform team is work. 
+
+Speaker 5 (15:56)
+On blur, primary uses 
+
+Speaker 4 (15:57)
+Right, so like, yeah, the institution, but they're still designed work like, I see a biological data model on right. I still 
+
+Speaker 6 (16:03)
+Yeah, so today is actually kind of currently like mostly done based on the effort that So yeah, that is like not as you get on the work, we also accounted from some efforts from a Sierra setting app on the separate missions, but that discovery, some setup in order for the execution team to work so that for the second or third, but it would be making your make a small amount of it. 
+
+Speaker 1 (16:34)
+Anything else on this topic, or should we move over to the next topic? 
+
+Speaker 9 (16:38)
+And maybe I just ask, is there any like, I think this is really great to share our awareness with our contest in terms of how we think about this space, does this team need to take any active decision on this, or was this much more worth? 
+
+Speaker 2 (16:48)
+This is more for awareness, so let's give you this different way. 
+
+Speaker 5 (16:52)
+Nope, I imagine this is one last time to talk about this for a while because we have our merchandisers on the last time that you guys eat, nothing. 
+
+Speaker 1 (17:01)
+But maybe maybe maybe I can suggest that I can suggest that, you know, when we make more significant progress, maybe when you know, we've built, you know, the data products for for embassy, maybe it would make sense to kind of talk about it, and if there's anything that, you know, the team wants to share. In terms of lessons learnings, you know, interesting things that would be good for this team to know about. And then maybe that's what it makes up to raise because of this topic. 
+
+Speaker 1 (17:26)
+I know, you know, our primary mission is to make decisions, right? But at the same time, if there's something that's peaceful for the team to think that that's okay, sure. Okay, let's move on to the next topic. 
+
+Speaker 1 (17:40)
+These 2 are also fy. There's not yet a decision to be made on CNBC and approximately, I think we already had an endorsement for some of the work, so I don't think, you know right now, there's need for decisions to document so Spencer, I'm going to pass it over to you so that you can provide a little bit of if you will set an update mostly in terms of like the data flows and the use of limbs for some of the data already projects, so we'll pack it over to you. And you can share some of the, if you will background in context, and then where we are today. 
+
+Speaker 5 (18:09)
+Yeah, so starting with proxima and as paulia mentioned, this is generally a status update only. So there's no new governance decision that's really needed right now. But as a quick reconnect, proxima cleared the interim governance, I think that was back in October, and that was routed to research it. 
+
+Speaker 5 (18:28)
+For a base prioritization, and what is this all about? So the idea here is to connect the Huntsville, manufacturing data from central manager, as well as gems, with structured lab, finished testing data that's coming from lrb tech and stc sites into the research, snowflake, instance, and then adjusts everything via math hub so that 6 custom approximately related data sizes can be served to END users. So I mean, the business case here is pretty clear, right, like data is fragmented across different systems. 
+
+Speaker 5 (19:03)
+And so the idea is how do we consolidate this. So in terms of readiness, right? That's the assessment summary on left in terms of master data, there are about 51 tests that Volkswagen has communicated. 
+
+Speaker 5 (19:18)
+They need to be available within B.Tech and lab image, 24 of those are make and sample cup activities. So this is actually like generating the proximally related samples from the initial liquid samples and those are already live in the lab data system available to generate samples That said there are 23 activities that have that are slipping into delivery for first-quarter and part of this is due to missing SOPs, the equipment hasn't been conditioned. There are many moves that are impacting some of these activities, so they're either starting out the Halo before the end of the year we're going to be starting up in first-quarter of next year and so to accelerate the research, it's work for delivering some of these dashboards we've narrowed our immediate focus to 9 to 11, it's really not clear how many because it depends how we count these activities, but approximately 10 liquid testing related test activities and part of this is being driven by a proxima round Robin, so they are generating 
+
+Speaker 5 (20:30)
+round Robin samples this week and will be testing under the huntful location. And then setting them in the next couple of weeks, to be typing an stdc to do that round Robin testing. So we want to prioritize those approximately 10 tests so that the phase, one of that round running can be completed. 
+
+Speaker 5 (20:45)
+So out, those 10 4 of them rely the ptech for a lot of the Shanghai, and we are striving to use the hotel Huntsville, defined master data so that we're comparing apples, apples and yes area is working on this to publish the activities that build the detect can stc production systems. The word is, if there's to be completed by weeks, so before the end of the year. 
+
+Speaker 1 (21:13)
+In the actual and the actual press are going to be around at the beginning next year. 
+
+Speaker 5 (21:18)
+Most likely given given holiday breaks, it's possible that some of the testing can start before the end of the year, especially at the stc facility, but I think most of the testing is likely in the first-quarter. Yeah So on the right side here, there are some potentially going forward. We are looking out for some additional investigated details. 
+
+Speaker 5 (21:40)
+Right. So one thing that we discovered is that Shanghai, at least for some of these test activities, has historically attached pdfs, instead of structured beta, so that's going to require engaging it to scope parse or needs and the approach for kind of developing a standard process for those parse development. 
+
+Speaker 4 (22:00)
+Bunch of just about anything that one so is, is it a go forward thing, or is it a like looking back? You need to go through a bunch of pdfs and personnel, you get the data loaded, or is it both, because, is it a process we need to get adjusted at SDC so that they're getting the data directly into that advantage. 
+
+Speaker 5 (22:15)
+For this one, it's a go forward. 
+
+Speaker 4 (22:17)
+Okay, so what is the ask for it on that is it? Is there something that's limiting in my business today, where they can't just go directly and put the data in my binge? 
+
+Speaker 5 (22:26)
+Yeah, so my understanding is that this may require development of new data parsers, and historically this was this was done by the faa, I think emphasis contractors. So that's that's the R IT piece there is if they're needed, then we would need to engage a bad team for developing those mercers, so 
+
+Speaker 1 (22:47)
+Yeah, I think, you know first rates. Maybe you're exploring this, but I think the question is, why is Shanghai attaching ts for some of this test data Vs putting the data directly into my advantage. This is reason right now, we don't know, but I think that's kind of really good to understand a little bit just so that we know, like going forward, right, is this a good investment, right? 
+
+Speaker 1 (23:07)
+Because, you know, there's a big concentration forward, and we need to do it this way or you know is this, you know a situation where, you know, we may need to relook at you know, business process and see if there's a you know, a plan that we can put in place to get the data into, but that's directly the way we're going to be a little bit exploring there. To kind of understand the data there 
+
+Speaker 5 (23:25)
+That's right. Recently investigating this historically, I could say that sometimes it has been, there hasn't really been a clear workaround for equipment that produces data and PDF format or in sls format, and I think I think for me, an operations perspective, it is actually a huge efficiency game to parse data by the manually typing it in so that's why these parsers are valuable and why they exist. But you're right by, there's more investigation to be done to really nail down the path forward on that. 
+
+Speaker 1 (23:52)
+Yeah, any answer, maybe it's just, you know, this is the way that it has to be just given the number of you know, pieces of equipment that must do this, or whatever it gets, but I think it just kind of stands out a little bit better than it's. 
+
+Speaker 10 (24:02)
+What a compassion will be expected to see or need the same parcels that you're in daytime as well. If they're running for doing a round Robin, we would assume they're a big assumption that the test would be the same between the facilities that is that accurate assumption. 
+
+Speaker 5 (24:14)
+I think it is a good assumption that needs to be elevated, typically for around, rather than that's true. I'm not sure if that's actually the case as the case. 
+
+Speaker 10 (24:22)
+Alright. So yeah, it sounds like we've seen a follow-up from the understandable. Sec is differentiating from 
+
+Speaker 5 (24:25)
+Just integrating from Dayton, yeah, it's possible that daytown already has these pursers for the last but you're doing the same thing right? Yeah. So in terms of the right, the aspirum research, it we still need really firm data from the business about when what the feeds are really necessary, right? 
+
+Speaker 5 (24:44)
+Because this is the matter how dashboards those feeds are a little bit distinct from the round Robin timeline, so I don't keep this meeting with Iran later today to ask this question. So I'll be there with Keith to kind of hopefully lock down those dates. 
+
+Speaker 10 (25:02)
+Yeah, I can write a quick on the on the data feeds for sample manager jebs, we did get a refreshed view from sample manager that includes the field, so we're always looking for it hasn't pushed production yet, but he's really seen it so during that meeting, I hope to get an interpretation is that at a final data set that we need for sample manager for that's needed the gems piece. The actual data feed broke. And so they're trying to get that back online again as well as ensure that as we consume matches, they don't disappear from the list, so we do have something now in the operation space that can help us with that, and they're looking to really figure out how we get this back to working again. 
+
+Speaker 4 (25:34)
+Anything on the time series data that had been brought up previously as a requirement, was that we're still chasing with us? Yeah? 
+
+Speaker 10 (25:40)
+What I'm saying is that is the parts. For now, the core focus is on sample manager and gems data to enable the run rotten stuff. 
+
+Speaker 4 (25:47)
+Maybe some week, different with loans today. Because that type that could be officially parked that time series Datascope. 
+
+Speaker 5 (25:56)
+All right, any other questions on the proximate status? Before I move on and talk about mixups. To you before we proceed to the next slide. 
+
+Speaker 10 (26:11)
+So I said one other question there was a question for stc that apparently for 2 of these tests, they may be using lights, have you heard that sensor but I wait, wait, yeah, we may want to follow-up on. It sounds like other operating some of the equipment maybe tied to medicines or going in the middle direction. Instead of web manage, so we just need to make sure if we go to add mites into the mix of the account for that. 
+
+Speaker 10 (26:31)
+I don't know which one of the tests it was that there's 2 of them that apparently are following that app right now. 
+
+Speaker 5 (26:38)
+Yeah, that's really, you know, I'll do Okay, yeah, so just talking, talk to you through some sequencing here, so the phase one here for this Robin, the goal is to get this structured lavange data flowing into lava image in January, it actually enable research it to validate the data structure and work through that snowflake pipeline without waiting for those 50 or so tests. And then longer term, we are Did hea is looking into developing a kind of standardized approach for master data tracking. There are a lot of different components to it methods, equipment nowi impacts the parsers, right? 
+
+Speaker 5 (27:16)
+So we just want to develop kind of a more standardized approach to make all of those visible upfront and a little bit faster going. Forward and then the other I guess potential I think to highlight is that there is a different operating model for master data entry between mitas and lab bandage and seems like for lab damage. It's really it can easily become bottlenecked onto one central dde specialist whereas vice is a little bit more distributed. 
+
+Speaker 5 (27:40)
+So there are trade OS there to potentially the data quality of this master data, which is something that we should think about going forward. Is there's no action required, just a thought there And then in January, so yeah, in terms of action, this was as part of you mentioned approved, so there's no additional decision that's needed today, really, we just are looking to lock up the phase one testing for the liquid testing, and then lock up some of these targeted dates with laurents and others. 
+
+Speaker 5 (28:08)
+And then scope, some of these Faster data, like the person, things a little bit more fully. So, we'll come back next month, hopefully with a diet. Edward's refresh that work with want to get that. 
+
+Speaker 5 (28:24)
+Anything else on cfda, or paxman, where we get to CMB. 
+
+Speaker 1 (28:29)
+So it might understanding correctly center, that really there's at least 4I think what we're calling phase one priority tests, we're good with those the configuration with NASA data is being worked here. Just as the remainder this week, we'll be ready for test to be run, and so, you know, whenever phase one is for oxima, we'll, their needs will be. We'll be that after maybe the only thing to look into is the barster situation and figuring out, you know, if there's an existing parts of the need for all that sort of figure, but if that accurate is that really the only thing that could walk or progress to you. 
+
+Speaker 5 (29:01)
+Yeah, it's so so the that phase one has about 10 of those activities right? 5 of them should be delivered by this week. The remaining 5 should be delivered in January so we should be able assuming that the labs are able to produce data that should be coming in into January February time frame. 
+
+Speaker 1 (29:18)
+And we'll only come back to the governance that the decision is needed. You know well, I'm Coaches is used in terms of the feedback assessment right now from data sources and stuff like that, and then we'll come back to the government incentivize. 
+
+Speaker 10 (29:35)
+College, how does the gems and the sample manager play into phase one? Everything that is not part of this. 
+
+Speaker 1 (29:39)
+It is it is for sure the final I'm asking, if that I guess where the couple of things that we need but there's there's that there's a follow app there and then there's a follow for the car store and those are the two things that I would imagine in order to be successful for phase one priority test. Those are the 2 upstanding things. Sorry, I decided with your yes, director wrap with your 
+
+Speaker 10 (29:56)
+Yeah, so okay. So it's a combination of sect manager of gems, data this parcel, and the floor tests that are in advantage. That is what we're considering phase one. 
+
+Speaker 1 (30:08)
+Any other questions comments? We're going to go on to see him be 
+
+Speaker 5 (30:19)
+All right, so C and B and again, this is this is an exploratory update, there's no formal approval. We're asking for today. But conceptually, this is very similar to proximately. 
+
+Speaker 5 (30:31)
+It's a little bit more complicated, but similar in that there are interim snowflakes to not have data products that you fish together for exposure to the CMB business. The additional complexity for CMB is the Variation, there's more variation in what those data sources are, so we have data coming from B.Tech. We have data coming from SDC, we also have data coming from the recently acquired Bedford part facility. 
+
+Speaker 5 (31:00)
+As well as external third party labs. And then there's also the Kentucky pilot, commercial manufacturing data that's coming online. So that then on top of the that that's going on top of the Where that's leading into the process data that's being overlaid with Zika. 
+
+Speaker 5 (31:17)
+And so the urgency here is that this new Kentucky pilot plan is starting up is efficient to start up in first-quarter of 2027, so that's what's driving some of this near-term ratings, and there is a there's also some urgency around getting the some of the subset of the third party lab data available for anchester. I guess it's more. It's more useful for the CMB folks. 
+
+Speaker 5 (31:43)
+So looking at the assessment assessment summary here sec has about 15 methods, those are being solved managed by the sme on-site and we're confirming status and completion dates, but those remaining few activities for B.Tech there are about 20 activities that need to be defined. Some of these are one of them is in production 5 of them are awaiting validation from the end users, and so about 14 of those are open. 2 of them have apparently been wework to five different times so there's clearly some, and I think this is just kind of reiterating the importance of having like a standardized master data tracker. 
+
+Speaker 5 (32:26)
+I think, would be useful in hopefully accelerating some of this collection activity, but there has been substantial rework on some of these activities looking for ethere park, there are 4 currently low risk tests that need to be adjusted, and currently, the lamp is creating creating Excel piles and storing those in a Lotus notes that's their version of the living system that they've historically used, and that site is efficient to be decommissioned to retire as sometime in the 2028 and 2029 type plane I spoke with the lab supervisor on the site, and he was able to confirm lava J access through his cloud machine, but we're still working through some of the legacy laptop network transfer details to make sure that the data can be accessed from their network. 
+
+Speaker 5 (33:13)
+I guess there's a potential attention as well between a global quality recommendation for establishing this Bedford Park site as a real site within lab damage under the qt and G process of understanding is they are working to onboard that site with qt, but Mike rich confirmed that the site is not planning to become a glomout, and that we needed the minimal possible transition. So there are a couple of options we can, you know, we're exploring looking at using a third party lab solution, kind of like what we were talking about with previous third party lab data. 
+
+Speaker 5 (33:53)
+Or possibly getting the site into light edges itself, although again it's not really a geopolitic. So we're still exploring those, and looking at the possible tradehouse, there And then on the right assessment summary, so everyone is so this is actually this is like a prioritized, third party data source, and we confirm that they're able to provide a standard template, there is some raw, I would say, a rave shaped data, so we likely need to develop a parser for that one. So same kind of parseer conversation that we were discussing before, but that is the prioritized third party lab data that we're targeting to get into lab, manage early next year for the others. 
+
+Speaker 5 (34:35)
+There are, we'll just call it like phase 2 or stage 2/3 party labs, it's not completely clear how many of those labs we will need to get into the system anywhere between 5 and 10 but cmv has expressed that there's really not urgency for those phase 2/3 party data sources. And as for Kentucky, so these are the pilot planted pilot lab, those are collocated in the same manufacturing building, and the commercial pilot plant, the commercial plant will be using an instance of sampling manager. We are exploring using sample manager as well for the pilot facility there, and we may be using a second incident as like a research owned instance of sample managers, so we're starting exploring what that looks like, and what that means either meeting with David stalchek later today to kind of tease that out, how is this averted and what would it take to get that pipe facility on? 
+
+Speaker 5 (35:28)
+So any questions on CNBC, before we move on to next slide. 
+
+Speaker 6 (35:33)
+Yeah, no, so this is like more of a comment kind of a question, and it's about the third party, you know, the davion and the need of putting the data in advantage, because I think this is something that like But for me, it's not clear if there is a like an explicit name, or it's more of a well, this is the perception that we can that we came up with. And I went to carry the Morocco. 
+
+Speaker 5 (36:02)
+So you're asking, why are we using a third party out instead of one of our owners? 
+
+Speaker 6 (36:06)
+I've told, why are we just in the services lab data into the bandit show? 
+
+Speaker 1 (36:14)
+We 
+
+Speaker 5 (36:14)
+We don't have to. We could, we could ingest it through, I think there's there's an alternative possibility of loading it into a share point, having some sort of data breaks pipeline and that funneling it in that way. This is something that we're still looking into, but it seems like the preference, you know, the preference of the business would be to the preference of cfd. 
+
+Speaker 5 (36:35)
+I should say, is to upload the data and be aligned with the, I guess quality flags that are part of the limb system so that they can be aligned. With the GPT 2 months, but yeah, I think you're right, it's still there's still other possibilities overlooking. 
+
+Speaker 6 (36:50)
+It's okay, not only but I go I probably won' Yeah, he's kind of I see. There's a tension point between our strategy for the defensive rock and the kind of the path that we're currently watching here, yeah, the idea for the project, the principle is to just popular data into the foundation first. And you know, the particular data into limb systems on an exceptional basis, and when I wanted to see at least initially, here is this is kind of an exception candidate, or it's something that we could take into the The standard part. 
+
+Speaker 1 (37:22)
+Yeah, let's migrate migrated upon anywhere. You need to understand you know, what is the right app, and what is the solution? What are they going to be for this could be a use case that they can certainly learn from, and understand why, when path should be chosen over the other. 
+
+Speaker 1 (37:36)
+So yeah, let's see that discussion have that discussion probably offline and kind of figure out what's the right approach. Okay, so I'm supposed to tell you that we have 3 minutes left and we haven't gotten to one of our topics, so I think maybe what we'll do is I certainly may certainly can send information about the other topic via emails, and I don't think we'll have time to cover it in 3 minutes. But if you will prefer to cover it, I guess if you will in this meeting. 
+
+Speaker 1 (37:59)
+You know, ask if it's okay if we run over about at 5. I don't know what the preference is also almost with that, but the questions there is no action really or decisions to be made in the next topic, which was, you know, in France with there was a request, you know, to create that correlate isn't going to move forward. We have other options, you know, at but the nevertheless, I want to ask this is we want to, you know, run through that use of that tape, or do we just, you know, want to take a look at that on our own, just yet, you know, through the slides that are available here and check any preference. 
+
+Speaker 4 (38:29)
+Oh, and I say it's good to know that we're playing 4 minutes, so I'm gonna just bring it off one. 
+
+Speaker 1 (38:35)
+Instead of best my understanding, we're not going forward with the building of the portal, but we are looking at other options because that's not accurate, that's right. 
+
+Speaker 5 (38:41)
+I'm excluded, we're looking at 3 options. They're in the slides, okay? 
+
+Speaker 4 (38:45)
+It would be like, hello, so cnb, somewhere like proxima. What's like the next step there, in terms of governance engagements seems like the way you set the suspects. There's a lot of like prev debt alignment that's happening now, and there will be a point in time. 
+
+Speaker 4 (38:55)
+And there will be more kind of research it engagement on this. I want to make sure we pose the loop quickly if we can on what the next, what the next step is. 
+
+Speaker 5 (39:03)
+Yeah, I don't think there's there's any immediate ask from this group, but you're right. There's there's additional pre-work to align with bda. So it's again like electric park. 
+
+Speaker 5 (39:14)
+We want to, we want to understand the possibility of deploying a live image at that site Vs using it like a third party lab solution for getting for accessing that data and exploring the security implications that the network transfer implications. So we'll certainly be more support to investigate and explore those for averon. Yeah, we're weighing lab image Vs other solutions to and Basically, news lab management that we would want to purser, I think the other solution would also require sensory pursuing solution as well. 
+
+Speaker 5 (39:46)
+One advantage to have them being in live advantage is that we could use the existing live advantage to just inflate pipeline, but I think it's, I think it's really just more exploration. There and working with lawn there to align yeah, that the Kentucky pilot plan, I think, you know, just ferreting that out and exploring who looks that application was the support model. How was the deployment model? 
+
+Speaker 5 (40:05)
+So there's really no specific aspect, this time from the script. 
+
+Speaker 1 (40:09)
+But my latest answer, Chris question, we will need it's engagement. Maybe in the first couple of weeks of January, as we kind of get to a better understanding of what we're going to do with these 3 items, early sunsh. Do not see that Tr. 
+
+Speaker 5 (40:21)
+Yes, if that's really 
+
+Speaker 1 (40:24)
+Okay with that, anything else before we close off the meeting I will send you slide, please throw ahead and take a look at just an fly. Then on the tallic lab portal again, we're not building a portal, nevertheless there are options being looked at, you know, that we'll have to kind of figure out which one is selected and how the this request will be sourced? 
+
+Speaker 4 (40:44)
+All right, Sam. 
+
+Speaker 1 (40:46)
+Thanks, everybody. 
+
+Speaker 6 (40:47)
+Jamie? So 
+
+Speaker 4 (42:34)
+X. 
