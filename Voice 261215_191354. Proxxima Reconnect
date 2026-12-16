@@ -1,0 +1,365 @@
+Speaker 1 (00:08)
+Julian, there's sensors, you've town joins when you get started pick us off. Advice, Mr. We're joining me. 
+
+Speaker 2 (00:22)
+Hell. 
+
+Speaker 3 (00:22)
+Good afternoon, everybody. 
+
+Speaker 1 (00:27)
+And then we'll get started. There is All right. Let me kick us off here. 
+
+Speaker 1 (00:32)
+Everyone thinks you're joining Laurent. Last time I met with you, I think it was back early November with Dave. I know you've met with various thoughts on this call since then. 
+
+Speaker 1 (00:41)
+Try to be good degrees together and take a look at this activity, the list that you're seeing on the screen and one to make sure that the list looks complete from your perspective and also get statuses on them, something I'm keen on getting is trying to put down some target delivery dates, and the reason for that is all the green is kind of myspace, and I would be able to plan and execute work on your behalf with my team. I really did a platform team and also my metal team and to do that, I need to understand kind of my independent items you've done essentially, I went to the set capacity as the Activities predecessors are not ready, so that's a goal for today to just kind of get this group blind, I think we have it and log here, sponsors, argument Laurent and audio, yeah. 
+
+Speaker 2 (01:15)
+Yes, yeah, okay. 
+
+Speaker 1 (01:18)
+So, you know, I don't know how I wasn't going to walk in this list or since her sincere actually built this slide, we're looking at, and also have the architecture side that Davis built as well, so I don't have as much information on the first half 1 through 5. So I wonder if you want to walk us through and tell us, this looks good, where it is so forth. We can update this list, it's at work. 
+
+Speaker 4 (01:35)
+Okay, let's go number one data at the door rain. Yeah. So this one is about sample matter, and the idea is to get all the tests that are being done in manufacturing accessible in snowflake. 
+
+Speaker 4 (01:51)
+So I guess we'll update that. 
+
+Speaker 1 (01:53)
+Where are we in this one day? I thought you gave me an update. 
+
+Speaker 5 (01:55)
+But longer, we're able to take a look at the SnapShot it sets over yesterday. 
+
+Speaker 4 (02:00)
+No, no, no I didn't. So you saw that you made open it again. So 
+
+Speaker 6 (02:07)
+So yeah, one thing that I can have this is, but I think that that meeting last week, we rushed, Vermont, and the other folks and I think those are the broader consensus on like, aside from the proximity, use case supervisor data going into snowflake, obstacle, snowflake, in particular, and I think this, because you also set up that effort. So yeah, I think that environment and consensus timeline, on the other hand it's not something that radio, but it's a dividend business. 
+
+Speaker 5 (02:36)
+The sample they sent over was from that location. With the planco, the htx and a job code 
+
+Speaker 4 (02:42)
+I don't ensure my screen, so we have what you guys can see how that looks like. 
+
+Speaker 5 (02:47)
+And so, the question becomes, does this have all of the columns and all the data you need? Various conversations is this one? Is this complete? 
+
+Speaker 4 (02:56)
+You know, this discovered back here yesterday so yeah Here, for example, you have liquid density At least one of them, because we may just be So there's discussing, but I think there's catalyzed viscosity, in other words, so I don't know if this one is or not, we need. So this is something that I was doing also, we need to align with Pennsville on their ambassador data. UCLA, these things, for example. 
+
+Speaker 4 (03:21)
+Okay, I can see that this is discussed, but which is custody? I don't know. Somewhere, hopefully, there's something written that says what it is. 
+
+Speaker 4 (03:32)
+So yeah, it's liquid, it's a discussion on the reason for the problem is that we have also the catalyzed viscerity. So this is the kind of thing that I need to check which ones they have, and we need to align also the master data across M.Tech. And manufacturing, right? 
+
+Speaker 4 (03:46)
+So it looks like there's density, there's visual, there's Let's say there should be more actually, well, so I don't know if they did just send that little piece of data. So, at least it looks the way it should be meaning that you have the fields, you have the values. One thing that definitely is needed is so here this one I guess is the idea of the material And this is, I guess that ID that we would need to link what the jobs data, right? 
+
+Speaker 4 (04:20)
+So we need to check exactly what that ID is right. Because here is just it's an experiment, I don't know if it's actually an experimental grade, which is a generic name. And it's not actually the batch for that the experimental grain, or if that one is actually the batch 
+
+Speaker 5 (04:37)
+The batch is all the way to the right. And I'll just incorporate over the right. Yep So the next time I'm a little batch, I do. 
+
+Speaker 4 (04:46)
+Okay, okay, so there's a there's an excellent at my D. Yeah, then I mean, then we would need to figure out that batch ID, where does that come from, because this doesn't look like, oh, it's 07B. So this looks like it's the hen seal batchy, which is good, which is what we need. 
+
+Speaker 4 (05:07)
+So I think it's I think it should be good. We just need to assure that this is extract, you know. And so this one just shows like 30 really different. 
+
+Speaker 4 (05:21)
+Very different tests, but I'm sure if we run the whole, you know, the whole query, all the other ones will work on. So it looks good. 
+
+Speaker 1 (05:32)
+That's the first one, so okay. Laurie said something. You said it a little link to gyms, data. 
+
+Speaker 4 (05:36)
+Yeah, so the first one I mean, let's, uh, let's be here and that thing is already, yeah, that thing is already in snowflake. And this was an extract from it so okay, so this looks good. So try to make it available. 
+
+Speaker 4 (05:49)
+You know where it is in? 
+
+Speaker 5 (05:52)
+There's a single command in there. The clearer they ran to get that, so you should be able to take that. And 
+
+Speaker 4 (05:57)
+Okay. Okay, so I'm i'm gonna, I send that to you to myself and I'll check fighting access, so then Keith the second step. Let me just send me to my cell. 
+
+Speaker 1 (06:08)
+So this one, it sounds like we're close, because you can say you're in, you're getting confirmed, okay. 
+
+Speaker 4 (06:12)
+Yeah, yeah, yeah. I'm like, and I decided to myself. So then the second one, this is Jem's, so here, the idea is that on this one. 
+
+Speaker 4 (06:24)
+We can get the composition of the blands, so this is already in snowflake, so I don't want it in manufacturing day like that. So it gives you change that actually yeah, even in the first one sample measure data complex in snowflake. 
+
+Speaker 1 (06:41)
+The March was a day in his word. 
+
+Speaker 5 (06:45)
+Well, where is it? 
+
+Speaker 1 (06:46)
+I'm just trying to be explicit for 
+
+Speaker 4 (06:49)
+That's actually important, right? But for me, for me, I needed outside of the manufacturing day, like. So the idea is that It makes you end up in snowflake, right? 
+
+Speaker 4 (06:59)
+So I know you can run ourselves like 
+
+Speaker 1 (07:03)
+Can you explain to everyone I don't know the difference between abl and obviously it's like I have no idea, but I was going to ask that question. 
+
+Speaker 2 (07:12)
+Let's go. Yeah, let's 
+
+Speaker 6 (07:17)
+It's not like 
+
+Speaker 4 (07:19)
+So no, just so it's like this, and you add 2 snowflakes at the end. Okay? Right, so in snowflake, we're taking the data that is not times serious, right? 
+
+Speaker 4 (07:30)
+That's it exactly the same per. Gems, but gems doesn't go-between manufacturing daily so directly in a 2 snow frankly, so these exist already, the remaining problem is that the view that they built Just provide the information for the vaccines that have not been consumed. So if they're in the inventory, you have the data. 
+
+Speaker 4 (07:55)
+But for me, I mean, I need the data independently if they've been consumed or not. Quite so, this is what's remaining of this one? 
+
+Speaker 5 (08:03)
+And they also seem to have broken the previous view. Are you going to see that anymore, but I'm just making sure we run the same page here. 
+
+Speaker 4 (08:08)
+Yeah, it broke it. Yeah, and I mean, I can try again, but 
+
+Speaker 5 (08:14)
+So there's 2 steps here, one is India getting back online. And the second part is to fix the query so that it is showing all batches not just available batches are not consumed matches, yeah. 
+
+Speaker 4 (08:26)
+And then I would add a number three in that list which would be to join 1 and 2. On the backside. 
+
+Speaker 1 (08:37)
+One we do that on our side, though. 
+
+Speaker 4 (08:39)
+Now, I think I think we will when we have assessment. 3 Then, we'll do something similar on the integr side, meaning that I think we should have the number three, which is 1 + 2 on their side, because it's 100% of their data, and then we join on 3 on our side. All right, this is why we do that. 
+
+Speaker 1 (08:55)
+Derek, since one taking situation 
+
+Speaker 6 (09:03)
+I think that like if I keep weight blocks, maybe 
+
+Speaker 4 (09:09)
+And you can put that the journey is basically on the patch. I think I mean, it's a it's an easy, yeah, but 
+
+Speaker 1 (09:16)
+So yeah, for these guys, you think your end is these little sounds like this. One is my work, so maybe January 
+
+Speaker 4 (09:21)
+I don't know. I mean they can fix it this afternoon right away. This is I don't know what is for sure is that. 
+
+Speaker 4 (09:30)
+I think it's not I mean, but on the fix I don't know, but about removing, you know, the constraints that eliminates the consumed batch from the view. This is extremely, if we have the sequel from the view of Brazil, we can make it. Now we just look great and we eliminate that. 
+
+Speaker 4 (09:44)
+So once it's fixed, it should be easy. I don't, I cannot tell you what okay. 
+
+Speaker 1 (09:50)
+And David system abuse abuse, broken Dave. 
+
+Speaker 4 (09:53)
+Yeah And so maybe it's some performance 
+
+Speaker 2 (10:03)
+Adjustments. 
+
+Speaker 4 (10:06)
+So, yeah, but this is fine, and we'll see we'll see, and the number three same thing, it's relatively easy, but it's the number two, so that's it. 
+
+Speaker 1 (10:15)
+Sorry, all 3 or 23. 
+
+Speaker 4 (10:17)
+These are yeah, yeah. 
+
+Speaker 1 (10:19)
+I was kind of there all the way over there. Yeah, I'm languid, the joint's uneasy. 
+
+Speaker 4 (10:23)
+Yeah, then the number three business device and this, I think you wrote that, but I didn't understand what 
+
+Speaker 1 (10:32)
+Or that's a pinny, provide any context for that. Yeah, this was Keith's remedial interpretation here. I don't know about time. 
+
+Speaker 2 (10:39)
+Yeah, I didn't. I didn't read the activity title there but basically What I can update on and the context I can provide here is on the business processes for developing some of the master data that's going into lab image. So if you look at the far right column there, there's 3 ab and C subpieces. 
+
+Speaker 2 (10:56)
+So a and we talked about these Lemont. But a would be the material registration piece, something can be tested unless it's the math, the I guess product level that is defined in lab image so this is really just highlighting the fact that that needs to be added to live image and that there's some ambiguity when we were talking with husseini about the process for loading the process or products whether it was dbe, or if there was some way of you look like loading the data in bulk, the product data in bulk. 
+
+Speaker 2 (11:28)
+So that's what B is there, what A 
+
+Speaker 4 (11:32)
+I would change the title. I mean, the for me, I think this is all good. My. 
+
+Speaker 4 (11:37)
+The number a material registration, this one is it's basically about defining proxima products. This is very near if you want to capture that defining proxima products this is what is missing in names you cannot register approximate batch because the batch forms still product so if you don't have the product forget about the batch, so this is what it is. We will decide to I don't know dbe or it, and somebody will have to create those, but it shouldn't be a big deal, right? 
+
+Speaker 4 (12:08)
+I mean, we're not talking, we're talking about 10 products, right? 
+
+Speaker 3 (12:11)
+Yeah, Lawrence, have those been, I guess, defined how those are listening to the Z. To use Sen. Nathaniel, or whoever 
+
+Speaker 4 (12:20)
+No, no I need. I need AI want Spencer to think with me about the How it should be. You see. 
+
+Speaker 4 (12:28)
+I mean I don't want what I think to end up being what is being done because I didn't. I didn't, you know, I would like an external point of view, right? So this is this is the idea, but it's recently simple. 
+
+Speaker 4 (12:39)
+Yeah. 
+
+Speaker 3 (12:40)
+In terms of something that you figured out this, but you don't have a way to do it, and you'll have a conversation about it. And obviously 
+
+Speaker 4 (12:44)
+Yeah, and then and then when we have something that we would think is the right way, I want to talk to you all the different sites and have their alignment so that they understand okay, this is this is what's going to happen because those products are not site dependent. So that's it. 
+
+Speaker 2 (13:00)
+Help me understand are those 10 products you mentioned for the full product portfolio or is that just for the ramp product exercise? 
+
+Speaker 4 (13:09)
+I mean, basically I mean, the products are divided by like one of the division is commercial, not commercial, but the commercial ones you can either buy them or make them. 
+
+Speaker 2 (13:19)
+So Galaxy that seemed like there was some complexity of how to define those in 
+
+Speaker 4 (13:23)
+Yeah, so this is what I want to talk with you to ensure that, you know, I'm thinking straight right there, but the idea is start with the commercial. We know what a proxima is using in terms of product, you know, like it's like the kitchen, you know, is using milk and flour and stuff like this. So here is the same we know the ingredients, and we know also what are our commercial products of the grades so those needs to be done, it's going to be a big deal because it's very simple, and then you have all the ones that we make, but that are not commercial. 
+
+Speaker 4 (13:50)
+Right so here those are all the experimental ones so this is again again I get something ready. We can talk and work on the a as soon as possible. Yeah, the one thing that is necessary. 
+
+Speaker 4 (14:03)
+I think also will be to have some kind of best practice linked to the a meaning that all these It's linked to the registration, and that is, if people don't register their battles, it's useless, right. So I think this is where the bubble lab detail and enablement. And you know, all the I would say some kind of governance around it. 
+
+Speaker 4 (14:24)
+We will want, you know. 
+
+Speaker 2 (14:26)
+There's a sound simple, simple workflows, right? The sample registration workflow that I should talk about how is that process executed by people restaurants? 
+
+Speaker 4 (14:32)
+That's in that way, because in China, the problem is sec is not using the inventory. So if it's not in the inventory, then the restriction is a bit different, and they tend to take shortcuts, so we just need to ensure that we're not doing all that for nothing right then I'm specifically talking about SDC, so I think there's a need a defined product novel and AB which will be best practices, but today, right? This is something that will be, I guess, a communication etc. 
+
+Speaker 3 (14:56)
+You know, some trading subtractions that they could do right 
+
+Speaker 4 (14:59)
+So some refresher, I would say, those training are existing already, but yes, definitely, and then and then Shanghai goes okay, then Then, it's about also the B that I can see SDC pdfs, coping, it parsers, and so on. So there's two things, right? There's attaching a file that is kind of the wafer people in SDC, but I saw that also in other sites basically people, they create activities with no nearly no master data, and the only thing that they do is attach a fine in which you have the master data, but that data is never extracted and adopting the field, because there's no master data. 
+
+Speaker 4 (15:38)
+So this is where also there's some work to do that should be either either we build a departure, we still need the master data, or we say, no, you cannot do that. And then there's also the departures for this is the C the parsers. That are linked to array of data for some activities. 
+
+Speaker 4 (15:58)
+For example, here I see the exit third curve. It's an array, these more Meta parts here, and that's it. So this is ABC. 
+
+Speaker 2 (16:04)
+Yeah, and I think the other thing to highlight there is the count, it's still not completely clear how many parsers would be needed. The details, what are the file 4 dots? What are 
+
+Speaker 1 (16:14)
+So so far, this one sounds like the biggest unknowns, and it sounds like you gotta go out and spread the word line on some things. One question is 4 and 5, depending on 3I see. 
+
+Speaker 4 (16:23)
+4 and 5 detail lens activity, the B.Tech links activity creation. I am in 
+
+Speaker 1 (16:30)
+Joined by the best practice to do 
+
+Speaker 4 (16:33)
+Let's say no, but because the title of the iii is not, I mean it devised an advantage data mastering process. 
+
+Speaker 3 (16:46)
+Or do we need? Do we need the product stuff in order to be able 
+
+Speaker 4 (16:49)
+And to create an empty 
+
+Speaker 2 (16:51)
+But to be able to consume the data, right? You still need to have the process in place to define the product, faster data, you need to have the process in place for actually doing it. You need the parts you need all of the master data for these activities to find you need the pars defined. 
+
+Speaker 2 (17:05)
+If the lab is going to upload like an outstretched data file 
+
+Speaker 1 (17:10)
+Yeah, that's why I was hearing too. 
+
+Speaker 4 (17:12)
+I would I would in between the 3 and the 4I would put another 33B. And I would pick I would take the standard red data parser out of that, because this one is very, this is what you can do that your whole life. I mean it's not a problem. 
+
+Speaker 4 (17:26)
+It doesn't work anything, so I mean it's not even a 3, but you get A3BA business and this is parser for every data. And you can put exotern, for example, but we could have other things like ramad or things like this, this, I think we can market it's one thing on its own. It has It has depended no, no, it's on every data, no, it doesn't have any dependence on any other, so it's by itself, then, the one that is the 3. 
+
+Speaker 4 (17:52)
+Now you're going to yeah, you should take all right, keep, they're saying, ipdf, blah, blah. Blah blah above. The thing that all I see I should say, yeah, like, whatever until the sea keep it there because this is a parsing, but to populate the master data. 
+
+Speaker 4 (18:09)
+So this one is master data related, yeah, blah blah blah. Okay. So the 3B there's no, there's no R$, I would say, urgency, you know, high urgency, the stretch goal Yeah, I mean, yeah, so the 3, the 3 is product and then lesser data. 
+
+Speaker 4 (18:30)
+Yeah, so yeah, and you have the 4, which is the B.Tech limbs activity creation, okay. 
+
+Speaker 2 (18:35)
+Yeah, and I should clarify so for is really we talked about a couple of phases, right? So there are, I think it was fifty-fifty one tests that need to be developed. Some of those can immediately be developed because of missing so keys missing equipment, not really moving equipment from one side to the other. 
+
+Speaker 2 (18:52)
+So what we aligned on was prioritizing, I think about 10 activities for definition of SDC and V tech, and that's what this target delivery is really referring to. 
+
+Speaker 4 (19:02)
+Yeah, yeah, so basically The first urgency in terms of master data and activity creation are the activities that will be used in the Red Robin, so this is one and those are For the round one, it says 1234 company is this. So this is 9 Those are 9. So which one yeah, so I think the 4, the 4, you should divide also the ABC, because the a is basically the battleb one, and then there will be run. 
+
+Speaker 4 (19:34)
+Robin 2 is the same as one with other products, and the 3, the 3 is feasible testing, so those are other activities. 
+
+Speaker 1 (19:41)
+Decades of offline, so he said round rob. 
+
+Speaker 4 (19:43)
+And I can do a quick sketcher, we can update that yeah, and run mobile literally, yeah, so yeah, and then there would be ft etc et cetera. So the good news is that the 5 and the 4 are a 100% related, and stc is not going to do anything that we don't do, at least you don't have some video on the side that so it's a 100% contained. And we already made it clear that it's going to be one master data for the activity across all sides. 
+
+Speaker 4 (20:16)
+Okay, so of course, the instrument will be local, these kind of things that are local, but the attributes etc et cetera parameters, it's going to be global, and by the way, you can put etc/SDC. The 500 etc. Also 
+
+Speaker 2 (20:33)
+BTC is a part of the phase one run rather than is it? 
+
+Speaker 4 (20:37)
+No, the phase 3, but I mean, the same story as ftc, right? Whatever will be called approximate activity. If that proximity activity in the near future is also an etc. 
+
+Speaker 4 (20:47)
+They will use the same amount of data, right? So this is the story, so this is progressing, this is progressing, and we have I think maybe 70% of the master data but we need to okay. We need to make the alignment between the sides, right? 
+
+Speaker 4 (21:07)
+This is where, you know, it takes time and what was the what he had is we had 45, and what was the 6? 
+
+Speaker 5 (21:15)
+So we started doing the it side, I've actually sent all those together. 
+
+Speaker 4 (21:19)
+Oh, Michael yeah, so the 6 you said the 6 is What was the 6, he said? 
+
+Speaker 5 (21:26)
+Before we actually start getting into 
+
+Speaker 4 (21:28)
+Okay, we're sure this is yeah, because once the activities are in limbs, they won't go to snowflake. So 
