@@ -1,0 +1,602 @@
+Speaker 1 (01:03)
+Hey, Eric, enjoy you, professor. 
+
+Speaker 2 (01:07)
+Hey, I 
+
+Speaker 1 (01:08)
+It's still the time you're doing 
+
+Speaker 2 (01:10)
+I think. 
+
+Speaker 3 (01:12)
+Good, hey, thanks guys for joining, I just wanted to get us all together to talk through some of the business use cases and business value four minus, I know Aaron, you can the pdm for about a year and a 1/2, so I think you've seen quite a substantial transformation of the product and transition to the minus Marie version of the product and rolling it out at various sites that I was, you know, I don't call you that you wanted to have this discussion to kind of get an introduction and connect with Eric and talk through some of these things. 
+
+Speaker 1 (01:43)
+Yeah, so really, you know, Erin, when I had a discussion with Brian, one of the things he suggested is to reach out to you and understand what the prescription were closed, right that are enabled in my list because he felt like, you know, having a good understanding of what those crickle workloads are would position. Us you know, to make if you will positions going forward in terms of any making sure work requests, and that sort of thing, right? And kind of evaluate really the value of what might be coming our way so that was, you know, Brian suggested he's like, yeah, you probably want to reach out to Aaron aaron, I also want to say that he could say, well, I don't know if it'll be Aaron, so taking you through those critical workflows, or if he didn't want to involve others open to how you want to manage your risk. 
+
+Speaker 1 (02:20)
+Maybe you'll give us, you know, some, I guess a dual insight. Today, and maybe there's a future follow-up. I don't know, right, but anyway, just a little bit of background on how this reflects came to be. 
+
+Speaker 2 (02:28)
+Yeah, sure, no problem. I mean, so I work with bench for a couple of weeks now. How familiar are you with my disclaudia or 
+
+Speaker 1 (02:35)
+Not at all, not at all, but you know I mean I know what a limbs is attended for so I'm assuming that, you know, you know, as a base case that's, you know, a similar use case is four minus, but you know, treat me like a baby. If you 
+
+Speaker 2 (02:49)
+Well, I have AI have a two-year-old. I'm gonna have another so But I mean, here's my, just during that pull, this stuff is not to go through it, but to show the second part here, so you can see the sidebar as what we call our modules and so very high level I would say, if you look at the sidebar that will largely give you the main workflow, so inventory and samples is your inventory management right? You have samples, they have safety data tied to them, based on what type of substance they are, you know, who the owner of the sample is where they're located stuff like that. 
+
+Speaker 2 (03:21)
+So that's like your top 2 there, so it's an inventory system. For chemicals and samples 
+
+Speaker 1 (03:25)
+Yes, and that those are maintained by the I guess dual after me. It kind of like masturbated. 
+
+Speaker 2 (03:34)
+So anyone can register samples all right? Master data is controlled out here in abban, like app data is more for the things we only want a small user group to be able to modify, so for example, like, if I wanted to register a sample. I detected in, you know, CEO test sample 9A9 that 0 is water, so that's the chemid, right? 
+
+Speaker 2 (03:56)
+So this is a known substantus, and I could add you as the over And so I can do all this. I can say, well, what containers do you have you have, you know, one bottle, and then you have whatever a drum, your drum is located in sea drums in Clinton, or your bottles in sea drums, and you have something else in B.Tech right, and I'm not going. To register this now, but you can do this today. 
+
+Speaker 2 (04:17)
+If you wanted to, Spencer can do this, you can do this. Anyone with an exam address can do this, okay? In terms of master data, what they can't do is these locations are set by the SMEs. 
+
+Speaker 2 (04:25)
+So I couldn't make a new location. I couldn't make a new site for the most part. I can't the substances get kind of tricky, but I can't make a new substance without a certain type of role, but anyone can make a sample. 
+
+Speaker 2 (04:37)
+All right, so that's a one workflow, I would say, is inventory and I guess for you the slices that said the Spencer, but like the heart of mind is, in my opinion is inventory, right? It's inventory has samples containers and the safety information associated with them without inventory. Nothing else really will work. 
+
+Speaker 2 (04:51)
+And maybe I do the other one, you'll see that right. So then another workflow is analytical testing right? So that's analytical testing is tests and analytical services, and so analytical testing is where any user again, anyone with an ExxonMobil address can submit a request to have a test on. 
+
+Speaker 2 (05:05)
+So for example, we registered your water sample, we want it to be tested for density or viscosity or assault project. Whatever we have Uber a 1000 methods available -, you can submit that then the analytical groups would receive your test and run the test and the data would go into minus so one major workflow in minus is analytical. Testing and it's test submission and test running the running is outside of minus, it's on equipment, but then the data comes back into minus. 
+
+Speaker 2 (05:32)
+So that's tested. Analytical services tests is for users to submit analytical services. As for the operations to, you know, put the data back in sqc is heavily tied to test. 
+
+Speaker 2 (05:40)
+It's quality control for tests, so I think we can kind of bucket that in with tests and analytical services. It's how quality stewards are analytical testing. All right, so we have 2 more clothes now. 
+
+Speaker 2 (05:49)
+Inventory and analytical testing I'll skip a brief question now I'll go to lives cause that lens is also I would consider more. The research science part right, so blends is a heavy workflow, so blends is similar analytical tests. Someone submits something for a blend and blenders. 
+
+Speaker 2 (06:04)
+Do it so for example, I could go here to blends. I'll just go open an old one. I want to add a new blend. 
+
+Speaker 2 (06:11)
+I want to mix Quarter and 
+
+Speaker 1 (06:20)
+So these are these either requests for analytical tests or for blends, they primarily come from the portfolio. 
+
+Speaker 2 (06:28)
+Well, they come from when you say they come from largely M.Tech, research 
+
+Speaker 1 (06:33)
+Yeah, yeah, so okay, so they come primarily not from. For example You know, the state organization, they actually come from somebody with a look. 
+
+Speaker 3 (06:44)
+It's probably not glow, though, Claudia, I think it's probably like researchers within ftech, so think kind of innovation. By the way, you think I'll tell you although question Aaron, I think what Claudia is asking is, do you do get requests from people like application development engineers? Are there requests from manufacturing plants? 
+
+Speaker 3 (07:05)
+Right? Are there requests from product development engineers? People who are working for different products like product solutions, product solutions, portfolio, people 
+
+Speaker 2 (07:14)
+I don't know, and I would say, is the like, the main, the majority of the people that are submitting for analytical is going to be the product solutions fuels loops and greases so, like, if we get rid of it, let me just see I don't think managers, and then I can tell you where they are in xmo mobile I could ever remember, there's an empty product solution or product solutions, actually, the company, I think it's mte. 
+
+Speaker 1 (07:36)
+Yeah, it's important to pick you up right here, so it's all under, you know, my kid. But the legal offensive state is the list of the head regulatory 
+
+Speaker 2 (07:46)
+Yeah, so a lot of blends will come from, I guess Dave. Yeah, I mean, a huge component of blending is going to be the Finnish lubricants. The grease and fuels fuels may sit now I know they've broken out, so fuels may sit in a different portfolio. 
+
+Speaker 1 (07:58)
+Yeah, it does now anyway, but there's still part of the portfoli. 
+
+Speaker 2 (08:01)
+All right, so that's that's a favorite plans in terms of analytical testing. These people also simply the ton for analytical testing, but you would also want to look up someone like, well, let's just look up tousing And under that you're going to see this, he just took over for smart D which is where is he? Igster has catalysis, have the material 
+
+Speaker 1 (08:22)
+So they're mostly the ones that are submitting the alley over questioning change. 
+
+Speaker 2 (08:25)
+Well, you and let's say, I mean, blend's always for the most part has analytic tests associated with it, so analytical testing is the bulk is shared by research M.Tech research and then I guess ice cream fuels loops and braces. 
+
+Speaker 3 (08:41)
+What about are there samples that are tested for manufacturing problems? 
+
+Speaker 2 (08:46)
+I would say, I don't want to say no I would. I would think people can use mitus. Right? 
+
+Speaker 2 (08:50)
+So and if someone knows how to use it, they can submit a request in minus have an analytical test. How often does that happen? I really can't say. 
+
+Speaker 3 (08:57)
+Yeah, I'm sure it does happen a lot. I guess I guess my question is what is the process arrangement like are the manufacturing people since I think anyone can use by this right. Are they submitting it themselves, or are they going through some sort of product solutions intermediary other path to sympathy samples I know that for ladies, it's very, it's the latter, but it causes a lot of problems is what I've seen with the accounting thing and I don't know Airbnb, we were just talking about this yesterday, but I think yeah, that's kind of the line of thinking that I was asking about. 
+
+Speaker 2 (09:25)
+Yeah, for that, you may want to engage the governance council people, so I guess, share with you the slides, Claudia, I think probably spoke to you about the governance council, but you'll have direct people from, like, fuels loops, grease, and you can ask them those questions hey, like, when you have manufacturing problems do they use my this. If they do, do they have you, do, they submit themselves. They can also download, you know, anyone we can get emails. 
+
+Speaker 2 (09:46)
+Anyone that submitted someone invites over the past month, 6 months here, and you know, we wanted to do some analytics, you could figure out who people are. 
+
+Speaker 3 (09:52)
+We're just or even just like a representative contact in a fuels and moves business unit right? Maybe someone in product solutions who you know, does a lot that I can. I can go kind of talk with them but yeah, I don't get disrupted with that, I'll try to do it. 
+
+Speaker 1 (10:04)
+Yeah, I think the other question I was thinking about here and is I saw this line, but you know what I don't have any reason point is to I know you've already pointed sponsorships, I don't already work on people that have already done do you have the role of responsibility associated with the governance 
+
+Speaker 2 (10:21)
+Yeah, somewhere. 
+
+Speaker 1 (10:23)
+Okay. Yeah, if you don't think anyone can do one things, you know, kind of sharing that information with us just to make sure that, you know, we have a good understanding of what. 
+
+Speaker 2 (10:30)
+Yeah, I think it actually wasn't the first governance council that kind of I know they moved stuff around, but we can look for it, okay. 
+
+Speaker 1 (10:35)
+Thank you, Aaron, really appreciate that. 
+
+Speaker 2 (10:38)
+Responsibilities for like the application or the bvmel stuff 
+
+Speaker 1 (10:41)
+I build a responsibility for the government Campbell, like the members of that government camp, like what are they responsible for in their roles. As far as the government and of course, I know in the governance council, we have obviously it in there as well and you know that sort of thing. 
+
+Speaker 2 (10:50)
+I mean, this is the role. The governance counsel 
+
+Speaker 1 (10:54)
+I guess do we just have the role at a high level? Then we don't have like what is actually responsible for what is, you know. Where are you responsible for what is? 
+
+Speaker 1 (11:01)
+Oh yeah? So 
+
+Speaker 2 (11:03)
+Yeah, I have. I could find somewhere. We made a rescue chart for these groups. 
+
+Speaker 1 (11:06)
+We approved it down that stuff's kind of what would be super useful to kind of understand how it's working today. 
+
+Speaker 2 (11:11)
+Out of the mind it 
+
+Speaker 1 (11:13)
+And this is not for useful, by the way, and I mean misunderstanding the world of government, but then up and beyond, it's my world, because other individual works, I make up the right sure. 
+
+Speaker 2 (11:21)
+Sure, I gotta find it. So you want to go back to the work All right, so I mean going back to Glenn, right? Anyone gets me to blend the operations prepares does the blend prepares a blend? 
+
+Speaker 2 (11:34)
+That's not where there's that's a major work of lending, right? A large component of it will be your games group fuels loops and races, but research does it impact? Does it glow? 
+
+Speaker 2 (11:43)
+Does it people other people to make clubs? All right, so we've covered inventory, analytical testing and blends. There's 2 more things that I would put in the science category distillations. 
+
+Speaker 1 (11:54)
+A very important question here before we get off the lines, because I think the same is true for the amyloid testing. So once you put it in, once you put in your "," request is that Aaron, keep off some sort of a workflow that you're in some sort of the cue to get your test done or just go back to 
+
+Speaker 2 (12:09)
+Yeah, so in my visit, there's something called facilities okay for all of these workflows, you submit the request whether it's analytical tests or a blend to a facility. The facility is like a work room, it doesn't always alig one-to-one withh the names that we have now for workers can be reward so often. Yeah, but the work groups know to monitor their cues so basically if I submit a test to facility whatever Claudia's blind group, you know that you have to be monitoring your cue and you would go here to blend. 
+
+Speaker 2 (12:36)
+Prepare all active batches like you would filter by your cue so facility. He goes because you don't have a Clinton research plan plan, right, so these are the, there's 42 blends in the queue for a research blend plant in Clinton. 
+
+Speaker 1 (12:50)
+How do you prioritize it? In the 
+
+Speaker 2 (12:52)
+Yeah, so that's really, I would say outside the minus, I mean, you could always, there's a property, normal rush, but that is done on a between the operations supervisor and the requesting management. If there's no partization, almost all groups work on a first interest out basis. If they're told somebody's priority, they jump the cue. 
+
+Speaker 2 (13:10)
+Well, that's for analytical testing for blends for dissolations, it's typically first and first out, okay. And so the term facility is a big one in mind is because that work's important, it's important because the requestors have to know who to submit to so that's a point of confusion like can't just point out if they just submit anyone, and then 3 months later, they go why did my work get done and what you submitted to a group that doesn't exist anymore, and we've tried to clean it up to make it easier, so like we deactivate things that are not active anymore, but there's still things that they're still nuances that are important that requires actual. 
+
+Speaker 2 (13:38)
+Training, it's not totally dumb. 
+
+Speaker 1 (13:41)
+And are the so are the SMEs and I don't know what we're calling power. Users are the power users in kind of if you will, in charge of like ensuring that their data communities, understanding concepts or how to specifically work. 
+
+Speaker 2 (13:50)
+Yes, I can show you, I'll send you this Eric Spencer can send you this, but we'll give an instruction manual, and to your question, we have a whole section on help. So Well, what you're going to power users, we're calling SMEs subject kind of actor okay? 
+
+Speaker 1 (14:01)
+That's why. Yes, sorry, I wasn't sure what you want. 
+
+Speaker 2 (14:03)
+Maybe I never have our names, the responses and these hour acres, but we settled on sme, so basically it's the sme's role to help teach and train their organizations how to work inside this work on SMEs, instead of having it based on module, like blends, blend or like all the submitters, and then the operations so you have the operations resumes, and then you get the workflow SMEs. So for example, if a new person joins fuels, they don't sit in an it ticket a tt minus. They go to market and say, hey, I'm new, you know, what we need who do I talk to? 
+
+Speaker 2 (14:31)
+And again it's not mark's talk to train everyone. You know, we all have colleagues. We all have like buddies and all those things work. 
+
+Speaker 2 (14:36)
+But like, these are the people that are supposed to be the line to go to, if you don't know what to do. Hey, mark, I want to do, who should I contact? And so we have all this for both operations and business Okay, so then all right, so let's blend different blends just as an Yi, when you submit a blend, there can be analytical tests with the blend, but that's all automated. 
+
+Speaker 2 (14:57)
+So if I mix my asset on water and I want density, once the blend is prepared, it'll automatically submit analytical desks. So they are interconnected. But they're, you know, they're fair. 
+
+Speaker 1 (15:06)
+As a request to note, like, if I submit a blend, do I know that there's an analytical component or if it transparent to me? And 
+
+Speaker 2 (15:12)
+But you are the one that is putting in the envelope, so the requester is the one that's telling like I'm a requester. I want you to make sugar and water. I'm only in my request. 
+
+Speaker 2 (15:20)
+I'm gonna tell you what Tesla wanted it? Okay. The blender terror is just doing what he's been here, she's been told to do. 
+
+Speaker 1 (15:26)
+But then the analytical request takes place after that. After the blender, the blender came to sun, you know, something spawned off in mind. It's an automatically created the outlook. 
+
+Speaker 2 (15:35)
+Right? So yeah? 
+
+Speaker 3 (15:36)
+And I think it's not the order there, is it? Does the analytical spawn off after the blood is completed, or does it spawn off? What exhibit? 
+
+Speaker 2 (15:43)
+It's done that it's completed because until it's completed the material doesn't exist okay, so when a blood is completed, it automatically makes a new sample a new minus number once that minus number is generated it will submit the test for that minus number so if I were to open one of these blends. You know, there's 16 components of the lens, and you can see down here they want all of these tests. I saw 
+
+Speaker 1 (16:03)
+The fact that I'm saying Diane is what's going to trigger when the ones are done to create the analytical 
+
+Speaker 2 (16:08)
+But what you'll see is like if you were to look up the test for this, they don't exist yet in mind. It's because the blend has been completed yet, like all the tests were created. You can make registrations, I mean, this relations is quick, not many people use this. 
+
+Speaker 2 (16:23)
+It was 100% Clinton clinton's closing, so I think the plan is for being tech to pick this up, but basically this is where any user can submit something to be distilled. I want you to take my crude oil and distill it at a couple points of you know, 100C 200 C and 300 C light blends. You can have tests on the second cut. 
+
+Speaker 2 (16:39)
+Please run density and simplest on the third cut run code contest. Okay. 
+
+Speaker 1 (16:42)
+And for the typical acupillable, consumers of distillation off the other hand. 
+
+Speaker 2 (16:47)
+There's two major consumers, one is going to be rmc, which is the raw materials characterization group, they're the people that do crude essays for our crews, they're, what are 50% of isolation. 
+
+Speaker 1 (16:58)
+Yeah, they were formerly on the search. 
+
+Speaker 2 (17:01)
+I'm seeing, I don't think so. No. I don't think so. 
+
+Speaker 2 (17:06)
+Biggest is an engineering here. 
+
+Speaker 1 (17:08)
+Okay, okay, okay. So okay. So okay, okay. 
+
+Speaker 2 (17:12)
+Yeah, I mean, our devil, so that's 1/2. We'll say we'll say 48%. The other 48% is pilot time, so we run pilot plans and products, the researchers running the pilot plan campaigns on dislikations. 
+
+Speaker 2 (17:26)
+At least 4% for your rampant. 
+
+Speaker 1 (17:28)
+Yeah, there's a couple players. Thank you. 
+
+Speaker 2 (17:32)
+So and then so for the positive researchers, I would get akin to the guy at her klausie, Mike satioli yeah, those are the people in his team are leading those pilot campaigns today, there are others who like we work with catalyst licensing, and we work with engineering that are like refining, but The last of the science stuff is stationary testing I posted this, I'm the least familiar with this. But basically what stationary testing is engine testing industrial testing is like you can test where all sorts of different stuff more, unlike parts like island new lubricant, I want you to run, you know, a test where the piston runs a 1000 times and do analysis. 
+
+Speaker 2 (18:11)
+So there's all these different procedures in here, you know, durability, fuel economy. And so again, the customers would be someone probably in. I would just data group like Jules lubricants, read this, and then there are dedicated operations group this year in Clinton, now they're in pte, tech and Bangalore. 
+
+Speaker 2 (18:28)
+You know, if you want more information about this, like the customers and stuff, the sme I would talk to, is Marcello okay? And I could connect with other people, but this is, I understand like how it works, but I don't know anything about the tests 
+
+Speaker 1 (18:41)
+It's helpful about this is exactly what I think at least it's the point that we need or is it kind of get a bit of a graph of what are we doing, you know, who do users are and so, you know, you mentioned that, you know, we move some of the stuff and get so are you getting requests from therapy? Casey for stationary testing? 
+
+Speaker 2 (18:56)
+Look, I mean a little bit, I told Spencer, one of the things when I came in, that I wanted to do and anything in my, when I started at 2 questions, I had to be answered. Can you do it anywhere in the world? That's one question, well, I don't remember the other question, but that was one question, right, so we used to have a hardcore to be Clinton, so anytime in enhancement, we had to have it where it could be done on mobile site. 
+
+Speaker 2 (19:14)
+So we've done that right? So, like stationary testing is available in Bangladesh, it's available meanteck, and that's our control. I think, spent his time email. 
+
+Speaker 2 (19:20)
+There's some questions about stationary testing and I got the SMEs involved, but, yeah, it is available in these other sites. Oh, my second question was Yeah, I mean, this all goes right now. Everything the stuff that I used to sit in Clinton has moved largely used in, but some of the ones that like were 
+
+Speaker 1 (19:40)
+I want to know that pictures for the trip I did not realize that okay? 
+
+Speaker 2 (19:44)
+So I just think the second thing I always asked was, can we give it any sight and then who should do the work right? So one thing I was very big on was if the business should be doing something we should enable them, it might just do it rather than having them be relying on an it ticket. So for example, if I go to av in here if I want to add a new site and click this button type it, and I add a new site, it used to be. 
+
+Speaker 2 (20:02)
+I have a smart it ticket, please add a new site if I have, for example, Clinton, and you know, we build in addition to the building. And I want to have new location, it used to be an ID ticket now is controlled. Now I have a role because on the bbm, so I can control this. 
+
+Speaker 2 (20:15)
+All other users accept people that roll can we view this, but the point is that we've really enabled the business to control stuff that they should control? And I think that's a probably because up front it's a little bit more work, but now you don't need my tickets, ID tickets for any of the stuff. 
+
+Speaker 1 (20:26)
+I totally agree that, and I'll be Frank with you, I think most configurations should probably live on our sites. I know, there's not this very it specific anyway. And so what's that? 
+
+Speaker 1 (20:37)
+What is that I might still find, you know, the technology still plant? The factory opens up, and 
+
+Speaker 2 (20:40)
+I think like the code I mean, it's all API, based. I don't know how much you're looking forward to. 
+
+Speaker 1 (20:47)
+Yeah, it's it's what you're telling me that it's if it's, you're probably, I think I look at you or my fan. 
+
+Speaker 2 (21:00)
+Yeah, so I mean, we basically gone through most of the workflows, the last there's 2 more workflows request is a logistic workflow. Okay, so requests allows users again, any user consider requests. It allows six things, it allows you to ship something it allows you to move something between any of the 3 using sites, friends. 
+
+Speaker 2 (21:15)
+With B.Tech and campus, it allows you to ask someone to take a container. I have a drama. I want you to take one gallon of a drum and make a container so that's called a container registration. 
+
+Speaker 2 (21:24)
+We can do container registration with tests, which means I want you to take 1 l out of the drum, but I also want you to test it. There's miscellaneous request, which is basically write, whatever you want, and if we can do it, we will, if not, we'll email you and tell you why we can't and then there's on-site transport, which is just move something from a to B right, should be a from a different site. I have something in my office please let deliver it to Brian's office seriously labs, but those are the 6 logistics things we can do within requests like everything else there's facilities, so you have to submit to the right facility, right? 
+
+Speaker 2 (21:49)
+So if you submit the wrong facility, they won't do it. We've enable logic so that like you'll see here if I submit a request for Shipping ice like Clinton, there's only 3 options, so this is something that we'd have. This list used to have like 40 things. 
+
+Speaker 2 (22:03)
+So whenever 40 things people submit to the wrong people a lot, come into the events section. So that, for example, my ear, if I select cliff and shipping, I basically tell Midas, what can this facility do? And where is it located? 
+
+Speaker 2 (22:13)
+And that's the logic to pair it down. So anyway, so I have to work logistics, right? Customers submit stuff. 
+
+Speaker 2 (22:19)
+The logistics groups do the work. 
+
+Speaker 1 (22:22)
+I see logistics, okay. 
+
+Speaker 2 (22:25)
+As a sample management group, I think you've probably heard of Dave Griffin's as I think we need logistics down there, so they're sample management effect. There's simple management group in friendship, there's a management group in cabins. The last one is talking, it's a stock ring, it's whatever we stock we put in and ignore stuff, it has solvents, it has, you know, some very common chemicals, it has valves, tubes, electrical parts gages, and so it's really just, it's a home built stocking feature, the customers are the people on the site that want the equipment or chemicals, and again, there's a logistics group that runs the stock. 
+
+Speaker 2 (22:58)
+My understanding is that this may not be used anywhere else. So it's expensive, I think it's like below a priority. I mean, the campus was going to use it, but I think they're pivoting to greens, or maybe I don't know, but this is certainly something that doesn't have to be in my desk, but it is it was heavily using Clinton, but again, clinton's closing, right So that's the workflow. 
+
+Speaker 1 (23:15)
+Okay, so what does that curiosity? So I know you all recently built like a feature to bring in third party lab data. So Tell me a little bit about that. 
+
+Speaker 1 (23:25)
+It was 
+
+Speaker 2 (23:26)
+Yeah, so There are 2. There are two things that third parties can do third parties can do analytical testing, and they admit that their results to get into my S. That's called netp. 
+
+Speaker 2 (23:40)
+That's the minus external testing processor that has existed for let's just say 20 years. Okay, it exists in the -2, it exists in -3 actually built as a third part, not a third part. Again Lynn conig made this right so with -3 in APIs, if you know how to use APIs, you can make stuff to interact with minus. 
+
+Speaker 2 (23:56)
+So this is the way that third parties get analytical data into -, and it's through something called movement, which is also an it thing, and but they just it's important they don't the third party's never going to -, they don't go to go to -, they never see, you know, the interface you're seeing, they go to, you know, move it.com or whatever it is and load a file into in it gets into our system and the data gets uploaded if the files are correct before Matt. And it's That's any T where we built was what we called M3P which stood for the -3rd party world. 
+
+Speaker 2 (24:23)
+So this was at the request of it was led by Andrew taggie, and the request came before my time, but we did the work during my time, this request was to actually allow third parties to get into -, like sign on and they're in, they see a screen like we see today. So we built that for them. 
+
+Speaker 1 (24:38)
+Do you know what? Yeah? The business value matters. 
+
+Speaker 2 (24:41)
+It's a good question, I mean, at 1 point we were told $90 million per year, that was 10, and then it was 30. It was, you know, tens of millions. 
+
+Speaker 1 (24:48)
+Or if my feet in my, you know, outside the money, like, what's the benefit like? Why did your party want to look at my distort? Or 
+
+Speaker 2 (24:55)
+So it's not for them, it's for us, so the argument was that because they could not use my this. A blender couldn't submit anything like this, because their parties couldn't see it. So what they would do is they would email the third party this blend the third party, make the blend. 
+
+Speaker 2 (25:07)
+They would email them back the argument was they lost. The data emails were too hard. The data kept getting lost, so they would repeat lens, they would lose data. 
+
+Speaker 2 (25:14)
+So that was the argument for why this was needed. Because without the data going into minus, the data was lost. My first suggestion as a wise guy was by file cabinet, but that was that would be between my team, I didn't tell that. 
+
+Speaker 2 (25:27)
+But the argument was, you know, 10 to, you know, almost a $100 million of lost data per year. 
+
+Speaker 1 (25:31)
+Yeah, okay. Okay, so how come? Okay. 
+
+Speaker 1 (25:34)
+So I just started thinking, I'm not, I'm not knowledgeable, right? How come like okay, so ISO I requested a one from the third party, right? How come I couldn't tell the third party that the approach was for them? 
+
+Speaker 1 (25:43)
+To put the results into it. So that we can adjust this into my just using the existing phone year produ. 
+
+Speaker 2 (25:51)
+Most of the 20th process was built for analytical data. Now could Glenn connect, built. Something to do what you just said about. 
+
+Speaker 2 (25:56)
+He's very talented. He's a Newton, he's a contractor now I mean, he basically did build something like that, but from Andrew technique, they wanted something that was in my, they wanted access so that they could do it themselves, not going through a you know, a loop or something they wanted the submission to be in my desk, they wanted the third party labs to enter the data themselves so that I was stored. Now again, there's always other solutions, right? 
+
+Speaker 2 (26:15)
+So your solution, I think that would have been a fine solution. 
+
+Speaker 1 (26:19)
+I think there's a science that I'm just trying to kind of understand. 
+
+Speaker 2 (26:22)
+But I don't, I will say, like, when I joined even the analytical group, I thought I'm at a analytical person. I came from catalysis, right? So in my 1st month as dvm, I didn't know mtp. 
+
+Speaker 2 (26:32)
+Existed, it actually wasn't a minus, I was built by limb, right? He. It wasn't something owned by Midas, with a tool. 
+
+Speaker 2 (26:39)
+He built that he literally ran on his laptop in his home, and if he turned off his laptop, he would stop working. Now, at 1 point so I got more involved because I wanted to learn how this worked. And then I was like, I met land and we started talking more and more and I was like, oh my God, like you literally are providing the service to get all of this third party data into my list. 
+
+Speaker 2 (26:54)
+Well, eventually, we took over so now, mtp is owned by minus. It's the code is in minus, and it's something that like we steward at home. It wasn't the year ago. 
+
+Speaker 2 (27:03)
+And so one thing is, maybe the business requesters didn't even know that this was an option. Maybe they didn't know this existed, I don't know. 
+
+Speaker 1 (27:10)
+I don't know because I was here. Okay, so we got out the sister party portal and and in my understanding, correct that we don't have too much usage of it today. 
+
+Speaker 2 (27:20)
+Yeah, we are going to tell the third party fourth, didn't full access to minus. It's Australia Mesopotamia. It only access, they can only access samples, make it, register sample, and they can only prepare them, right? 
+
+Speaker 2 (27:33)
+We don't want them to be lens, that's not that's the third party's obvious to request us to do work for them, right? They only see prepare blames, so if someone submitted a glimpse to their facility, for example, I go down to here and add in Intertech, your heart, it's an external facility, it's active right. So if someone submits it to them intertech, your apart out an intertext, if they log at the minus, they will see this blend, and they have access to prepare it just like we would at ExxonMobil, in terms of use, it's gotten I can tell you the exact numbers, but basically, not One of them's, one of the nice things was other people heard about this, and other English have used the saddle part like so Amy cling and Yale from rnc raw materials calculation, she's working with amspect, and amspect is actively using minus to generate samples, and she has been working well in terms of blends, it's gotten like no use. 
+
+Speaker 1 (28:22)
+It's interesting and is it because the demand was never there. Or is it because we're in a low period with the need for blinds from third parties, but we have the incentive magistrates. 
+
+Speaker 2 (28:34)
+I well, so I mean, I'm sorry, Brian told you this was a pretty contentious too. 
+
+Speaker 1 (28:39)
+I'm just curious like if there's like A 
+
+Speaker 2 (28:41)
+But you know, I myself had, I mean either was never something that was important or their group is just too lazy to learn how to do it. And I can't understand I mean, I can know them a couple of times okay, you know, just checking in, what's going on, like they basically have no push. Or desire to get the burden right? 
+
+Speaker 2 (28:57)
+I mean, this was supposed to be a multimillion-dollar benefit that they have not used right? So this is the total number of lens tried at a third party today. 
+
+Speaker 1 (29:06)
+And it was mostly right doing it 
+
+Speaker 2 (29:07)
+Yeah, you know, there's not one complete, right? So whatever reason it looks like on 11 flies, you tried for them. More than having complete, I mean Greg, I look at this, I say, you know, I saw today what's going on and he and I go forward to the emails, but I just there's not using it. 
+
+Speaker 2 (29:23)
+So it does have been disappointing in the governance council unions just got brought up because we would, you know, we were steering this, and like talking about it, and that was a pretty contentious meeting we were blamed because, oh, they don't use it, because it doesn't work right. And they're like, we haven't gotten the same email saying that we did the, we did a 2 month beta testing it all works. They have access, like we haven't heard anything that doesn't work. 
+
+Speaker 2 (29:42)
+And so I don't know. I mean, I don't know, you know it. 
+
+Speaker 1 (29:46)
+All right, very good, if it just gets to know, like a little bit of history and stuff, and so let me ask you some more questions on like third party lab data, right now going back to the me teaching feature so when you guys addressed that there's already been a into -, is, you know, is there? Something that tells you that third party data, and then from like a compliance, you know, quality complaints, or whatever types of compliance is there something that says, hey, you know, this particular data doesn't need to go through these checks or how do you kind of segment that data from everything else that might have been produced internally? 
+
+Speaker 2 (30:16)
+Yeah, so I guess and you can see everything from the facility. So if I'm just saying you're a test, right? What you'll see is that if it was produced externally, I'll say yes to year. 
+
+Speaker 2 (30:29)
+Okay, so that's the defining feature that it wasn't ExxonMobil. Anything third party will show the xd. If you click the I you'll tell you the actual third party. 
+
+Speaker 2 (30:36)
+So this was isp. In South south burgen. And you know the day will be there, so for example, here is here's data it came from external this one. 
+
+Speaker 2 (30:47)
+There's the 26000 minus test samples. So none of these are real, so you're probably testing the processor but it would show you all the information here but UFC is what tells you, it was external. 
+
+Speaker 1 (30:55)
+Okay and and so and I need a lot of education here in some of the access and real base questions. So like, if we, you know, if we were ever to get audience in or whatever or check for compliance like these tests would not be necessarily looked at because they come from a third party. Right, like we wouldn't get into any sort of compliance issue because they kind of have their own processes, and they don't need to bite our processes. 
+
+Speaker 2 (31:16)
+You probably want to talk to Trish, who's on the sme, I don't know enough about it on Android. I know that any external third party has to be approved, right, you can't just add anyone to get them at the Midas, they have to be what they call the embassy spreadsheet, where we approve your parties after that, you know, in terms of auditing or compliance. I couldn't give you a good answer. 
+
+Speaker 1 (31:34)
+Okay, no, but this is helpful. You know, whether so what I'm trying to do, I'm asking, the question is, I'm trying to kind of understand the similarities. If you're on Now we're approaching things like third car data across our limits and trying to see where there might be opportunities to standardize the way we do things in the interim, before our Aurora conferences, right, if it makes that site a bit a bit as valuable, especially because, you know, this is probably something We're going to get we're going to get some in the next year or whatever, right? 
+
+Speaker 1 (32:02)
+And so we probably get to understand why we're doing once numbers to the other. Okay. I think it's a great information. 
+
+Speaker 1 (32:06)
+Thank you for the background. 
+
+Speaker 2 (32:08)
+So, you know, is it Lynn, built the processor to do the it stuff optimism to move the data, is the astm method, right? So if you go to The manual, we have a whole thing on an etp. Here. 
+
+Speaker 2 (32:23)
+All right, this is A. This is a you know, an asm documentary, so we're using this electronic test report transition model. Right? 
+
+Speaker 2 (32:28)
+So the nice thing about this is the major labs notice they know how to use it. Right, so It's not like every third party has to learn our system like this is the asm standard for moving data. And that's like, I mean, tp is build times okay? 
+
+Speaker 1 (32:42)
+Yeah, definitely. And Spencer, we may need to talk about, you know, like my vantage. Are they using the same standard or which situation? 
+
+Speaker 3 (32:51)
+That standard you were just showing here, and that's for that was for metp, or for N3P. 
+
+Speaker 2 (32:56)
+Medb and mbd is just Basically, the third parties are a facility just like if I were submitted here to like someone's operations team we're submitting to intertext operation team, they would type in the data, just like we would so their direct access to it is mtp is where the third party is never actually have access. To might is, but the data is moved via this astm model. And the ASD model of this land built the it interface to move actually move it. 
+
+Speaker 2 (33:21)
+And that goes through the movie platform. 
+
+Speaker 1 (33:23)
+Yeah, so the question really is if my managing the afd models? And in further, you know, are, they are all of the third parties that are sending data on a different Had they gone through an approach of approval for them to, for it, to be okay for them to be in that system. And I don't want to approach the fact that I suspect little friend Trish does 
+
+Speaker 2 (33:43)
+And she's something that would be good to talk to lawsuits, because you know, the embassy spreadsheets, and 
+
+Speaker 3 (33:47)
+Yeah, and I think we have some onside resources, Claudia Assad trend. 
+
+Speaker 1 (33:51)
+Excuse me. 
+
+Speaker 3 (33:52)
+Same as part of the maybe more familiar with the Latvian image if they're compliant with that ASD model, another process question, though, Aaron about the process or the beta, right? So you said it need to be correctly formatted, I'm just curious like what is the process or getting back format like who's responsible for getting back? Third party Parser or extraction mechanism who's building it, and who's validating it? 
+
+Speaker 2 (34:14)
+So basically let so like, if you look here you'll see that lens, he's on the manual, or he's officially like he's stewarding this effort. So the way it works. If you look at my just like if I go to a test, I could pick up a simple one. 
+
+Speaker 2 (34:26)
+I hope it's something All right. Day, 217 has 4 results, components. Okay, full-scale pen on work work. 
+
+Speaker 2 (34:33)
+The reststrokes so what happens is a third party runs this, right? What we need to figure out is how does a third party tell us these 4 result components that's by what's called the data dictionary. So the data dictionary correlates our result components with the file that they will send us the file that they will send us is a flat file. 
+
+Speaker 2 (34:50)
+I call it and it looks like this. 
+
+Speaker 1 (34:53)
+All right, so let's do coming up the standard. That's really what the standard is all about. They have to hear this standard when they're sending us the data, and that's the only way we can adjust it is at the true statement, and I say that crisis 
+
+Speaker 2 (35:03)
+Right, so the third parties have a file that looks like this. What we need to do is then say, okay, well, what does this mean in terms of itis? So the dictionary maps a flat file to minus that makes the data dictionaries for all these currently. 
+
+Speaker 3 (35:16)
+When they're posting the file, the results files right and to move it. Those aren't the data dictionary, those are xl files yesterday files PF. 
+
+Speaker 2 (35:22)
+So there are pleasant textbooks. 
+
+Speaker 3 (35:24)
+Yeah, that's why I was yeah, are they always text files? 
+
+Speaker 2 (35:28)
+It gets complicated, but not always, but there's specific rules about what like if it's a PDF that will interpret a certain way it gets complicated. I wrote a pretty extensive thing on this, which I could send you, but like the final name has to be exactly the final name. What is the method and what is the lab and that's, you know, sort of always things that the third party lab has to follow so that it gets ingested incorrectly so but once it's once the lab and method are mapped, then that says, this is the data dictionaries use and then the data dictionaries says, all right, we have this file here's the data dictionary, put it into Midas. 
+
+Speaker 2 (35:56)
+If anything fails it doesn't go into Midas, and Lynn gives me a bell. 
+
+Speaker 1 (36:00)
+Aaron, is there only one thing to dictionary, right? 
+
+Speaker 2 (36:03)
+There's a native dictionary for every single it should not say everybody because different labs have different. They're not all the same, but usually like if you have a new lab, you would start from a day of dictionary for the same method and these are stored in mice in the cloud. 
+
+Speaker 1 (36:19)
+Okay, I think, from my perspective, I feel I feel pretty good after all your questions right here, I'm sorry, can you can you share the those who are, the, I guess the wicked? 
+
+Speaker 2 (36:29)
+Go, you know, go to your madismanual, okay? Yeah, so I guess one of the things I get as a bdgm has made this which now we keep up-to-date with every change right? But it's basically a manufacture for everything it might is and you're doing. 
+
+Speaker 1 (36:40)
+Iron ore advice to help you with that. 
+
+Speaker 2 (36:42)
+Uh, I wrote 95% of this, okay. Now you're doing it. Yeah, I mean, smells like, for example, Trish help with sqc, Michelle helped a little bit analytical, but it was largely me now that it's done jaten, who's a product, IPO, yeah, he felt like when we do a release he will help make changes so you really mean John, who keep it updated? 
+
+Speaker 2 (37:02)
+Mr. John is great to work with so 
+
+Speaker 1 (37:07)
+As always, thank you and really appreci. 
+
+Speaker 2 (37:09)
+You know from anything else you're all 
+
+Speaker 1 (37:12)
+Now again, I'm comfortable with what you just discussed. 
+
+Speaker 2 (37:15)
+You need some in let me know. Hopefully I had no drama with M free P. 
+
+Speaker 1 (37:19)
+However, I jumped in and the augustity 
