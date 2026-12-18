@@ -1,0 +1,221 @@
+Speaker 1 (00:25)
+Hello? 
+
+Speaker 2 (00:30)
+Hey, spinter, how are you? 
+
+Speaker 1 (00:32)
+Good, how are you? 
+
+Speaker 2 (00:34)
+Good waiting for tomorrow. 
+
+Speaker 1 (00:36)
+Yeah, it's close to get the worst wait a minute of just really quickly. I wanted to check on that with you. So I guess first of all, I don't know. 
+
+Speaker 1 (00:48)
+If you saw this email about the cispro interruptions just came from Christoph, just a few minutes ago. 
+
+Speaker 2 (00:55)
+But I just saw it, yeah, I need to ask Christoph to start copying me on all this stuff because when people ask me, I don't know about these things. 
+
+Speaker 1 (01:05)
+Do you think I agree? I think alignment between all of us will be good even yes, for fyi. 
+
+Speaker 2 (01:12)
+Like exactly yeah. Exactly, because that's that's what I had with mark. And I've already asked Christoph to either on the ado tickets or on communications to include me, but I guess I'm gonna have to ask him again. 
+
+Speaker 1 (01:31)
+We can put it on, you know, as an agenda item on our next team meeting too. Just to like reinforce it because I think Well, actually this particular one I don't know if it should be. Us, but because the thing is 
+
+Speaker 2 (01:52)
+I don't think so, but yeah, it might be a networked issue. 
+
+Speaker 1 (01:58)
+Yeah 
+
+Speaker 2 (01:59)
+But this is yeah, but yeah, this might need to be a separate ticket, but anyway, yeah, okay. 
+
+Speaker 1 (02:07)
+Well, yeah, I was just wondering if their integrations between cispro and my vantage, I believe there are 
+
+Speaker 2 (02:13)
+Yes But yes. The information from cispro is uploaded to lab bandage. I think once a day now in the evening. 
+
+Speaker 2 (02:26)
+So, that's as I got up, that's right? Yes 
+
+Speaker 1 (02:30)
+That's why and we'll talk about this with Laura too, that's on the agenda with him later, but I just the reason I'm asking is because it's Claudia's thinking of it as loudland and instrumentation, and maybe that is where it belongs, but it's also like a big part of the limbs ecosystem too. So anyway I just was looking for clarification, but the other one is kind of the bigger one is so Aaron sent me this, oh yeah, so you see this, yeah. 
+
+Speaker 2 (03:12)
+Yeah, well, let me see the Rosen. No, that slide I have seen. 
+
+Speaker 1 (03:20)
+This one yeah. 
+
+Speaker 2 (03:21)
+Yes, I don't remember if I've seen the other ones honestly, but yeah, because this one I had shared. If I still haven't 
+
+Speaker 1 (03:33)
+It's this one that's the updated one, see it, they added, they added these She said, these were, these are the request for SMEs So you probably saw this one. 
+
+Speaker 2 (03:44)
+I saw the old one. I've not seen the new one I see. This one is the one I've seen the new one I don't recall seeing it. 
+
+Speaker 1 (03:55)
+It's very similar. Yeah, the thing is they have this and then they also have Yeah, well, we do have. The. 
+
+Speaker 1 (04:06)
+These are like the SMEs. Over different modules and different sites And then they also have this thing this rasky. 
+
+Speaker 2 (04:22)
+No God. 
+
+Speaker 1 (04:23)
+I know it's, it's very Look at all these. There's like 1515 of them. So anyway, I just I'm just wondering, do we have anything like that for that vantage no 
+
+Speaker 2 (04:42)
+Not that rasky thing for sure, the other one, the first one that you showed 
+
+Speaker 1 (04:51)
+This one. 
+
+Speaker 2 (04:54)
+Yes, I did. Have something like that. I don't know if I still have it, to be honest with you. 
+
+Speaker 2 (04:59)
+Because I had shared it with, I think it was Robbie and Don yeah, Rodney, and Don at the time, and they built this governance using ours as framework. If they told them Midas team that, but that's how they did it. Because like their modular leads are kind of like are like our sight leads So it's It's kind of the same structure as our power user structure is just that they call them modules because it was just one site. 
+
+Speaker 2 (05:41)
+Whereas ours is global. So we had a few more layers. 
+
+Speaker 1 (05:46)
+Yeah, there's apparently is also over multiple sites. Now. Yeah, yeah. 
+
+Speaker 2 (05:54)
+Which back then, back then, went from 
+
+Speaker 1 (05:57)
+By the way, yesterday is that it's like the That's the difficulty is that different modules are being rolled out at different sites for different purposes. And that's kind of one of the things that I'm Taking a look at and interested in it because we need to like harmonize. 
+
+Speaker 2 (06:19)
+I was gonna say they need to I mean the, and I'm not saying that my advantage is perfect, but they need to do a structure similar to lab bandage, where they have input from all the sites, and it's not just one person for everything that worked before, because they were just at Clinton. So 
+
+Speaker 1 (06:42)
+Well, that's what they have here. Right? So for inventory, they have 
+
+Speaker 2 (06:48)
+Okay, they started doing person. 
+
+Speaker 1 (06:50)
+At these 2 sites, probably because they're moving 
+
+Speaker 2 (06:53)
+Yeah, yeah, probably. But okay, so they okay, they expanded it. Okay, good. 
+
+Speaker 1 (07:00)
+Yeah, I think I think they have. There's a lot of different presentations, some of it's fragmented, like the information is fragmented over different versions, which is try to piece it all together. 
+
+Speaker 2 (07:14)
+Young samples test analytics services. 
+
+Speaker 1 (07:19)
+Oh, but I do want to 
+
+Speaker 2 (07:21)
+They're breaking it down by, oh, my gosh, by pretty much by rules. 
+
+Speaker 1 (07:26)
+Well, it's really by Midas module, like these are the Midas modules, so It actually makes it really straightforward four minus. It's 
+
+Speaker 2 (07:39)
+Okay, okay, okay. 
+
+Speaker 1 (07:40)
+For a lab advantage, I don't think it's, you know, we have like tests and make and maybe cispro, maybe, you know, there could be like different modules, you could think of it that way. But More logistics. 
+
+Speaker 2 (07:55)
+That's kind of yeah, I was going to say it would be Tess, may logistics, miscellaneous tpl. 
+
+Speaker 1 (08:02)
+Yeah Yeah, tpo is missing. So that's that's kind of one of the things I'm going to suggest today is like harmonizing. I think there's some things that minus does really well that we should bring over to lab, manage. 
+
+Speaker 1 (08:17)
+And I think there's some things that lab bandage does really well that we should bring over to Midas and again, this was from, like, this presentation is from Well, it doesn't stay, but it's probably I believe I thought it was September. So I don't even I would like to also do like a pulse, check on these people like 
+
+Speaker 2 (08:44)
+Yep, because, you know, that's, that's a huge problem. 
+
+Speaker 1 (08:48)
+Yeah, you mentioned that and I wanted to a pulse check, especially on these people, for And if they, if they're not there, I'd like them to be designated defined, and I do think having the Roles and responsibilities, we'll be good For these power users, SMEs, whatever you want to call them. 
+
+Speaker 2 (09:16)
+Given remember, we had that 4 lab bandage, but I don't think it was ever rolled out. Because no one ever approved it for 
+
+Speaker 1 (09:24)
+For us. Yeah, I do remember, do you have that was like a document right? Where we're 
+
+Speaker 2 (09:30)
+Yeah, yeah. 
+
+Speaker 1 (09:33)
+So it's so the thing is, like, we don't actually have that for lab vantage, you know, not technically roll 
+
+Speaker 2 (09:40)
+So yeah, it was never formalized and approved, we had it. We put the work in it. Remember you myself enrolled it 
+
+Speaker 1 (09:49)
+Yeah, although rohip is kind of the one I blame, for letting it. 
+
+Speaker 2 (09:56)
+Yeah, he dropped the ball. I think, but I you know well not I don't know, he got pulled away so sure. 
+
+Speaker 1 (10:05)
+Ask effort, and he never responded either. So 
+
+Speaker 2 (10:10)
+You know, Evan evan's not gonna do anything like that for us. He's not going to help us with anything like that. And especially Evans on his way out, right? 
+
+Speaker 2 (10:20)
+He's already out, actually yeah, so we're borrowing him, but he he Evan likes to It's like kind of things come over the fence from him a lot. By just being completely transparent. If she can say, if he can say, that's like a huge part of my job is the constant pushback, and constant no, that's not going to work for the users, no, and you know that it's the constant chicks and balances kind of thing. 
+
+Speaker 2 (10:54)
+That's like, that's a huge, that's a lot of what I do is the constant. Checking and saying, you know, and when things go bad, when things are rough, usually he'll say, oh, you send your house a final word, she's the approver she's this, she's that, but he knows that's not how things work, but he likes to do that. So and I've talked to him, I've talked to him about it, so it's not like I'm saying anything that I've not said to him. 
+
+Speaker 1 (11:28)
+Yeah, I would. I don't know how today's meeting is going to go exactly, but I would encourage you to bring stuff like that up if it fits, you know whatever. The format or whatever however, whatever we're talking 
+
+Speaker 2 (11:44)
+Yeah Yeah, because she mentioned that to me yesterday because she sat next to me. At lunch? And yeah, yeah, she well, she, I guess, well, you know, I'm just, not, I don't talk a lot unless I know you. 
+
+Speaker 2 (12:04)
+But she sat next to me and were just kind of sitting there. So she just started asking me about that vantage stuff. Yeah, so I guess you figured well, that's something we can talk about. 
+
+Speaker 2 (12:17)
+That's in common. Later on, because we had our, I guess it was the sight. You know, I don't know. 
+
+Speaker 2 (12:27)
+It's some kind of lunch that That they took us to that kind of made us go to honestly because I don't know the whole side, no. It was. It was it was very odd. 
+
+Speaker 2 (12:40)
+It was the quality people. And it was our group And I think like some of the sheep people, so it's very odd. 
+
+Speaker 1 (12:51)
+Listen, who afforded it like it was, who it made it? 
+
+Speaker 2 (12:56)
+Mendy. Mendy sent the invite. So I don't know, and Luis was there our Site Manager. 
+
+Speaker 2 (13:06)
+So so maybe it was like the smaller groups that don't have a home kind of I don't know. Honestly, I'm not exactly sure how we ended up But. I was not gonna go I was gonna decline it, but Valerie from oh yeah. 
+
+Speaker 2 (13:27)
+From the now team too. Valerie's on the now team and she's like, you know, go, you should go because I want to be there by myself. I was like, well fine, I'll go ended up that Valerie's pipers at her house so she couldn't she couldn't go. 
+
+Speaker 2 (13:43)
+So I went and I'm sitting there like on the end of the table. Yeah, exactly, I was happily sitting by myself. Until yeah, and then it was the boss next to me, Vanessa cross, which is okay, but then next to her was Jen penya, so I was like, God bless. 
+
+Speaker 2 (14:05)
+This is not gonna be a happy lunch for me, but it didn't, it wasn't terrible. Put Gin asked a lot of freaking questions. I was like, I don't want to tell you about my life, I don't I talked to people about 
