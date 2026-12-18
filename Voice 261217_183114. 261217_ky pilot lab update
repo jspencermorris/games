@@ -1,0 +1,311 @@
+Speaker 1 (00:52)
+He's up. Hey sister. How are you? 
+
+Speaker 1 (00:59)
+How's it going? 
+
+Speaker 2 (01:01)
+Okay, how you doing 
+
+Speaker 1 (01:02)
+Good. You take a time off for vacation time? 
+
+Speaker 2 (01:06)
+Pick tomorrow, and then I'm working Mondays again, I got. Do you think how you do? It's not around tomorrow. 
+
+Speaker 2 (01:10)
+I can do it without rain. I think it's rain this weekend, so find avoid that. And then you got me better, I'm not gonna see music. 
+
+Speaker 1 (01:17)
+Okay? So 
+
+Speaker 2 (01:18)
+None of us, but so yeah, and then work money Tuesday next week, and then out starting Wednesday till Jane rape. You 
+
+Speaker 1 (01:23)
+Guys, yeah, I'll be here tomorrow, and I'll be here on Monday and then starting on Tuesday night, so yeah, similarly, we're both going to get a little bit next week, which it actually might be for my perspective, it could be good, because it might be a little 
+
+Speaker 2 (01:34)
+Exactly. That's what other boards don't knock on wood. I don't have a meeting schedule for my Tuesday, so kind of saying some things I need a little bit of focus on I can do without boutting meetings so to speak. 
+
+Speaker 1 (01:44)
+Okay? So yeah, what is on my screen? I wanna 
+
+Speaker 2 (01:47)
+Yeah, let's come back to your diagram. I'm glad I'm really glad that we pushed this to today. I saw yesterday, because I think we landed on a couple decisions points yesterday afternoon. 
+
+Speaker 1 (01:55)
+Okay, this is we how to curiosity. 
+
+Speaker 2 (01:58)
+So mainly myself and Bobby Griffin put some stakes in the ground to like, go double-check, double digits with some stakeholders and be able to move forward, but I think we've got a better, we had a broader meeting with Bobby and Caleb Marshall yesterday, and a couple other people. And then Bobby and I kind of look back around just to take a better inventory of kind of what all traps have been run through what sorts of decision points we're trying to balance between all this and what seems like we're really dealing with it, but I think it'll help you. 
+
+Speaker 2 (02:26)
+Because we go back to your diagram, the football diagram that you and I were talking about when it was day before, it puts some things into focus that we can really Definitively, state what we want to pursue, and then we can go from there, so 
+
+Speaker 1 (02:41)
+But are you talking about? That's 
+
+Speaker 2 (02:45)
+Similar to what we're looking at, but it does It's representative. So yeah you had another one that had, I think a few other things. Maybe it looks like third party labs got up more. 
+
+Speaker 2 (02:52)
+But this is basically what we're trying to, what is what we're trying to do at this point, what we're putting a firm set in the ground, right? So if we go back to, we look at the emails and pilot lab The diagram of the scale of the Gmail yeah, that was basically going into a question mark right? And we didn't know if it would delay advantage or we were looking at other things. 
+
+Speaker 2 (03:08)
+Yeah, this is one So if we look in the in the lower loop box, you've got the pilot plant going into to something undefined. Where we landed yesterday from Bobby's perspective from a commercial standpoint with graphite, and kind of the data needs there for final product and then all the other things, but it's too sort of pillars that start to come out. That take precedence does a pilot plane. 
+
+Speaker 2 (03:32)
+You know, nothing nothing around this that we know of says that it needs to be managed or run differently than other pilot plants. It's just not located at big town or Clinton, where zake Kentucky, but But other things are, you know, being moved to the Payton area from a pilot plan standpoint, this is just another pilot plane located somewhere else. The systems, how we approach it that nothing unique about this is that we should do something wildly different and try to shoot audience something else or whatever. 
+
+Speaker 2 (03:52)
+So from a lab data. Standpoint obviously there's nothing from his from where he's bringing things into it to say he has to do something different for this than deutsche. And then the other aspect of it is there's a really representative, well, your picture, these other things, big tech, the other third party labs, all that's going into the lab vantage or expected to go into lab vantage. 
+
+Speaker 2 (04:09)
+Yes, why do we not want this pilot data? That's going to be part of those same processes going into the same repository for the similar types of data. So so what that's what that's basically doing is it's saying that the light red box there, the limbs, the dot lines saying, well, look, that basically becomes flat panther. 
+
+Speaker 2 (04:27)
+So your light banded box is bigger. All of those things that you have and your lower loop on the left. Side would flow into live vantage. 
+
+Speaker 2 (04:33)
+And then the question becomes from a day of the perspective, the question becomes, do we go from my vintage into the research data lake? And then from the somehow link that data from the research failed lake with the manufacturing data like what does that data flow look like, so that all the process data and lab data can marry. Up, because that will be needed. 
+
+Speaker 2 (04:51)
+What 
+
+Speaker 1 (04:51)
+Clarification, though, because you said two things that in my understanding are a little bit contradictory because you said the first thing you said is why would we treat this pilot plant any different than another pilot plant? But then the second thing you said was, why wouldn't we add this data to lab advantage? Because my understanding is that there's no pilot plant lab that is feeding data into lab image. 
+
+Speaker 1 (05:11)
+Instead, it's going through, I don't actually know where it's going, but it's not going to lab adage. 
+
+Speaker 2 (05:17)
+Every conversation that we've had talking to people associated with pilot plants has talked about lab vantage, where they're losing 
+
+Speaker 1 (05:24)
+Well, because they're submitting it to be tech. So there's, if you're basically, it's not all going to levee what they're doing is they're taking they're doing samples smart understanding, and they're taking samples, and then they can selectively send them to detect they can send them the stc that's kind of what this is, right? 
+
+Speaker 2 (05:39)
+If it's your talking about you're talking about the sample itself, going physically to B.Tech, and then somebody B.Tech one's analysis, and they can drive team, not vanted. 
+
+Speaker 1 (05:46)
+Yeah, the pilot plants themselves the labs. They 're not, they're not good at the lavenge. 
+
+Speaker 2 (05:54)
+What you're talking about is a computer with access to interdadita into laptop. 
+
+Speaker 1 (06:01)
+Our added workflows and trading, and there's a quality system. I mean, luggage is like it is its own lagging is One of the 2 lib systems for glo labs that's highlighted. So with all the development missiles that come with that and bells and missiles emerged too. 
+
+Speaker 1 (06:17)
+In some cases But that's the only one question I think is because this would be treated a little bit if the pilot lab in Kentucky were connected to lab Inge. That would be a difference from other pilot labs. None of them, my understanding is that all of the others are using a research instance of sample manager. 
+
+Speaker 1 (06:35)
+But I think that's why I note not 
+
+Speaker 2 (06:37)
+So so I gotta, I've got to stop you right there. I talk to Damon, talked to Willie, talk to their boss, that whole group. We cannot find anything that is a research assistance, a tech member. 
+
+Speaker 2 (06:47)
+Okay, the only thing that's come up is pilot plant sector manager, which is my 
+
+Speaker 1 (06:53)
+Pilot, plant sample managers have 
+
+Speaker 2 (06:55)
+Ppsn, so that's something that David had said, or that was in that conversation with David when they talked about by the Clinton manager. That is mice, the idea is 
+
+Speaker 1 (07:04)
+So that that would be what marriage money is, everything that 
+
+Speaker 2 (07:08)
+Yeah, and I did it, it sounded like that that exists primarily on the research lib land which is our 3, and it needs some work. There's some enhancements that were needed that they pretty much were Without really digging into details, that was a bit repurposed for what we gave for this. So Where I'm saying where I'm saying the Kentucky pilot plant leverages plot vintage, what we mean by that is that if they're already graphite is already like, you said, there's any data, or there's sitting samples, the bib putting that into lab, and it's that instance exists. 
+
+Speaker 2 (07:38)
+Is there something that says is there something that says that with an ExxonMobil computer connected to Okay, target work it's a funny Kentucky, couldn't intraday into language. 
+
+Speaker 1 (07:47)
+I think they could, in principle. Can we get them trained by first-quarter? I don't know right I think the first thing that you said, we really need to pin down, I wish I didn't, uh. 
+
+Speaker 1 (08:02)
+I'd drink for that one. So the thing is we, this is a completely different site. I talked to someone in Bedford Park, which is the yeah, to try to see if they could access lab manage, and they do not have direct access to a network, they have virtual cmes, and that's how they interact with us, so are you saying that this network is like we can't interface with this network. 
+
+Speaker 2 (08:21)
+No, I'm saying that we could give them a seeming computer and they can use the guest network to connect, just like, basically, say, connect, we've got at other places. I was told I was told that Bant energy was accessible for an 
+
+Speaker 1 (08:32)
+It is, but is the equipment that is generating the data accessible from that for alpha? How is the data getting to that virtual cd? 
+
+Speaker 2 (08:38)
+Sometimes I have to keep punching it. This was not. This was not expected to be an automated interface for the latter computers. 
+
+Speaker 1 (08:45)
+So Are we sure that that's doing like, I just don't know enough about what kind of data. This is they can have the different shapes right? Sometimes it can be like a text file, usually it's like a csb, or something can be kind of you know, a lot of data to punch in. 
+
+Speaker 1 (08:58)
+Yeah. 
+
+Speaker 2 (08:58)
+So everything you're describing is similar to what we put in with strategic sample manager and bad labeling environment, which has integration from Information from the Latin instruments through those Latin sec Leverage, a partner solution called integration manager to input or to upload The results test results into second manager, but yeah, it's similar to what you're describing from a research, it standpoint, it's second manager says, in the board, there's other stuff in the segmented network off of the Lord, like a level, 3 level 3 and a 1/2. 
+
+Speaker 2 (09:25)
+We don't have network there. We don't have the time to implement. None of that exists for the cut inside for the graphic business on the whole. 
+
+Speaker 2 (09:33)
+Okay, so the part of the premise was that the Kentucky plant could leverage what's already being done for graphite. Through B.Tech in Latvia, so those samples are being generated out of bed for Barbara, we're Kentucky, today being said to be tech tested, and that information's loaded in yeah, yeah There's A It's something there that direct entry into lab vintage was an option. 
+
+Speaker 1 (09:56)
+I think we need to validate something. Yeah, it's when I look at when I look at this, I just can't tell like, is this process data as a time series? Is it like one number? 
+
+Speaker 1 (10:04)
+How many tests are we talking about? 
+
+Speaker 2 (10:05)
+Yeah, that yeah, it doesn't all be questions. I think that's the point where from a business perspective. We've ticked over every rock that we can. 
+
+Speaker 2 (10:12)
+And it's My bandage makes the most sense for them based on what we know today, but those are the details we need to work with glob and see How we can leverage, or if we can leverage 
+
+Speaker 1 (10:22)
+Already play chicken 10, so who can answer those kinds of questions? 
+
+Speaker 2 (10:27)
+I was going to ask you that I guess we need to go back to call your children's group and say, hey, let's, that's where we started. 
+
+Speaker 1 (10:33)
+Well, it has to be someone at the pilot lab right? That's not a glo. Lab. 
+
+Speaker 1 (10:39)
+Okay. It was Jolo, and I talked with my Christopher ash 
+
+Speaker 2 (10:44)
+Do you tell someone from graphite? Can answer your question the dealer would have But we need jail to help lead us through what all the kinds of things that you're describing. 
+
+Speaker 1 (10:54)
+Light in lighting, Mushroom, all the right questions for those kinds of details I can't, I do think we need to really be sure about the network piece as well. So I think we need someone from like, I guess it would be. Live research. 
+
+Speaker 1 (11:08)
+It. I mean, who would need to the thing is like the network of the security. How do you get data from a computer that is interfacing with a machine to collect data in Kentucky, from that computer over to our network, is there a way to transfer files? 
+
+Speaker 1 (11:25)
+Without having to, you know, in a way that is secure, so that's that's AI would say like that, we're question, who do you think is the right person for that is it someone from research? It I don't 
+
+Speaker 2 (11:39)
+Whoever is supporting those processes around my advantage today. So I think it's all wrapped up in the same 
+
+Speaker 1 (11:44)
+Colleagues we're talking about, because I think that's 
+
+Speaker 2 (11:46)
+We're probably we're probably needlo and research it. I mean, that's 
+
+Speaker 1 (11:50)
+The way both I didn't, I didn't, so I didn't like lavitage, and what I could do, and what we would need to make it happen. We would need kind of the information that I was talking about. We would need master data. 
+
+Speaker 1 (11:59)
+We would need to train, you know, people at the site to use it. We would need to get them credentials, so I think I can help organize that. But as far as answering those questions, I can ask them, but I can't ask 
+
+Speaker 2 (12:10)
+I know I know you can't enjoy it, but that's yeah, between Most like bodyguard and folks like Caleb Marshall and glad, you know, on the graphic side, we can get those answers. We need the right people to put the question on the tape. Okay, so let me look, I've got another follow-up meeting with Bobby and Caleb this afternoon, I'll flip it to you if you're available, okay? 
+
+Speaker 1 (12:29)
+Dude, I might not be, but It might be good to reschedule for Monday if they're around 2 because I think I have like 139. 
+
+Speaker 2 (12:40)
+Yeah, you're yeah. Entailed, outside Monday. But. 
+
+Speaker 2 (12:51)
+I didn't carve out tiny tomorrow with Regular, I'll put that meeting from seconding until tomorrow morning after the morning okay. But. 
+
+Speaker 1 (13:02)
+I just want to see some easier to question. I just want to see the questions that I told us to make sure that we at least touched them. The detective manager and this is the pilot plan sample manager for latest update. 
+
+Speaker 1 (13:16)
+So So David can for threaten me if I'm wrong or anything. I said David confirmed that python sample manager is not fit for purpose because that module is not developed well or separate developed. They also confirmed that there is no knowledge of a research instance as a single manager. 
+
+Speaker 2 (13:37)
+They only the only systems that people were aware of that are used by pilot plants for For dinner or anything around, detect was my message or mice? My little gaser. Talking to a variety of other folks, is there something else that is? 
+
+Speaker 2 (13:56)
+Is there another system used to capture and manage land data or pilot plants? Nothing else came up. 
+
+Speaker 1 (14:04)
+Yeah, and I think that's probably true, but the important caveat, there is that the way that they're doing that Seth is they're collecting those samples and then physically moving them to B.Tech or to Clinton, to test so they're not doing it at the pilot plant per se, which is not only it doesn't matter because they're collocated right? But in this case, that is important difference, so 
+
+Speaker 2 (14:26)
+But again, again, if the only difference is cold location. So I'm at B.Tech and I can I'm at a pilot plant. I'm somewhere at B.Tech I capture a sample, and I can physically run it to the lab at B.Tech. 
+
+Speaker 2 (14:36)
+And then they're captured the data I'm with you, and our preference would be that we can automate test results flowing into the limb system. No matter there exists today, in cases where we can't automate that, for some reason, the way that they are structured, the instrument itself, the computer changes something where it's not all a 100% mapping that way, so there has to be some exception to keep punch test results in or you know, there's again, you can't so 
+
+Speaker 1 (15:00)
+You're right, there's the ability to do that. It's just a matter of practicality, like if the data is like an Excel table, basically, that's like 5 / 5, you know, 25 numbers. That is, there's that if it's like a time series, because it's processed data or something, right? 
+
+Speaker 2 (15:15)
+The state is a completely different play. 
+
+Speaker 1 (15:16)
+A curve of some kind, I don't know what they're God, then it becomes like that's it's not really it's not really feasible to punch a whole array of data depending on its length. Yeah, the object I will say, is that if we get the lab generating data, we need to, we do need to consult with our quality team. To understand how how that builds because again, our limb system is like a whole like we use it to steward, quality data quality from a qkg perspective. 
+
+Speaker 1 (15:44)
+So we just need to align on how if and how we can do that with that as well. So maybe I should. Okay, I'll try to figure out some of the quality tomorrow or 2 if they're available. 
+
+Speaker 1 (15:57)
+Okay. Understanding what's up? Yeah? 
+
+Speaker 2 (16:00)
+Took one thing. Yeah, one thing that you said in what you just explained. And I'm tracking with you the process data itself So not, you know, I guess the kidney lab test where we're tracking something over time, you know, over a 10 minute 30 minute wherever window right? 
+
+Speaker 2 (16:16)
+But the process data itself coming from like A The process united directly, right That's a whole different day. But that's the the data flow through the pilot plant to Ignition into the day, like that's not looking these libraries for that that's a whole different stream. We're really only talking about, you know, example of product running through some analysis and a lot. 
+
+Speaker 2 (16:34)
+Yeah, there's that is a broad simplified statement. We need to get more into the weeds of what are those specific tests? But I think you're coming back to doesn't mean that the day You know, similar to what we're going to be talking, okay? 
+
+Speaker 1 (16:49)
+Answer clarification, got it. 
+
+Speaker 2 (16:52)
+And iss is the it's the ERP, so it's not an sap based system, but it's the equivalent of an ERP that superior graphite, which was the acquired company uses. That's how they're doing all of their procurement inventory on-site inventory management orders, customer order fulfillment, those kinds of things and it has a quality model. They're doing lab testing today, and my understanding is they're managing that through the quality capabilities of that system. 
+
+Speaker 2 (17:15)
+So again, you know, with the premise that graphite is testing through big tech today, so some basis other consents exists ifas exists today, so is that something that can be leveraged, given that we've got other data that they're trying to the data from detect data from so we start particularly out. Because they're trying to get into lab vantage as well. This seemed like it should all go into the same series. 
+
+Speaker 2 (17:35)
+Again, we can talk about Bobby. He's more plugged in with some of those different data trains as well. 
+
+Speaker 1 (17:42)
+And so what is the I saw your email? There was some urgent need. I don't need to know the details, but I'm just curious what is the timing of that urgent need? 
+
+Speaker 2 (17:53)
+The bike, my data is end of Q1, Bobby was talking about, possibly, I think, offloading some of the Beat tech activities to 
+
+Speaker 2 (18:15)
+They're having a challenge with some ID generations, for example, generated in Hopkinsville, so I think they were just looking to move some of the Some of all of those activities say the staff, the local staff have done, but I think it was, I think that they're assuming that they're using the same system at the beginning today. Which is Migrated. I'll be there. 
+
+Speaker 1 (18:39)
+Well, that's interesting, so you're saying there's a challenge with the ideas basically reconciling back to the data, the ideas between Hopkinsville and B.Tech. 
+
+Speaker 2 (18:47)
+The full background of the potential, okay, yeah 
+
+Speaker 1 (18:54)
+We really need to think about that a little bit too, and then I guess this fast one, the better part is very similar in some ways. Very similar to the Kentucky pilot lab, some of the challenges we were just talking about are the same challenges for like I said, we confirmed that they so what's happening at Bedford Park is they are using Lotus notes to capture their data and structuring it into some sort of Lotus notes form. And that's the way that it's being captured. 
+
+Speaker 1 (19:24)
+Those secrets equipment are connected to their own network. We're able to confirm that they can access lab damage by virtual cme, but the connection between their data source and that bcme is not all clear yet. 
+
+Speaker 2 (19:36)
+So this is how that's not going to work. I'm gonna buy design for if it's on the local network and not If it's on the local external network that you're using a vcme, and even if you're using a cme Be a connection under a connectioner. Yeah, but you can't cut paste from an emails computer into a vcm message. 
+
+Speaker 1 (19:56)
+So it's, it's the same Kind of things I was talking about before I don't know if that is an issue for the Kentucky pilot lab, I guess if I will be yeah. Yeah So it seems like for Bedford Park that could be an issue for the data to lab energy. 
+
+Speaker 2 (20:12)
+Yeah, everything I've been involved in, I'm not going to go back to me. Everything I've been involved with is focused on Kentucky, so the bed for part pieces like butts. An entirely different rec. 
+
+Speaker 1 (20:21)
+Yeah, yeah. 
+
+Speaker 2 (20:22)
+Okay. Yeah, let's talk in the morning. I'll get into some of the business questions and then, you know, like, I think this is the business is just looking to put a stake in the grand Sweden driving forward and drive towards those sets of questions. So it's good time 
