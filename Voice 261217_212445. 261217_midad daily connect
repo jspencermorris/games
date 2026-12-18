@@ -1,0 +1,365 @@
+Speaker 1 (00:19)
+Hey, Erin. 
+
+Speaker 2 (00:21)
+I 
+
+Speaker 1 (00:22)
+Good, how are you? Did you take care of that emergency yesterday? What was going on? 
+
+Speaker 2 (00:34)
+I don't know if news spreads, but before Thanksgiving a live Hiking line was got 
+
+Speaker 1 (00:40)
+I care about that. So 
+
+Speaker 2 (00:43)
+Anyway, that was that it's just going to pile you in the room, the run, and anyway, there's an investigation and stuff, but it's my it's my area. It was done by knowledge anyway. So since it happened, we've been trying to basically remove hydrogen from anywhere where it works needed. 
+
+Speaker 2 (00:57)
+And so in doing that, the compressor turned off, and we're trying to figure out why electrically interesting, but anyway, figured out real good, but it's outside, he got to trace out all these pnids and go back I just was got the compressor around like back on around 130 in my time. So I probably could have made it, but it was a pretty hectic stressful day. 
+
+Speaker 1 (01:13)
+Well, I'm glad you gotta figure it out. Thanks. Take care of it. 
+
+Speaker 1 (01:16)
+That's good. Yeah, so there were a couple things I wanted to chat out. So I guess the first one was the really just curious about like what percentage of time do you think you spend on the minus bdm? 
+
+Speaker 1 (01:32)
+Activities. Kind of the second part of that question, like, how much time do you think? Given that I'm not as knowledgeable about the system as you, I don't know who's who I don't know the apps as well, or the inner workings. 
+
+Speaker 1 (01:43)
+Like, what do you think is, how much time would you estimate. I would need to dedicate, but we'll say first or second quarter next year. 
+
+Speaker 2 (01:52)
+For what I do now or what you're going to do I guess you're saying what I do now. Yeah? I mean, I would say, no, it's probably Let's say Ron, over like 25% of my time, 25% of my time's dvm. 
+
+Speaker 2 (02:05)
+And then in terms of your question about, you know, first line answering stuff. I that's just my I like if I'm available when I can do it, I do it right. I definitely like I told you like in the beginning like I think the svbs should be warm so that you that's really not your responsibility. 
+
+Speaker 2 (02:21)
+Your responsibility is to say, hey, are you not? Getting help when you pin the sme, I wasn't as many areas, and I got to know my name so I get questions. And So yeah, you don't, you don't need to do that. 
+
+Speaker 2 (02:30)
+It's really update, right? I mean I would definitely rely on one year SMEs, and so really, I would say. If you do what I'm doing, I would say, 1 day a week spread out over the week, right? 
+
+Speaker 2 (02:40)
+You have the sprint meetings. You look at tickets, and you'll get asked about Friday once a quarter, you have to help organize the governance council. So yeah, I mean, 6 months ago, it was 80% of my time because minus was a s*** shower. 
+
+Speaker 2 (02:52)
+I mean, you know, when I took over a year and a 1/2 ago, mitas wasn't working, like it was like every module was broken, like, you know, if you look at what we've done over. The past year and a 1/2, we've changed work requests, we change blends. We change, you know, rules, we changed the whole the Ivan section didn't exist, but it was all coming soon, right. 
+
+Speaker 2 (03:07)
+So all of these things were getting done plus all the bugs that were had built up for over the year. But so but now it's pretty quiet. Yeah, you're gradually. 
+
+Speaker 2 (03:17)
+There's your emails, right? I mean, how many I mean, like, well, it's since you've gone and Woody had got like 234 that there are. We would get like, you know, a couple day. 
+
+Speaker 2 (03:26)
+So, you have time to change where this this part I would say, is, you know, 1 day a week, right? 
+
+Speaker 1 (03:31)
+And like going with a box, you know, have you historically? We kept oversight on each one, prioritized each one, like, how does that? How's that arrangement worked with Chapman? 
+
+Speaker 2 (03:43)
+It's like Elliott's album, but John 10, you're going to you're going to put the ticket at chat into list, prioritizes going to for the most part. Listen to you email questions, you say, are you sure about this or what about, you know, in a good partner? But here's your guide to say agad, let's prioritize this in the spring toward next sprint, and then he works with the it team, you're never going to go to the developer and say this. 
+
+Speaker 2 (04:08)
+Your direct sometimes is developing a message using, hey, can you check this or ask you a question. But so is your input to the developers and then you have to use your, you know, sense for what is part of like and it's always You know, is it a bug one? If it is a bug, is it a big bug and you know, is it affecting? 
+
+Speaker 2 (04:24)
+Now, the most common bugs you have to release, is we do a release, we break something. So and when that happens, we frankly, we broke it, I want to fix But, you know, it doesn't have frequently? What happens 
+
+Speaker 1 (04:35)
+So with each of those bugs, you know, I guess I guess there's a pretty robust system in place where the end user goes to their sme, the sme kind of validates the sme says, yes or no, they train that. But if ts and they go in, they put in a ticket. And make sure that your cseed. 
+
+Speaker 1 (04:53)
+And then for each one of those you review it and say and communicate, which happened. Yes, this is high priority. You should go on this release. 
+
+Speaker 1 (05:00)
+No, this is me and priority. It can skip to the next one. Is that kind of the flow? 
+
+Speaker 2 (05:05)
+So now anyone can submit a bump ticket, so they don't have to go through the sme, they don't have the ccme in the beginning. We did that so that we could kind of trash stuff and it worked. But we're, you know, basically enforced that you have to go through an sme. 
+
+Speaker 2 (05:15)
+Now that's no longer the case, we changed that about 6 months ago, where just anyone could go to go to -1 ticket. Ideally, when the tickets come in, if you know how to look at it, you do, if you don't move forward to the sme a get your input, because the first thing is always make it sure at the bug. You know, the SMEs are not on. 
+
+Speaker 2 (05:30)
+All of these are emails, but you are So maybe they give you a heads of hands and they'd be submitting it so some people are good looking at it to hey other people are not give it the bug after a release. Usually you'll hear about it on the chats like I can't register my samples that would happen go to the release notes and you'll see you know, and ask me, we've added 2 emails to work request, and if you get a you know, if you get an email, I can't send that work request, probably the developer missed something up so, you should have an idea. 
+
+Speaker 2 (05:51)
+What release is and even if you don't need to just go locate it and say are these related, and then that's what I would. That's Japanese is bug related to this release. And typically nowadays it is Unless it's like a really niche thing where you know, if someone does something once a year and you just don't 
+
+Speaker 1 (06:05)
+How often do releases have it, and is it like a regular cadence? 
+
+Speaker 2 (06:09)
+It's supposed to be every two weeks but you know, the dollar is just the nice. If you open the release notes, you'll see the dates each title of the date so but we were pretty good about doing approximately two weeks, okay? 
+
+Speaker 1 (06:22)
+Yeah, so like the thing with babic latvi, I was just really interested in that one, because it looked like you went in and created master data. Did I understand that correctly? 
+
+Speaker 2 (06:33)
+No, I literally just served the substance because he didn't put in, I can show you She has the comedy. 
+
+Speaker 1 (06:39)
+So we find you get 
+
+Speaker 2 (06:43)
+I got a 70826. So I mean, he did great Minerva or Midas. So I saw that I just went to inventory men in substance, and I just searched it. 
+
+Speaker 2 (06:56)
+So I didn't add anything, so I basically just asked, is this correct? So then I do believe it's one of my nerve, and then I just didn't sing. 
+
+Speaker 1 (07:03)
+But okay, because I thought I noticed that it was different too, and I thought you changed it, and then were asking him to validate that whatever you created was correct. I 
+
+Speaker 2 (07:11)
+I didn't change anything, so I was a big you know, and I probably wouldn't change it. I mean, if you know, I would say, can you confirm this is correct? Right? 
+
+Speaker 2 (07:18)
+I mean, there's different people have roles to do this, so I think I do have the role to change stuff, but some of this is protected. I do have the sh roll. So that's 0I mean, it says that in the instruction matter whether 0 could do I think it's for a specific types. 
+
+Speaker 2 (07:32)
+I think it's cast numbers and stock numbers. Yeah, so you only use it with Israel. Can add new cast stock or Yeah, so like, I don't think it was like, you made it just if a funeral of the sheroll. 
+
+Speaker 1 (07:47)
+Gotcha, okay. 
+
+Speaker 2 (07:49)
+Oh, gosh, I have this number. Should take ad/edit. Yeah, so that's again. 
+
+Speaker 2 (07:56)
+It's totally up to you. How to do you know if you're a baby Emerald? 
+
+Speaker 1 (08:04)
+So I also wanted to talk about the changeover communication and I guess that is a part of the bv role, right to communicate that kind of information, right? Or is it because I see a lot of like At least notes, for example, and there's like the monthly like update, normally it's like, I think it's like December 1st, so probably the beginning of the month, yeah, and that came from chatton and that's like really slick looking, but I'm just kind of wondering like What are your thoughts about that communication? 
+
+Speaker 1 (08:35)
+How you think? How do you think we should do that? Sorry. 
+
+Speaker 2 (08:37)
+But for me, a new thing, over, yeah, yeah, yeah, yeah, I mean, I would prefer someone else, I mean, it'll be weird. If I announce my own channel, then I got, after I went out to write a big blur about how, you know, wonderfully. I am, but no I mean, I think it probably should come. 
+
+Speaker 2 (08:47)
+From I mean, it could coffee Ryan, but Brian staying in 2, it could come from Austin. It could come from at I mean, I would just feel awkward running it myself like, you know, you know, these aren't like, like, my role in career connect is supervisor so it's not like it's going to be one of those like official announcements that come out, you know what I'm saying, yeah, you Mac, or whatever they're called Tupac announcements, so I think it would make more sense is like we're going to have a government, so we should be having a governance council meeting in January. 
+
+Speaker 2 (09:13)
+So we can I just ask Matt about it, he'll set it up. But like, I think that's one place where it should be announced, and then I would just say probably in the minus alerts channel, you know, just a quick thing from, I think what makes sense for me, that Brian matterbawson says. Brian's moving. 
+
+Speaker 2 (09:27)
+That could be an Oscar too. But quite frankly, I would say, < 1% of the people know that Brian's involved. Like Brian's the application owner that's like he's never answering questions about mitas. 
+
+Speaker 2 (09:37)
+He's not fielding tickets like the users don't know that the users know me the users know Japan, the users know error so 
+
+Speaker 1 (09:45)
+But also, it should whatever the announcement is, should. Also I guess talk about the change owner for Brian and Claudia too, right? Just doing a wonderful swoop. 
+
+Speaker 2 (09:53)
+Yeah, I mean I think your audience right? So I think the governance council should know that Claudia is taking off her for Brian. Because Brian is active in the governance council. 
+
+Speaker 2 (10:00)
+I think in the minus alerts chats I mean, it's perfectly fine to announce Brian too I just think people would be like, I would be like, oh I didn't even know what Brian I didn't know. Brian was about 
+
+Speaker 1 (10:09)
+Okay, at which one do you think would be which chat? Probably the -3 alerts and information, right? 
+
+Speaker 2 (10:14)
+Yeah, I mean, that's a chart that goes to, you know, the minus users at least the list that we have right. I had to hear the minus it business team, but everyone I everyone knows it, right, so that's a 9 person between us, you don't have to announce anything there, the digital tools. Health is where, like, that's just that's not my necessarily just anyone that wants to ask for help. 
+
+Speaker 2 (10:30)
+So 
+
+Speaker 1 (10:31)
+I don't, yeah, those are kind of like lens tools, especially, it looks like, right? 
+
+Speaker 2 (10:34)
+Digital tools is really people are asking questions typically about Midas, about Minerva about Midas, fast fetch, and about promise those are that I would say, the most common that I've seen like, if you throw you'll see questions like, hey, how do I get excelled? You know, they could be anything okay, but if not, it's not our chat. So, it's, but people ask questions about Midas, it's like we can also do this is to do it like, if I get a question, I could just say, hey, fyi, I moved on or something. 
+
+Speaker 2 (10:55)
+If you want to, if you want to raise an official or something that's fine, I always think the main chat is the alert chat -3 alerts information and you know, we'll let the SMEs know that you're taking over what's kind of doing the the demo meeting. And then I think the governance council, there's been an announcement for both Brian and me. 
+
+Speaker 1 (11:14)
+Okay, a new set of the governance council meeting, he said, at Austin for Go ahead. Yeah, okay, so sounds like your recommendation, which makes a lot of sense to me, is announcing 2 places in the governance council meeting in January next one, Madison set that up, he doesn't set it up yet, and that should be for both Brian and you. So briany, and then also in the -3 alerts, and information zoom chat, where someone can probably just mention it. 
+
+Speaker 1 (11:46)
+And I mean, who do you think makes us to? You say Probably not. What Austin? 
+
+Speaker 1 (11:55)
+Do you think? 
+
+Speaker 2 (11:56)
+Yeah, I think also, I'm at for the manager, so I just made you an advent of the alerts and information channel so that it's a one way channel so that users can ask stuff, it's just so now you can you can write stuff if you want to do it in there. 
+
+Speaker 1 (12:08)
+Oh, I see. I 
+
+Speaker 2 (12:09)
+All right, we didn't want to make America. It's like a complaint doing where he wants to complain, it was just high level alerts, you know, minus, sit down, minus it back up, we roll out this, you know, we think the users were like this, let's let them know. 
+
+Speaker 1 (12:21)
+Okay, for that governance council meeting you said it's quarterly, right? Yeah, what do you typically contribute to that? So that I guess Matt runs it. 
+
+Speaker 1 (12:31)
+But do you what do you do you produce any presentation slides or want to do anything standard? 
+
+Speaker 2 (12:35)
+Yeah, me and me and giant basically the whole thing. Right? So Matt matt runs it, he'll do the introduction. 
+
+Speaker 2 (12:39)
+Then I'll do I can go through the slide. I'll do, but I basically always do like the first couple it's like the work updates, the highlights, chat mildew, what we're doing now on this plan, and I'll go back to me to just call bvm updates. And you update on whatever you feel is useful, so you know, today you update on progress with tickets completion rates, you know, highlights, that was where we had the M3P thing to say, hey, we built this, and then you guys are using it so stuck to you, I mean, you can use it to talk about a roar or your new rule and let them know about the limit. 
+
+Speaker 2 (13:03)
+You know, it's really what you want. It's usually There's not much feedback Matt does a Roundtable where he'll literally call everyone, hey, I can just say go through everyone list, help people say stuff, but like I said in the beginning probably remember. But I'll say again, now you're more familiar, like it's ready for the governance council. 
+
+Speaker 2 (13:17)
+To tell you what's good and that get their feedback because they're your customers. And over the past years, it's been relatively quiet, so I do go over that and you make your own decision right yeah. But do you want me to think that in that it business chatted to say Matt, especially in Claudia, will join the next governance council meeting Joe, the et 
+
+Speaker 1 (13:35)
+Yeah, yeah, that would be good. I haven't met with Matt yet. You think I should. 
+
+Speaker 1 (13:40)
+I think it's worth doing before then? 
+
+Speaker 2 (13:43)
+Yes, I mean I interact with Matt again, it's ramped out a lot. I mean, things are quiet, so match seems like a good cool guy, Austin seems like a cool guy. You know, I mean, I go to Austin when I need some from it. 
+
+Speaker 2 (13:54)
+That's not getting done like Like, for example, there was an issue with roles right roles are in minus. But roles are controlled by iga. So I said hey man you know, none of these users are getting the rules you got me to contact. 
+
+Speaker 2 (14:06)
+So he needs someone who could talk to or you know, you'll also see in the Midas, alerts the Midas, the it getting chat. My daughter, when guy was messaging and messaging another responding, I think Watson on the side I said, hey, can you please like, tell their manager like, can you? Can you refine this like Gary's been saying for 3 days. 
+
+Speaker 2 (14:22)
+He doesn't know how to talk to him is broken. 
+
+Speaker 1 (14:24)
+Yeah, yeah, yeah, yes, that happened. 
+
+Speaker 2 (14:25)
+I can't cause it, it'll be this cause the Ele 3 has been challenging. It might as well be realized on 3 like minus is on 2 networks. And again you're the face of it right, so when somebody goes in there, L3 computer or a lab line is called and they can't get to mitus, they immediately think Midas is broken. 
+
+Speaker 2 (14:39)
+You're going to get the ticket you're going to get the complaints you would then have to bring in Gary, Eric Johnson, hey, what's the problem? It's typically not mics anymore, because we don't change anything. So it's typically out of 3, but you got to like, push L3 to help. 
+
+Speaker 1 (14:52)
+So who's Gary? 
+
+Speaker 2 (14:54)
+Gary gary lynes was the guy telling you about that, made -2, you know, he's a developer now, but he's, he's very talented, he knows, like, well, he's a developer with 30 plus years of experience in my career, I don't remember that. Uh, obviously. 
+
+Speaker 2 (15:21)
+I just kicked off in that chat to just, you know, maybe they can decide how to do the announcement kickoff, our place, let the managers decide, okay. 
+
+Speaker 1 (15:29)
+I started doing a it's just It's interesting this one. Everything's gone after 30 days. What's up? 
+
+Speaker 1 (15:40)
+The one you just posted too. 
+
+Speaker 2 (15:43)
+Okay, might I have it from? I don't mind I for a year. I mean, I guided you on November 20th, so maybe that's why. 
+
+Speaker 1 (15:49)
+Yeah, it is probably permissionless thing I don't know. The other ones I have history going back, I can see stuff further back in time. 
+
+Speaker 2 (15:57)
+And there's not much in there, it's more like sometimes, like if I was going to make an announcement, I would say, hey, guys, can you check this? It's so 
+
+Speaker 1 (16:09)
+Okay, cool, yeah, I uh I like that. That's that's a lot more straightforward with a lot less like Blasting everybody. It's a quick note in the main communication forum, so it makes sense. 
+
+Speaker 1 (16:21)
+That's good. I was thinking we might need like a newsletter thing. This is way better. 
+
+Speaker 1 (16:26)
+And I kept 
+
+Speaker 2 (16:27)
+Hey, jam will run the newsletter and he will typically before the first sent it out and say hey, any thoughts right again do people read it? I don't know it was, you know, our job was to be transparent and have good communication so that people could say they didn't know right. So everybody in a high level of update. 
+
+Speaker 2 (16:41)
+We have the governance council. We have one of the updates. I mean, I think kind of came out of like, oh well, we only have these meetings once a quarter okay, well, we'll tell you once a month and we saw the same results where they don't say much like, we never got to reply to say hey, I have a question, or can we do this? 
+
+Speaker 2 (16:52)
+But it does, you know, John does it, and it doesn't hurt to send it out. 
+
+Speaker 1 (16:56)
+I mean, it looks really nice and it does have all the essential information to there, so 
+
+Speaker 2 (17:01)
+Let's go buy an update, also, the manual so we can just take out my name and add your name and 
+
+Speaker 1 (17:05)
+Yeah, so I'm going to need to know how to how to do that. How to update the Wiki? 
+
+Speaker 2 (17:11)
+Did you have? So I'll just show you, I mean, basically you'll, you have to go 
+
+Speaker 1 (17:17)
+I can. I got a few minutes? 
+
+Speaker 2 (17:20)
+So you're logging at the top, and anyone with ExxonMobil can log in, okay. I do everything by the code. I think you have some computer like. 
+
+Speaker 2 (17:30)
+Have you ever written code yeah? Yeah, so you can probably pick this up, but basically like if I were to read, like it's mostly done now, right? So like, if you want to edit a session, so like, just for example, if we go to the bdm part. 
+
+Speaker 2 (17:41)
+Right, you would cook here, you can do edit, and it'll edit like as a gooey I don't like to do it because it's, I think more funky, I would edit source. And then you can kind of pick it up, also Google AI itself to, like, you know, 3 of these apostrophes as bowls on both sides, this is a context for male too, so basically I set up one male too, and I've been copying the case ever since trade. So it's mail. 
+
+Speaker 2 (18:00)
+2 there in saddler subject might as help, so, you know, if you ever need to make a new one, you just change the email address, change the subjects. The style is blue 5 apostrophes is golden metallics. But again, if I copy this right It's kind of nice, so 
+
+Speaker 1 (18:17)
+Yeah, it's Jay Spencer noise, so it's actually first initial Oh, but it's not an email address. It's just Peter Morris. 
+
+Speaker 2 (18:25)
+Suspending word? And I could do might as hell, and I could do whatever No bvm, so then you would just go down to your perceive. Now you'll see that I both look at it and change the scout teams after this text. 
+
+Speaker 2 (18:48)
+So it's on the face now. So whatever you want to see, if you click, it gets to email, you spend more somebody else has the subjects. So but again, I get a discussion, I mean, there's some other nice things like So if you look every I made everything on this page. 
+
+Speaker 2 (19:04)
+Anything like this blue with Alex gold okay. So like if I click your location, it's going to go to location, add the model, it's gonna go down here. So what you would just do is just look at the code to see how it works right? 
+
+Speaker 2 (19:15)
+So it's a double bracket this pound, and then this site has to match the heading. If it's too hard, you could understand this is work and internal leg. So internal to the Wikipedia page, there's also external links to other web pages, so that's just a different like code, but again you could just look where it exists, copy and piece and have figured out, I'm sure you could make sense. 
+
+Speaker 1 (19:34)
+Yeah, I'll need to like look at some specific examples, but I think so. 
+
+Speaker 2 (19:38)
+Again, I had A I had a page on this like I'm gonna go find out, but it was Yeah, I had like some helpful things but like Bixby back in the day you have internal links you have external links, you have email addresses. I mean, so I hear it's like double brackets for the internal links if I were to look for an external link like minus minus is an external link so you'll see minus, there's not going to be a double bracket, it's a single bracket, the email address and then the name. So this is your link. 
+
+Speaker 1 (20:05)
+So let's see 
+
+Speaker 2 (20:06)
+So and then here you can see this is double Bragg is going to be in darling. You won't have to do much of this unless you write new stuff and want to provide links, but So we should probably move the hell. Email me Yeah, anyway. 
+
+Speaker 1 (20:19)
+All right, we'll fix a lot Aaron you around tomorrow ye. 
+
+Speaker 2 (20:24)
+Has it been? I mean, where, you know, are you doing a right? It's helpful. 
+
+Speaker 1 (20:27)
+It is very helpful. 
+
+Speaker 2 (20:29)
+And you know, I'll get around it here, so I know once anal revenue just if you want, you could always like, I'm going to probably try to give you your space to do your thing. But you can always reach out to me, and I'll follow your lead in terms of like what you want for me? You want me to be around if you want me to be involved, I will. 
+
+Speaker 2 (20:42)
+If you want, take over and just tell me what you want. 
+
+Speaker 1 (20:45)
+I really appreciate that. 
+
+Speaker 2 (20:47)
+But tomorrow 
+
+Speaker 1 (20:48)
+See you later like that. 
