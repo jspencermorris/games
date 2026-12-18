@@ -1,0 +1,254 @@
+Speaker 1 (03:05)
+Hey, Alex, how's it going? 
+
+Speaker 2 (03:07)
+You're not good. Just seeing a plan. Oh, really? 
+
+Speaker 2 (03:12)
+We're going to see the weird Oh, you know what the baby has a different camera selected? How's that there you go I see you 
+
+Speaker 1 (03:28)
+Yes, I do have to play a background now. 
+
+Speaker 2 (03:30)
+Here you go. It's nice. All right, well, how's it going? 
+
+Speaker 2 (03:33)
+And you're the time is yours. I'm happy to chat out anything you want to chat about. 
+
+Speaker 1 (03:37)
+It's fixed for that. Yeah, just to wanted to, because we didn't really talk about it too much, but wanted to give you a brief update on how the situation is going. So it's good, it's interesting, I'm still learning about what it is exactly, but it's definitely crystallizing. 
+
+Speaker 1 (03:52)
+So basically, now I'm kind of I think the business kind of strategy for limbs which is different than the technical strategy, the implementation strategy and so that's a bit of AI would say. The remit is how aquania refers to it that I just need to be respectful of so it's interesting because I have ideas too, and I really want to share those ideas based on observations I've seen, but there's a very clear, I think I try to mention this, but the it organization is very, very protective of those boundaries. 
+
+Speaker 1 (04:25)
+And so yeah, that's kind of what I'm scoping out now, figuring out now, but it's interesting. I am also already seeing some of the kind of trade-offs that you were talking about. Where is it like? 
+
+Speaker 1 (04:38)
+Is the business Fitting the application or is the software fitting the business so it's interesting. There's quite a bit of that going on as well, and just the whole situation is very fluid and complex and yeah 
+
+Speaker 2 (04:53)
+Well, these tended to cool man, that's awesome. 
+
+Speaker 1 (04:55)
+Yeah, it's it's fun. 
+
+Speaker 2 (04:57)
+Let me ask you a question, Lucy, is there a ethical implementation counterpart, the other counterpart in the idea side? 
+
+Speaker 1 (05:03)
+Yes, and I'm blanking out his name, but it's Austin holol, and there's several of them, actually, but I think Austin is probably direct counterpart. It's weird, because it's research it right, so pregnant, it's really kind of correct moment, but they kind of broke it out. Into Data architecture and Workflows, and there's like different applications, and there's four different groups, so yeah. 
+
+Speaker 1 (05:36)
+I guess it's credit. It's credit brilliant. Yeah, so it's new. 
+
+Speaker 2 (05:40)
+Hey, you know, if I'm just thinking about this and I mean, let me know if this isn't what you want to talk about, but like years out of triage, the situation a little bit is on the it side is, is there a specific counter project just for your stuff, or is it just a single swimlane, in a bigger project. 
+
+Speaker 1 (05:59)
+My stuff feeds all of the other ongoing projects, so there can 
+
+Speaker 2 (06:05)
+Triple projects that are it projects that are the plan is to implement, or they're already implementing stuff that's in your portfolio. 
+
+Speaker 1 (06:11)
+Yes, guy, I understand and part of it is getting a handle on how that's how that's evolving Uber time, because it's very complex. And they're doing a lot of things that we don't like our organization isn't necessarily aligned with that, don't really make sense, right? So yeah it's the whole governance approach of the whole thing that's where I come in is like, figuring out the strategy and really like holding kind of holding them and the rest of the business to whatever that plan. 
+
+Speaker 2 (06:36)
+So I think there's a couple of things that you can do, by the way, we're just as an uncommon situation of kind of where we were in lcs 3 years ago, right? So I think, you know, I think in general likes to stay off by themselves because they can control like their controls. And the issue that where that kind of comes like, as far as getting value out of that is, if they don't do a good enough job staying in touch with what are they building? 
+
+Speaker 2 (07:03)
+And why let's assume that they're building, they're just been purchasing something. And Modifying it right above, but it's both as my guess is free. And there's a bit of that, you know, and so you can't have them like they had to make like decision that we're going to use palantir they had to make decision of these kinds of things. 
+
+Speaker 2 (07:19)
+But what you do get to do is you do get to control that by setting the requirements of what something has to do. Now, you have an advantage is that you also know, and let me just tell you this, you're not going to be frustrated, it's possible that you might be better at implementing some of these things than they are and you will see those things, and they will stick out to you like this is a dumb way to do it. You know, and there is a couple of reasons, I think why they do it. 
+
+Speaker 2 (07:43)
+I think our IP has are remarkably low amount of empowerment, right, so those guys simply don't feel even the architects don't feel empowered to make a selection after select from a set of like predetermined options, right? And so the reason why they do that is they fundamentally believe that less choice is cheaper to support. Which I've seen right 10 years ago I think that's true and the modern AI world. 
+
+Speaker 2 (08:09)
+I don't know 
+
+Speaker 1 (08:11)
+I agree with you on that and I keep trying to have that conversation and it's very quickly slide down so I feel like they have already made up their minds about a lot of things. And it's kind of frustrating to be honest, but I channeling my inner Alex, I would say and I am pushing myself and pushing them, I would say in that space. It is 
+
+Speaker 2 (08:30)
+But yeah, just be look, I've been in this in this this space where, you know, again, be careful not to put like, have a really good feel for the amount of push, I think what you've seen you've seen me in a situation where I've already had a really good relationship with you know, like Brian and I have worked for a long time by the time you joined the team so we could kind of have a certain back-and-forth. Because the relationship's there, right? And I think you can do that, you can just kind of have to like, like, I mean feel the people right? 
+
+Speaker 2 (08:56)
+See, if it's AI think they have to see. Look, they try to, they want to succeed to, they want this project to succeed. You can Organize the scope of work in such a way to make their jobs easier or make their jobs harder, you actually kind of have a lot of leeway to do that. 
+
+Speaker 2 (09:13)
+One thing that Here's opinions, you can't tell them what technologies to use, and you can't tell them how to support it. But you can set business requirements. And you can't say that, well, you know, I don't, I want all of this to be in one data store, because we will want to query this data with, you know, with agents eventually, so we can fully understand you know, all our lab data, et, cetera, blah, blah, blah. 
+
+Speaker 2 (09:38)
+So it's a non-starter to have it in this in this for right? I want it like this, this piece doesn't give me in some ways, it's a little bit of like playing the game of controlling the features that, you know, we're going to drive towards certain technology results. And if you can find the business driver for it right if you can say, hey, look, look how much more value we get, if we can do ab and C. 
+
+Speaker 2 (10:01)
+You control the value you control the requirements they do not. So you can't ask for more, by the way, this is how we ended up Babylon, instead of Harvey I Harb, I couldn't do some something you could do, the maps you know when we tried it out, okay, we're in the tableau, then how do we end up with this stuff and Valentine? Because we had like the vision got, uh, uh Ambitious enough, where it pushed for a certain way, and the reason why you can push it in that direction is because you're going to have a little line of sight on some technical implementation, so you're going to be like, you can ask for things, you know, are dual, they're just necessarily doable. 
+
+Speaker 2 (10:36)
+In the way that they're proposing, and so you're gonna have to read, do some stuff. 
+
+Speaker 1 (10:41)
+Yeah, I uh. I am interested in how you were able to engineer that how that solution ended up coming out specifically getting powered here, they seemed really resistant to anything powered here or really just the concept of knowledge, graphs and ontologies that I think there is a huge business case to be made, I need more examples. But But I did also want to talk to you about kind of some idp stuff too. 
+
+Speaker 1 (11:07)
+Yes, and so basically, Claudia has asked to kind of find like A2B state right like a what is the where are you? Where are you trying to go eventually, right? And so I'm trying to decide between it's kind of funny, I used your tool by the way, they took it down, but I was able to, before they took it down, I was able to actually like pull a lot of the data and dump it into a Jason. 
+
+Speaker 1 (11:30)
+So 
+
+Speaker 2 (11:33)
+If you need it too, so you know 
+
+Speaker 1 (11:34)
+Yeah, yeah, that was because I wanted to kind of do my big, but anyway, thank you so much for that, that was so helpful, but it seems like it seems like there are a couple of things that a couple of possibilities that seem like I would say, most aligned computational material, scientists, characterization. There's a few more. But one of them is Artificial Intelligence scientists. 
+
+Speaker 1 (11:57)
+Yeah, so I kind of I mean I kind of want like a reality chip from you, because you, I mean you supervised me doing this, and I kind of I just want to see like, what is your kind of candid perspective like do you think that I have the chops for that. Do you think that it makes sense for me? I mean, what is your I mean? 
+
+Speaker 1 (12:15)
+I can't answer those questions. 
+
+Speaker 2 (12:16)
+You know, you know what, it's not the question is whether you have the chops, right? I think because it's about having a party rule, right? And you say, hey, look, I want to develop professionally, and I want to develop professionally in the AI scientist role. 
+
+Speaker 2 (12:29)
+Do you have the capabilities to do that? Absolutely right, are you a finished product, right? And so the question really ISIS what are the stepping stones that allow you to work towards that? 
+
+Speaker 2 (12:40)
+And I think that's a little bit what ID is about. That's probably what Claudia is looking for right here. And so what you could do is you could say, hey, look, I want to finish my career. 
+
+Speaker 2 (12:48)
+As an expert AI scientist right? You can go look up that role. You can see what experiences it requires, you can see what skills it means developed, and you can do like a little triage. 
+
+Speaker 2 (13:03)
+To see you have had some of the experiences that are on that list you have had in this job in ccs one, but I bet there's a bunch of other ones that you have had right, and so I think what that does is it gives. Gives you a bit of a map of what you could be looking for as far as you know, what's the next role. Oh, maybe I want to make sure I get this experience and this experience, I think that a big part of what AI scientists are supposed to do is acknowledge the implementation and delivery right a big aspect is about, like it's not just the technical piece, but it's also being able to deliver that with a business impact, and so both the ccs 100 rule and the role that you're starting, have big aspects of that you're going to have to get one. 
+
+Speaker 2 (13:43)
+That's a bit more technical, AI scientist, you know, and ours is kind of a hit-or-miss right? It is, I think it's a great. It's probably a great software training ground. 
+
+Speaker 2 (13:52)
+It's not a great training ground with a whole lot of data, ironically, just as you're leaving, and we're starting to pull in some of this data, you know, there is actually some, probably, you know, I would say, classification and regression problems that are probably in the horizon for us, right? But I think what you could do is As you start mapping it, if that's just the world you want to go in. I think you have the you absolutely have the capabilities to do it and I would say, you already have some, but not all the experiences along the way. 
+
+Speaker 1 (14:19)
+Yeah, first of all, I agree, I saw that emerging the last let's say like, 4 to 6 months as far as the data. But, yeah, no I agree with you, I did kind of plan out a couple of possible. So I've exploring really it's down to 2 right computational materials, Artificial Intelligence, so I'm exploring like, what would that path look like, and what would the experiences What are the missing experiences? 
+
+Speaker 1 (14:45)
+How can I potentially get them along the way? Excuse me. But do you think that I guess I guess part of the question is, do you think that having moved to moving to this role is it like? 
+
+Speaker 1 (14:59)
+Is it setting? Did it set me back like am I swimming upstream from here? Like 
+
+Speaker 2 (15:02)
+I don't think so, no, no I don't think so I think every experience is additive, right? And so I'll tell you that. Ability to navigate the situation that you're just discussing that you have to navigate is a really useful experience. 
+
+Speaker 2 (15:19)
+It's a non-technical one, but it's a very useful one, and I think this is the part that I would say when people, this is where you kind of have to understand whether idp is and what idp isn't right to be effective in a role. Yeah, those roles define experiences and things, and they try to make it like a structured thing, but every role is a bit different, right? I mean, every role actually changes over time, like what you've probably seen with your role over time. 
+
+Speaker 2 (15:39)
+I bet like if you stuck around for another year but it looked different, right? Especially like youngstand goes on his way out, right, so it would have looked a little different in that space too, right. Sometimes it looks different based on who's kind of around you as well. 
+
+Speaker 2 (15:51)
+So I wouldn't necessarily look into the idp, as this like, wanting to check this box and to check this box and to check this box, I think it's important to be effective in every world that you're in. If you are affected in the role that you're in right now, you're going to generate some skills and experiences that are going to be useful to you, as an AI scientist. You can use you can look and say, okay, I really need to go in the kid, build something that wants right, and I think And especially if you look at kind of where mods is right now is a lot of those entry-level, AI roles are in India. 
+
+Speaker 2 (16:24)
+Right so then there would be like, well, why would we take Spencer over here in Houston, when I had an army in India? Well, it's the other stuff, it's the fact that you have some domain knowledge in certain space that those guys don't have, it's the fact that maybe you can navigate things working with the it organization, it's going to be some of the softer stuff that's going to unlock some roles, you know, so it's not just about the The technical stuff that's why I'm going to say, can I set myself back, and I wouldn't think that way right like I'd say, is that having a well-rounded person that can drive things technically, but then also has, you know, the soft skills and communication skills and works well through people. 
+
+Speaker 2 (16:59)
+Etc man, that's a like, that's gold. Does that make sense? Just I don't want you to kind of like, hey, it's black or white. 
+
+Speaker 2 (17:06)
+It's not like it's kind of all comes together. 
+
+Speaker 1 (17:08)
+Yeah, okay, yeah, that's that's reassuring, and I agree with you about the the experiences and different types of skills. I think this role is definitely going to stretch some of those soft skills in a really good way, and I'm feeling good about it, I think, the visibility and the leadership aspect are just inherently going to drive me in that direction, and I think it already has, I'm pretty, I'm feeling pretty good about some of that development that I can already see going on. So that makes me happy. 
+
+Speaker 1 (17:38)
+And I think you're right, I think those skills are just in general, very useful, regardless of what will, but you have to be useful for Artificial Intelligence or computational materials. And I could see like they're going to get to You know, not good, but I think I think there are going to be these experiences that accumulate along the way for either of those 
+
+Speaker 2 (17:57)
+Most cancer didn't also, as far as I understand you didn't have an alternate target road in the system. So yeah, regulation, yeah, you can you can, you can still have to pay the primary, right? But there is an option in there where you can put an alternate, you know, and then what you can do. 
+
+Speaker 2 (18:10)
+Is you can, you know, you're not that late in your career, you got you got some time man, so what you can then do is you can look at those 2 paths and say, how many are comedy experiences and things share, because I think there's a bunch of commonality. And so there's going to be probably next moves that are, there are no regrets, one way or another, right? So that's one way to do it. 
+
+Speaker 2 (18:28)
+The second thing I would say is for because one of these things is that the sda role, I assume the computational that's not at the sda role. So research, yeah, so what I would do is look, you stay in touch with me, you stay in touch. With Trent, stay in touch with young son, right? 
+
+Speaker 2 (18:41)
+Folks end up with different projects. The 3 of us who almost always be around dsda, something right? And the way that it works is hey Patrol coming up, I am trying, my idp is trying to do all these kind of things. 
+
+Speaker 2 (18:52)
+Is there a bsda role that could be a fit on? I know the supervisors and the councils are supposed to do that. But I'll tell you that we have consistently been short on certain skill sets in the vsda space, right? 
+
+Speaker 2 (19:03)
+And I don't know if that's going to continue in that way, but, you know, like, sometimes there's short, sometimes they're long on different skill sets, and then you could. Kind of say, hey, look, I really want to get back into an AI scientist role into a project that can allow me to have an experience with a and C. Can I reach out to the guys? 
+
+Speaker 2 (19:16)
+I know that can point me into something and then see something fits and we, you know, we work with you. So we know who you are and everything else, so actually, I would say the receiving project, like step 2 versus having a random car be built from the council, you know. 
+
+Speaker 1 (19:29)
+Okay. I'll definitely do that. The other thing that you kind of mentioned and I don't really have humans, but you encourage me to think about the Cocoa Target, right? 
+
+Speaker 1 (19:39)
+Yeah, it's an expert. All of that good stuff that you were just talking about a hypothetical AI scientist, I think you said expert, yes, so regardless of expert advanced, I guess, just more generally, like, what do you think? What if the ccs 100 accomplishments? 
+
+Speaker 1 (19:57)
+Do you think would have the heaviest weight on this idp forum for kind of moving in that trajectory in that direction? 
+
+Speaker 2 (20:07)
+I think that you've been one. You've been in the DSA room right you've been in that room. I think, that was it building ML regression models. 
+
+Speaker 2 (20:18)
+No, right, but I think great majority of those roles are not just all about that, right? So I think from a point of view, I think you've seen going off of the experience and stuff in my head, right? I think there's advanced analytics as an experience boy, you got that covered the technology delivery, and like implementation and delivery, you got that covered there is a bunch of oh I think some of the economic analysis and opportunity evaluation. 
+
+Speaker 2 (20:41)
+Those things are really valuable, right this company makes decisions on whether how to invest in various things, both in small and big scales. And you've literally done the business analyst job essentially. For a lot of those things, I think that also helps, because here's the thing is, people are looking for an overlap between pure. 
+
+Speaker 2 (20:58)
+Why this is to be a scientist, but what can that data scientist do for me? Right? Especially if it's more in the business Vs like kind of a research, he kind of kind of thing, right? 
+
+Speaker 2 (21:06)
+So I don't definitely answer your book. The kind of I think it covers a lot of those things, I think you can also take a look at the data. Science skills, take a look at all the skills in the data science, I think, at a minimum you've gotten exposed to some L ones in there. 
+
+Speaker 2 (21:18)
+Yeah. 
+
+Speaker 1 (21:21)
+Yeah, there are several here. 
+
+Speaker 2 (21:24)
+Hey listen and if one who wants the supervisor is supposed to validate those. But if there is something I have seen I am happy to, you know you list them and say hey, Alex during my time here, do you think I've i've gotten enough to get, you know, Ellen and this L2 and this etc and you and I can. Then I consider a note like, say, look, I've witnessed it uncomfortable with it, I don't know whether she would, in the end, it is her validation, but like, I would expect that she will probably take my word for it. 
+
+Speaker 1 (21:48)
+I'll check with her. I'll 
+
+Speaker 2 (21:49)
+Just see if there's any honest and take a look at there's some specific skills. Honestly, because we might not, you might not even need to even involve. We might just say, hey, look, I've done this this in my prior role. 
+
+Speaker 2 (21:57)
+I think these are these skills and you know, if there's issues you can say, hey, would you mind if me ask Alex to help? You know, I'll be happy about that. 
+
+Speaker 1 (22:06)
+I appreciate that well, okay, thanks so much, Alex. Yeah, I'll definitely be reaching out maybe like orderly or 
+
+Speaker 2 (22:15)
+I'm happy, you know when it comes to that whole ID thing. I have unfortunately had much experience in that space. 
+
+Speaker 1 (22:20)
+It's a very, very detailed oriented structured system, but it's good. Yeah. We'll fix Alex. 
+
+Speaker 1 (22:27)
+I like this way by the way. 
+
+Speaker 2 (22:29)
+Oh, I think you think you yes, I'm not in the office tomorrow and then I'm going, so I was like, I got, I gotta wear it right, so And to your code you got ART 2, you got the rebel, is there anything else that's kind of it? Yeah, it's a thing, is the R2B2 yeah. 
+
+Speaker 1 (22:47)
+Yeah, I started excited. Alright Al. 
+
+Speaker 2 (22:50)
+All right, good luck. 
