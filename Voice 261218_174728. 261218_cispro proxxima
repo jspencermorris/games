@@ -1,0 +1,677 @@
+Speaker 1 (00:08)
+What I just need to finish something. 
+
+Speaker 2 (00:10)
+Hey, you're going 
+
+Speaker 1 (00:11)
+2 minutes, thank you. 
+
+Speaker 3 (00:14)
+Hey guys. 
+
+Speaker 4 (00:17)
+Race Spencer. 
+
+Speaker 1 (00:18)
+Hey, Spencer. 
+
+Speaker 1 (03:11)
+Hi. So we do have everybody we needed. 
+
+Speaker 3 (03:22)
+Yeah, help some think so. 
+
+Speaker 1 (03:26)
+Okay, so just in case I mean, I know, Evan already and I think who gave me your name quintine, I think it's yassenia. Yes, andia told me that you're I don't know actually your role, but Looking at maybe product owner or 
+
+Speaker 3 (03:53)
+What is your role? 
+
+Speaker 2 (03:53)
+It's artext for Global app and operations and productivity team new team under research. It. That's my inherited teacher. 
+
+Speaker 4 (04:05)
+Yeah, I'll be honest support for these. We have a bunch of apps that a lot of these applications hold on a second. My wife's having a meeting in samurai, and they need to do so you can hear me about here so anyway, yeah, a lot of the applications that were kind of stewarded in under low digital and specifically with Greg Housman, we've kind of rolled under in it, so I'll be the product owner coming in on a lot of those applications, but we'll be my architect, still the process of standing up a team to support these applications. 
+
+Speaker 4 (04:43)
+This will also include rolling in the current diplomatics team into that team as well. So yeah, we'll kind of have them sort of our eye to 
+
+Speaker 1 (05:31)
+It's me, guys, all right Friday. So okay, I get it, so I'm gonna let you know what want We hear Spencer, and I were looking into Some were to be done on lab vented for the proxima business and We were talking about raising stration. Within ladvantage. 
+
+Speaker 1 (06:05)
+If you register a product directly in limbs, you have some type of hierarchy that at the top, it's called product type and the product type or E. 
+
+Speaker 5 (06:19)
+Uh. 
+
+Speaker 1 (06:22)
+X etc et cetera, that makes the difference between commercial experiments, experimental materials and these type of things. And then below the product type you have products, so product will be something, such as you know, coconut cola, whatever or Pepsi, whatever and then you have the batches. So for proxima, I think What we want to push is that we want to push people to register the bats is in cispro, which I think should be the best practice and those batches are coming from manufacturing. 
+
+Speaker 1 (07:09)
+I'm not talking about the batches that are made at B.Tech with a small blender. And we're talking about the batches that are made at manufacturing, and that we order. So my question was The thing we do need to check. 
+
+Speaker 1 (07:33)
+What are the products the existing products within cispro? And I would say, complement, you know, the existing ones by all the different grades that we have in proxima, so that when people register a new batch, they can directly point to an existing product. Is it? 
+
+Speaker 1 (08:03)
+Does that all make sense? 
+
+Speaker 3 (08:05)
+Yeah, if I can, if I can just stake my understanding Iran and also mention there is on my team. Digital business enablement team, there is someone Mike Connolly. He will be like the main counterpart on my team for cispro and biovia related Requests, so that's just context for I guess, Evan and Quentin Gillette, as far as so that's for cispro itself, but why is live advantage relevant at all. 
+
+Speaker 3 (08:44)
+It's because we don't really have a native chemical registry inside of lab vantage. My understanding is that biovious cystpro is feeding those materials into lab bandage, I think daily and Laurent has a project where there's an upcoming ground Robin that needs testing and lab vantage, and I think there are like 10 or 12 products that need to be registered into lab vantage so that those samples can be made in hierarchy, though, the Ron was just talking about, so we're missing some of those products in lab damage. 
+
+Speaker 3 (09:25)
+And so one of the asks is to really understand like, well, I guess first of all, what is the existing workflow around the well. One of my questions is like, how how is that data getting? Populated into lab damage like what is that integration look like is it is it refreshed every day. 
+
+Speaker 3 (09:50)
+Is it every 24 hours. Is it immediate? Because, you know, you can imagine a situation where somebody comes in with this exact same situation and they have an urgent need for testing, so I guess one of my questions is how frequently does that synchronization happen and how does it work? 
+
+Speaker 3 (10:08)
+And then there are questions around like process, forgetting, Laurent's data in Right like, for example, what is the What are the options right like I think it can be entered directly into this pro but I heard that there was an it developed or maybe it was a Greg Hausman developed bulk loading tool that would make it probably easier for La run and his team because they had multiple products going forward. So those are the kind of the 2 questions in my mind. I don't know if they align with you, Laurent. 
+
+Speaker 1 (10:47)
+Yes, or yeah, we want to know the same, and I would say. I think a bit of understanding, so we know, I mean Spencer, and I we know pretty well. What we don't know that. 
+
+Speaker 1 (11:09)
+Well, we forgot is more, you know what's happening on the ceasebrus side and how that integration works. And then from that, I think we need to figure out, you know, if there's some gaps in products, right, if we do need to create new products and how it would be so That's it. 
+
+Speaker 3 (11:38)
+So it has yours, your own question is, how does this synchronization work? And quantum, maybe you have a feel, since it's really like the 2 systems, but Is that is the synchronization happening once per day, and like what is the delay time for when someone puts something in cispro, to when it gets into lab damage. 
+
+Speaker 2 (12:10)
+So I'm gonna have to look into that to see what the frequency is. This is gonna be a little bit of collaborative and Evan, I'm not sure if maybe some of the previous like web, and it's He's trained comes into play here because I believe Philip was probably one of the main points of content that worked those integrations. 
+
+Speaker 4 (12:37)
+Yeah, that wouldn't surprise me, you know, I definitely have to tap him because I know Spencer asked me this question the other day, and I was like, I don't even know sister, griefs on that vanish, but then I looked into it, and I saw that it did. Yeah, it was just something that we've never, I guess had to, like dribble, shoot or enhance or do anything recently. So like in the last few months, it's just kind of new to me, so yeah, we definitely need to get bill fridge as far as integration stuff, because he's typically our guy that you know, sets that stuff up and can do that. 
+
+Speaker 4 (13:06)
+I would think Spencer, that whatever the frequency ISIS probably not static, in other words, if it's set to once a day, then it could be probably modified to do more often. Depending on business need the only thing I would want to caution or try to understand is, you know, does that you know, introduce any kind of latency into the system while it's updating that like how much data it is or if it's only refreshing, like recently changed data. But it's Yeah, definitely we'll have to that'd be a good question for Wilfred, so we'll have to kind of circle back on that one. 
+
+Speaker 2 (13:43)
+Yeah, and I know that. Cespero obviously, a lot of these integrations like Mike, you mentioned, it's probably not something that was changed very often I know it's not something that Greg even before maybe spent a whole lot of time on because I think when they did, the lab vantage rollouts, it was set. Up at that time. 
+
+Speaker 2 (14:08)
+And that was, there was a team of developers working during that rollout, and villefort is one of the ones that was involved at that time, so he would definitely be the best one for us to circle back with. At least specific to this He's trying to find out that the frequency, and then what that would look like, as far as getting the integration with proxima set up here. 
+
+Speaker 1 (14:36)
+So Barton, do you have you're on your computer or even because one thing that could help, I mean, again, there's 2 sides, right? There's the school side. There's the La ventage side on the left ventage side. 
+
+Speaker 1 (14:50)
+We can answer a lot of questions and show you show you what happens, but Do you have? Could you share your screen and show us how your registration for a new product or a new patch in cesbro, happen? Because 
+
+Speaker 2 (15:15)
+Yeah, like a lot of the products registrations. I mean, Greg wasn't really managing that part a lot of it. Leslie powers is going to be the main kind of contact from the business side, it manages a lot of the chemicals that are registered and such 
+
+Speaker 4 (15:37)
+Especially powers. 
+
+Speaker 2 (15:38)
+Yeah, because so cispro is technically owned by Xi. At least at least at the time, Greg was working on it. It was she primarily that was responsible for a lot of the data inside, so I just put in the chats to contact. 
+
+Speaker 1 (15:56)
+That's okay. Yeah. 
+
+Speaker 4 (16:00)
+When he's going to be the sme on both cispro, and then also, like some of the chemical inventory going into Midas, which is something that we're working on right now. 
+
+Speaker 1 (16:11)
+Okay. So Maybe since it doesn't look like we're going to have answers on the peaceful side guys. I'm gonna share my screen, so at least you guys understand the problem, I would say. 
+
+Speaker 2 (16:35)
+And I'm going to go on a mute, real quick to apologize, working with defender on-site for our medicine system. 
+
+Speaker 1 (16:41)
+Okay. So again, let's let's do something. So we align on the We look at 2 sides right? 
+
+Speaker 1 (16:55)
+There is one that is The bandage and the other one that it seems from okay, and we're talking restriction on the left ventage side, it's ritually it's ritually simple. You have something called product type below that you have the products right, and below that you have the batches. And below that you have the containers, this is this is how that works. 
+
+Speaker 1 (17:40)
+So So those product types There has been tons of changes, so I'm not pretty sure what the latest version is. But let's say that those are these ones. Let's say we can, I can verify There's something called efm, and I think this stands for external manufactured. 
+
+Speaker 1 (18:13)
+Uh, well, external formulated material maybe or fabricated material. Well, let's because there's not before there was a correspondence between the name and what they are I know that right now on the merge someday so there may not be, but let's assume that this one is being used for commercial that are for other. Company, meaning not ExxonMobil. 
+
+Speaker 1 (18:39)
+So this one I think the best practice will BE 2 have since it's coming from outside, it has to go to cispro. I pose here. You guys agree with that. 
+
+Speaker 4 (19:00)
+And just don't me understand why I mean, because I mean, my understanding of cispro, isn't I mean it's basically an inventory chemical inventory management tool more than anything, or at least at its core function? So 
+
+Speaker 1 (19:19)
+I mean, the door was an I think it's primary function. Before being well at the same time in the inventory Is truck, you know, women's Cicero? But the overall goal is really safety and regulatory. 
+
+Speaker 4 (19:41)
+Yeah 
+
+Speaker 1 (19:42)
+Right, okay. 
+
+Speaker 2 (19:45)
+Well, I think she would be more appropriate to answer, like, does it have to go through cisper? That is, though, I do concur it, I mean, if you're bringing new chemicals on the sites, yeah, my understanding is that it needs to be registered in here. 
+
+Speaker 1 (20:02)
+Yeah, you know, that is right. I would agree. Also, so what we're saying here is that what we have on the left and day side is we have outside categories, and I don't know if it's the efm, whatever. 
+
+Speaker 1 (20:20)
+This is basically outside coming from 
+
+Speaker 5 (20:24)
+None. 
+
+Speaker 1 (20:26)
+Non ExxonMobil and ExxonMobil, but this is ExxonMobil manufacturing right? So this is considered As outside, okay and mtec is any of the sites, right? So here it's any site, any side I'm talking about B.Tech, etc. 
+
+Speaker 1 (20:53)
+STC etc et cetera. So here this one, the blue one, I'm actually not looking into anything, you know, for cispro, because there shouldn't be anything. I don't know the batches that are produced in mtec shouldn't be registered in cispr. 
+
+Speaker 1 (21:20)
+Maybe unless we send them out, I don't So I'm really trying to focus on that first part And And you can see that on that one, for example, non ExxonMobil, you have things such as any of the ingredients that we put into proxima. Some of the ingredients are coming from outside, we just buy, you know, some ingredients, so let's say that we aflame, retardants, additive, for example. This, we buy it or an adhesion. 
+
+Speaker 1 (22:06)
+And that dies and additive, or I mean, we can make a long list of those or even I don't know dcmpd, for example. So all those ones that are coming from non ExxonMobil. The idea is that we won't actually The same The name we want to be sure that that flame r***** and 123. 
+
+Speaker 1 (22:39)
+Comes, you know, always the same way, so we want you know to have in cispro each time you have, for example. So here I put one of those, let's call it primary to what we retired. 123, what I think is that in cispro, it should be registered once right. 
+
+Speaker 1 (22:59)
+And then below that you're going to have the batch, right? So you're going to have a batch, the same way you buy a batch of Coca-Cola,1.5 l right, you're going to you're going to have all those all those backseats here that should point to the same product And when that registration is, I mean, this should happen once this one and this one happened each time you get new batches. But the idea is that when this thing goes, there's a little checkbox, here that is being that is being done when you register a batch. 
+
+Speaker 1 (23:43)
+That makes it visible from lap. Ventage. So the question here that I have is For any of those things How do I add all the ones that I know about right And the same way for the exone manufacturing, we do have various grades right. 
+
+Speaker 1 (24:11)
+So you have like proxima you have. I don't know the R820, for example, those are all different grades that we sell, this is like mobile one or whatever you want, you know, from the loop side once those are created, then nobody should need you know, to create that, and we want to create them up front so that there is not someone doing an RA20 and another one, doing an R - a 20 and another one doing proxima. A 20 you see what I mean. 
+
+Speaker 1 (24:54)
+So the idea is that we do understand that all those products are actually the same, so we want to use, you know, the terminology from From its own mobile, right? That's it. This is really what we What we want for now and I have a list of Of products? 
+
+Speaker 1 (25:19)
+Here. And I had that, you know, this one. Yes, these one I have at least a product here and you see all those are catalysts, so there's Acko 6C 11 C 13 13 14 15 21 blah, blah blah, so there's all those products plus the grades that are here here you have one. 
+
+Speaker 1 (25:47)
+The 3600 etc et cetera. 
+
+Speaker 3 (25:50)
+And some of these are already registered in Latvia or visible, right? 
+
+Speaker 1 (25:57)
+Yes, so if I go Here you can see That Where is that description, blah blah blah? When did I put this one here? This one is just to show that actually I don't know which product it is no I think it's this one. 
+
+Speaker 1 (26:23)
+Yeah, on these one, you can see that here you have the you have the name here, you see RA10 7012 3630. What I wanted is just to ensure that we have them all. That's it, but you see, for example, here you see there is the 3630 ExxonMobil, blah, blah, blah, blah, blah, blah, and I'm pretty sure you see this one0, it's a good example, this one, it's an Em and this one. 
+
+Speaker 1 (26:55)
+Whereas that it's an X Em, this is a no, no, right? Because those are definitely the same products. This is exactly what we don't want. 
+
+Speaker 1 (27:09)
+These 2, the 3636 30 and 3630 here. Okay, that's it. 
+
+Speaker 3 (27:24)
+So if I understood correctly, our working assumption is that all of these materials need to be registered into cispro, because they are coming from another site, and this is the she mandate, and some of them are already exposed in live advantage. And therefore have already been Abbott, desist bro, but not all of them. 
+
+Speaker 1 (27:57)
+Well, this is there's one thing that we need to verify is that again? You can you can also Register material through advantage. So you see, for example, here I can see ccs pro, therefore I would say a relatively sure that those materials are coming from cispro however, I'm pretty sure that there's some other materials that people just ended up creating, you know, creating within ladies so we need to clean that up before it gets Too bad, right? 
+
+Speaker 1 (28:34)
+That's it. 
+
+Speaker 3 (28:36)
+This is probably a question either for I guess I mean, if you have insight, I would suspect Christoph and yassinia, why, what would be the rationale for why it would be duplicated? Is there a good reason for why it would be duplicated, like you're remember showing Laurent? 
+
+Speaker 1 (28:59)
+I always think so. People that Yeah, I mean, I would bet Spencer is that there's been so many changes with the type That nobody knows what those types are for because, again, I mean, before you remember, we had 5, we had Em X Em xfm xm and another one that I don't remember. I know that the merge too. 
+
+Speaker 1 (29:32)
+One, the experimental one has been merged with something else that That doesn't, you know, sound like it's, it contains that, because they maintain the same, they basically merge, I don't know, maybe the efm into the xcm, so people don't even understand you know, there's no clear correspondence between the acronym and what's inside right this thing, I don't know what people sometimes the ex actually is external, sometimes the X is externoble. No club, so 
+
+Speaker 5 (30:10)
+How 
+
+Speaker 1 (30:12)
+So I think we need to figure out, okay, what are the types and maybe I don't know, and we need to explain to people, because maybe that guy here who registered that material under xm, he thought it was, you know, ExxonMobil, commercial material, but I think here the X is actually external. Not except all So We need to clean that up and add all the other ones, because you see that here you have one < 20, and we have way more than 20. 
+
+Speaker 3 (30:53)
+So when I'm planning that, I mean, what do you say, cleaning it up? I get a little bit worried and event, correct me if I'm wrong, but I would guess that there could be historical data associated with those products. 
+
+Speaker 4 (31:10)
+Initially, I mean, the winner, who the data owner is on this? 
+
+Speaker 1 (31:15)
+The data owner 
+
+Speaker 4 (31:17)
+Because we don't know the day Black who is, who administers and says yes, or no to this data and data changes, because that's not a function of it, I can tell you that 
+
+Speaker 1 (31:28)
+I know. 
+
+Speaker 4 (31:30)
+So we need to know we need to know whose judgment call it would be for historical data that's in cispro, because I agree, the problem that you're talking about is there's definitely a problem, and it certainly needs to be cleaned up, and I understand why you want to clean it up. But we need to know like who is the person that Basically is going to take ownership and say, okay, we are going to get rid of these duplicates, and if somebody has an issue with it, they need to come talk to me about it, or they know who to talk to before they make these kind of changes we need to know who that data owner is, I think from there, if there's any tools or any ways that we can help expedite the cleanup, then that's, I think, where we can step in and assist. 
+
+Speaker 1 (32:13)
+Yeah, but what I can tell you Evan is that first of all, I don't even know if there's a data oneringer. 
+
+Speaker 4 (32:18)
+There needs to be that. 
+
+Speaker 1 (32:20)
+Okay, well there is, but what I'm saying is that I'm not very sure there's a data owner by By business meaning, is there a data owner for PE the data owner for proxima, a data owner for whatever? 
+
+Speaker 2 (32:38)
+If the answer is not just cesbro, in 
+
+Speaker 1 (32:41)
+Yeah, but then I'm telling you, this is useless, useless, because that guy It doesn't know 
+
+Speaker 4 (32:50)
+Yeah, but thank you guys, I said to him to talk to before he alters data that it goes to 
+
+Speaker 1 (32:55)
+So then I don't mind at all. And usually what happened is that the data owner is actually linked to the ownership of that thing and in that case it may be she and she is, I would say, pray, far from the business. So they I doubt they understand the difference between 
+
+Speaker 4 (33:17)
+But I would think if she was to make some changes, and they look on here and they're like, okay, this is related to proxima that they would contact you and say, hey, Laurent, can we delete this? It's a delic. 
+
+Speaker 1 (33:26)
+Yeah, so this is what I think we should propose and again, I mean, guys safely say, selfishly, I care about proxima and just proxima. 
+
+Speaker 4 (33:35)
+Yeah, you know, and I get A 
+
+Speaker 1 (33:38)
+Yeah, but maybe this type of organization where we have a data owner and then we have kind of business business line representative, I think business line may be a good term you know where you have the P product, the pbe product and some subdivision and we could have like a person that represents per proxima I can put my name until you have until I find you know someone else, yeah, right? So no I think 
+
+Speaker 3 (34:13)
+Oh, yeah, then, though, like, what's your what you're bringing up is a really interesting, it's a really good point. And I think it's an even bigger question than This that if we don't know who the data owner is, how we're supposed to 
+
+Speaker 4 (34:28)
+Hey Bixby that really be worse for me. 
+
+Speaker 3 (34:32)
+In a doubt that yeah, to me, I wonder if yeah, I know that there's there's this rdio of research data office that's being stood up. I don't think it's there yet. 
+
+Speaker 1 (34:45)
+So the idea exists, right? But there's no, there's not everything, right? I mean, that organization exists, but there's not I doubt that they work, and this may be part of the aur. 
+
+Speaker 3 (34:58)
+It will allow me definitely that it would be under there if I would. So who is that the cellar exists? 
+
+Speaker 1 (35:07)
+Oh, my dad, the rdo, is I mean there's quite a lot of people in there. So I don't know 
+
+Speaker 3 (35:16)
+The CDO. 
+
+Speaker 1 (35:17)
+Oh, the cdo cdo cdo. 
+
+Speaker 3 (35:19)
+Yeah, my understanding is there's a cdo that's functioning well, and then there's going to be, I don't think it exists yet a research data office, which should have oversight over this level of granularity. 
+
+Speaker 1 (35:37)
+There's, but so that's when I think if I take it back, yeah, yeah, yeah, yeah, I take it back. The argument, I was always thinking, cdo okay, yeah. 
+
+Speaker 3 (35:50)
+That's not like finalized, but I think that's new enough. The thinking So agreement, regardless of the interim, we need a solution. 
+
+Speaker 1 (36:01)
+Okay? So one thing is So if I go back to my little thing a year for the cease pro discussion, I think we need to figure out, you know, okay, what's the role, right? And I think again, for regulatory purposes. 
+
+Speaker 1 (36:23)
+And so on and so on, everything that comes from outside has to go into ceasefro, including, you know, detergent. To clean the restroom actually. But I think that those ones that are made in ham tech Do not, but there may be depending on what type of product and what is the finished product and maybe some concentration of some confidence, maybe some do need to be recorded in Cicero Idola. 
+
+Speaker 1 (37:00)
+So on that side, let's keep it this way for now. And we'll figure out, you know, what's the true division? But Spencer, we do also need to figure out what will be the products That will be used when they're being made in M.Tech, because you understand that making our a 20 at a manufacturing scale and we make a small one I think it's 20 gallons in mtec, well, still, we're trying to do our in 20 Right, so there should be some there are some that are purely experimental that are kind of new things that are not, you know, one of those, but there are some that are definitely one of those. 
+
+Speaker 1 (37:54)
+So this is the reason at some point in time, those things also the same way here right. If here we said that this one is our a 20, so these ones are the bad ones, right? I put it this way, what we want is that when the guys are doing a small, the batch of our 820 locally at mtec, we want that batch to point to the same R in 20 rides, at least to have correspondence between the materials. 
+
+Speaker 1 (38:31)
+So this is the reason here at the product I have a long list that you know. I want to add a year, and I want to ensure that We can reuse that plus We need to think about the experimental ones point That said. 
+
+Speaker 2 (38:53)
+I do have a question, sorry, generous. Are people like researchers currently inputting data in manually for proxima into like cispro? I think so. 
+
+Speaker 2 (39:07)
+Have they already been doing that like creating? Yeah, we're registrating chemicals in cesper manufacture. 
+
+Speaker 1 (39:13)
+Response seems to be licensed. Do you have what is? What is the length you see? 
+
+Speaker 1 (39:19)
+Producer? There is something like this. I mean, I can just right now. 
+
+Speaker 2 (39:24)
+All right, it's good to cis brutal. Brings you to sort of a splash page where you can access it. But I was just kind of looking, and I'm working off of a very small screen here, so it's kind of difficult, but I was just curious in the database, and I can see that there's a fair number, not a it's less than a 100, but there's a fair number of chemicals that are registered. 
+
+Speaker 2 (39:53)
+With the proxima name prefixed on 
+
+Speaker 1 (39:58)
+Yeah, so 
+
+Speaker 2 (39:59)
+Yes, it looks like somebody's been doing that. Whether it's automated or whether it's manual. But yeah, I think just kind of echoing again, what Evan was saying. 
+
+Speaker 2 (40:12)
+I mean, for the data, I think we're going to have to probably work with the Xi Group A little bit more, and that's that too would be a better group to answer, like, for this type of data, specifically in Cisco. 
+
+Speaker 1 (40:28)
+I'll probably every totally, no problem. There's. So when you just said that yes, there is proxima written here, okay, fine. 
+
+Speaker 1 (40:42)
+So it means that I mean, we would, we would try to minimize the changes, right? I mean, all those ones are actually good. Right? 
+
+Speaker 1 (40:51)
+Those ones that are right here are good, they exist and we just need to figure out if xcm is the right thing, but we do have that. So it's good one thing. Well, you see that here for example, they put ATM not good because I mean, let's say that the majority is right? 
+
+Speaker 1 (41:12)
+So this one will have to change. We should remove those things chemical blah, blah, blah. Because the product at the product level there shouldn't be any reference to us or us. 
+
+Speaker 1 (41:26)
+For example, this is at the batch level, the batch is still a 937, but it's made by whatever at a given plant so usually you can track, you know the location and the plants if you have various plants, for example, in humsville, you have a 7 7000 garden blender and a 21000 so it's interesting to know, you know, the batch at the batch level where this has been done that there is mudan in China that is coming holly in the US that is coming, so there will be more one thing that I wanted to show here, and I don't know if Where's my I'm pretty sure that if I go here and I type materia Boom, I don't know. 
+
+Speaker 1 (42:28)
+It's material. Well, maybe the deep change Because I know that in the past, they were using the The name of the previous The previous company, you know, instead of proximately we're using bacteria, so I don't know if this is still the case, maybe that didn't make a cleaner already. So that's it, this is this is the whole story, oh, you see this one, for example, this one, the trimer sample trimer, blah, blah, blah blah, this is definitely It doesn't exist anymore material raising sample, same thing so I don't know this one. 
+
+Speaker 1 (43:26)
+Which material which products this is? You see, the product is these and the product is these This shouldn't happen. So That's a it's a it's another example here 
+
+Speaker 3 (43:44)
+Yeah, and this is like This is why I want a lab, managed power user for the proximal group so that they can sort of Be the voice of Like, what are those best practices and train the other like proxima users of live vantage and cispro I mean, I don't know what the Power user structure looks like from a user level for cispro. But certainly for lab bandage, I think it's important to have like some sort of like representative. So that the raising governance to those types of work processes, they can train people, and then kind of impose a little bit of standardization as they're training people so that things don't. 
+
+Speaker 3 (44:32)
+She's growing in those different directions. So the other question that I have, and I think this is relevant for Quentin and Evan probably as well as Mike Connolly is I heard about a tool that Greg developed for doing bulk clothes, so I don't know if such a tool still exists. I don't know if I don't know who owns it. 
+
+Speaker 3 (45:02)
+I don't know if it's like Some sort of like dfd, or if it's like an executable and a GitHub repo or how it works or anything, but like what is that a real thing? What is the like oversight on that and how is it used who uses it? What is it used? 
+
+Speaker 1 (45:29)
+I don't. I invited realfrate because he's here. 
+
+Speaker 5 (45:34)
+Now 
+
+Speaker 1 (45:36)
+They are friend. You're on it. 
+
+Speaker 4 (45:50)
+I mean, you're talking Spencer, specifically for a bulk loading tool for cispera, right? Not being lab at image. 
+
+Speaker 3 (45:56)
+I don't know, I assume it's for cystrophe. 
+
+Speaker 4 (45:59)
+We have a book. I mean, there's a book match registration tool for that advantage. 
+
+Speaker 1 (46:03)
+Yes 
+
+Speaker 3 (46:04)
+Yeah, but that's for batches. Yeah, for batches so that is interesting, so that's a little bit different, but how does that work? Is that like an executable? 
+
+Speaker 3 (46:14)
+Is it just configuration? 
+
+Speaker 4 (46:18)
+The print's gone. 
+
+Speaker 1 (46:21)
+No, no, it's a workflow, I think, Spencer, it's one of those workflow that you can build, you know, within We end up at that page, is it even 
+
+Speaker 4 (46:33)
+I think so yeah, yeah, it's something that's kind of been out for a while. But it's not being used a whole lot with the UTC folks are kind of expanding it a bit. 
+
+Speaker 1 (46:42)
+I think this is the one that would build years ago, you know, when we did that for Don Walden. Business, because most of the make Are made externally, but basically, we use companies that we do business with To make the fabrication for us So this is the reason you know, we did that. It's basically an Excel spread that follows, like a format, you upload your stuff, and you just, you know, go one by line and create the batches for you. 
+
+Speaker 4 (47:30)
+Now, as far as uploading data into an advantage, I'm assuming like anything else, we can export a template. Upload into La vanish because I know we've done it for other things. 
+
+Speaker 1 (47:43)
+Super grave, you. 
+
+Speaker 4 (47:44)
+I had to be a dart and all that cispro once again, I'm major the product, so I'm not familiar with that, and I'm not certainly not familiar with the tool that you're talking about that potentially. Greg has 
+
+Speaker 5 (47:58)
+Developed 
+
+Speaker 1 (48:03)
+And then we lost Philip Frank from, yeah, I didn't y't trying to I don't 
+
+Speaker 4 (48:14)
+Well, he's at another 
+
+Speaker 1 (48:17)
+It shows to be rather. Yeah, okay, well, okay. That's why so this is, this is the idea, I guess we're gonna have to So the 2 person that you indicated before were that this, you know 
+
+Speaker 4 (48:41)
+Wesley powers. 
+
+Speaker 1 (48:43)
+Who knows that? I did the Well here, yeah, so I'm gonna talk to these people and try and figure out, you know, a little bit more. 
+
+Speaker 6 (49:01)
+My connection was interrupted, so 
+
+Speaker 1 (49:05)
+This is what happened when you worked from Starbucks for the I know I know 
+
+Speaker 4 (49:15)
+Hey well, for a good question. Are you familiar with the integration between cispro and love and 
+
+Speaker 6 (49:23)
+Yes, there is A. There is a code of course, that puts out the colors from cisperk, and soon after the ABI 
+
+Speaker 4 (49:34)
+Okay, how often does it refresh as it daily? Is it every time there's a chain? Daily daily and cramped, yeah, okay, hey, and 
+
+Speaker 3 (49:44)
+I'm assuming that my clip is 
+
+Speaker 6 (49:47)
+It's not, it is not quick, it's very slow, and it's one of those tasks that we're covering for government issu. 
+
+Speaker 4 (49:55)
+Okay, is that the one that we bumped to 6 o'clock every day? 
+
+Speaker 6 (49:59)
+Yeah, so 
+
+Speaker 1 (50:00)
+You probably ask you, sir. 
+
+Speaker 6 (50:02)
+There was finding my built to him. Yeah. 
+
+Speaker 4 (50:05)
+Remember now we have Spencer, we have this where it was running, I think about 2 o'clock every day and it was causing performance to chisel B.Tech, when it was refreshing, so probably something that needs to be revisited, because I'm wondering if it's just trying to re-upload the entire database. Instead of just changes 
+
+Speaker 1 (50:24)
+Yeah, any kind of pressure. Yeah, so and the afraid you know what are the fields. So first of all, this is for batches, right? 
+
+Speaker 1 (50:36)
+I don't know. Okay, and what are the fields? When you do register a batch in cispr, do you need to pick a product like we do in advantage? 
+
+Speaker 6 (50:53)
+To be honest, I haven't used this for love for female. 
+
+Speaker 1 (50:58)
+Okay, okay, um 
+
+Speaker 6 (50:59)
+Yeah, I haven't used it for like a long time. 
+
+Speaker 1 (51:04)
+So who Who knows I mean. 
+
+Speaker 6 (51:09)
+The person should definitely, I think he's senia, or some of the folks that work with his folk, they should know how to use his pro. 
+
+Speaker 1 (51:22)
+Okay, I wasn't 
+
+Speaker 3 (51:23)
+I think I think going forward. It'll be important to keep Mike Connolly aligned on that. Because I think he is going to be interested in the whole biovia suite. 
+
+Speaker 1 (51:36)
+And smiled. 
+
+Speaker 3 (51:38)
+If yassini has that knowledge, then I had no free you're in, you're in a meeting discussing that, or others I would suggest pull in my Conway. 
+
+Speaker 6 (51:54)
+Understand the botches are created in the plant. They should not insist products. This probe contains the same regime to the products. 
+
+Speaker 6 (52:05)
+Once we pull them into lab, manage, this is where we look at the budget. 
+
+Speaker 1 (52:11)
+I can't hear you well I didn't. I didn't hear any. 
+
+Speaker 6 (52:14)
+Can you give me now? 
+
+Speaker 1 (52:16)
+Yeah, yeah, okay. 
+
+Speaker 6 (52:18)
+In my understanding, this poor contains ingredients and product. We probably does into that vanish. And lavinish, does the batches and stuff? 
+
+Speaker 1 (52:30)
+So you're just passing the products of what is the registration and season in cispr? You work with containers, or would you register when you have a product that is, I know, pick your favorite younger, you know than whatever Greek greek 2%, then on. Okay, it's registered, fine. 
+
+Speaker 1 (52:55)
+When there's a new A new case of Jurgen coming into B.Tech. This needs to be registered in cisbro, right? Because this is where the inventory is 
+
+Speaker 6 (53:12)
+That is correct. Okay, I don't know if the color batches. Yeah I don't know if the batch ward is relevant to ceaselessly. 
+
+Speaker 6 (53:28)
+We couldn't look at caused something else, but it refers to the same thing maybe containers, but of course My botches, I'm not sure, so 
+
+Speaker 1 (53:44)
+Okay, I see. Okay, well, we're gonna try to figure that out. And understand how those are linked to the products that are in the back of that D. 
+
+Speaker 1 (54:04)
+Yeah Okay. That was it. That was it. 
+
+Speaker 1 (54:11)
+So? Maybe maybe I mean not much, we didn't get much right from that meeting, but at least we aligned that we need to bring others in that discussion. So all these names right here, trying to figure out who's the data owner, or are there some local, you know, business line? 
+
+Speaker 1 (54:42)
+Business line representative etc et cetera, right? So if you do have some answers, well, let's try to keep all of us, you know up-to-date other, I'll set new info when I When I get it and as it 
+
+Speaker 4 (55:06)
+Yeah, so let's feel free to pull me in, or pay me or anything. If you have any other questions or want me to try to chase some other stuff down wrong. 
+
+Speaker 1 (55:13)
+Yeah, yeah, yeah. 
+
+Speaker 3 (55:14)
+I think yeah, you know, the sensitivity is the timing element which is, there is going to be a need to get those missing 6 or however many Lab image products registered into cispro in January well actually as soon as possible around, you could speak better to the timeline, but maybe even like next week, if it's possible, get them in there as soon as possible, because their proxima round robot tests that are, I guess starting this week. I don't really know the timing you tell me. But You can't do that testing without the products. 
+
+Speaker 3 (55:56)
+You can't make the batches without the products. Yeah. 
+
+Speaker 1 (56:01)
+And in another food 
+
+Speaker 3 (56:02)
+Who can help with that? In the like immediate term because I know Mike is out, you said he's going to be out. I'm going to be out who can help get those. 
+
+Speaker 3 (56:16)
+Materials or products whatever registered into that vantage so that that's not blocking the creation of these tests so that the lab has something to work with. Do we know who can, who has the expertise to help load those data? 
+
+Speaker 1 (56:38)
+You know, I mean But. No. 
+
+Speaker 4 (56:42)
+Because Christoph could be gone to this coming week is really a bad week for this kind of an affair. And what I want to think 
+
+Speaker 6 (56:54)
+It's a lot of interest. His pro There was a checkbox for ingredients that actually were supposed to not vanish. As long as that's done, it will be just Scamboarded, interlaving inch the next time you're run, the bad job runs. 
+
+Speaker 3 (57:13)
+Yeah, so this is why I think it's so important to nominate A Business unit or business line power user, because presumably, if they're going to be bringing these chemicals onto a technology site anyway, they're going to have to do that. Feel free is that they're going to have to register those materials into cispro. It's not just having that. 
+
+Speaker 3 (57:40)
+Additional like policy in place. So that's well understood. It would be good, but it sounds like We assume that the responsibility is going to fall on the proxima requestor Laurent, who is actually requesting these tests. 
+
+Speaker 3 (57:58)
+They're going to have to register those materials into cystrome. 
+
+Speaker 1 (58:01)
+Yeah, I agree to let 
+
+Speaker 6 (58:03)
+They need to be registered and think to love, manage the special love you. Check that then the thing will happen, as long as we also have the storage locations created. If they're already in love managed, they should just think. 
+
+Speaker 1 (58:21)
+Yes, there's no cases mad, and I 
+
+Speaker 6 (58:24)
+I'm doing okay. 
+
+Speaker 3 (58:27)
+Is there like an instruction for that special cispro registration step? The checkbox, you're talking about bill free because if or even just sending Laurent a quick note about that, that way he can forward it to whoever the proxima person is. 
+
+Speaker 6 (58:46)
+He should be covered on a trendy materials. I will find it on the yeah, but this is something that should be covered in China materials. 
+
+Speaker 1 (58:56)
+Yeah, if you find it, send it to me, so I'll go through that. I know that the story's locations that we're using in laptay and seaspro should be should be. 
+
+Speaker 5 (59:09)
+Uh. 
+
+Speaker 1 (59:11)
+Similar meaning that You know, they exist on both sides, one thing that I was thinking is one of the sides. That supports proxima is stcc. I don't know how stc is using cisprobe. 
+
+Speaker 1 (59:33)
+So the first question is there a cspro at China, or it's one instance. 
+
+Speaker 6 (59:42)
+There is. 
+
+Speaker 2 (59:43)
+It's just going to be the one and since sorry I'm back here just finished up with the vendor a couple minutes ago, because It's the same as the access lab bandage. In China, they have their vcme, basically that they log into 
+
+Speaker 4 (01:00:02)
+So they can access cesburo, China, yeah. 
+
+Speaker 1 (01:00:07)
+Yeah, so they use the they use a vm, right? 
+
+Speaker 2 (01:00:12)
+Eventually, now are they actively using it still versus Managing their inventory more locally. I think that would be good to determine. 
+
+Speaker 1 (01:00:27)
+Yeah, and I think this is where I know that they do have barriers, Excel, and batteries. I don't know if they try to use Excel just for local batteries, I don't know what I'm relatively sure is that they don't really use They don't really use Latin territory restriction. Which maybe? 
+
+Speaker 1 (01:01:01)
+Which maybe because they use the X elementary and because the advantage restriction is for the whole batches, at least This is this brand new problem because the commercial ones still would go Okay, well, I'll figure, I'll figure that out, and I keep you guys updated. 
+
+Speaker 5 (01:01:26)
+Yeah, yeah. 
+
+Speaker 4 (01:01:29)
+I didn't have the data that needs to go into land manage, or and/or Cisco, like you already have it like, yeah, mapped out. I mean, do we understand the fields that mean could be 
+
+Speaker 1 (01:01:41)
+Oh, yeah. Oh yeah, I mean there's not much at the product level. It's just the name. 
+
+Speaker 1 (01:01:48)
+I mean, there's a much where is I don't know if actually can I can I get to units? Blah, blah, blah, blah, blah, blah blah I think. He's in Western data, actually Do you know? 
+
+Speaker 1 (01:02:12)
+Yeah, I can see just units storage. To see there's stillwatch painters processed, but blame blah, blah, blah, blah product, you see those are the products. And If I take one, for example, I just put proxima. 
+
+Speaker 1 (01:02:37)
+I just take one. You see how it's actually here is. So it's proximate material, okay. So you see those ones This one should be killed, right? I mean, but if I take 
