@@ -1,0 +1,356 @@
+Speaker 1 (00:21)
+Hey, one of the folks 
+
+Speaker 1 (00:44)
+Talking about, so you're talking a little here today. 
+
+Speaker 2 (00:56)
+Yes 
+
+Speaker 3 (00:57)
+I don't know I come in the car right next. Oh okay, so 
+
+Speaker 1 (01:00)
+I get back together, you know, look at the tomato decision around. We're not just very games, or what lenses are going to use for the because the end processor can have to do with lab and kind of how that messes up with The things that are being tested out are being tested as well. Spencer, I know you're probably new to some of the folks on the phone, so well let's introduce yourself, sometimes play your old pleasure coming into this. 
+
+Speaker 2 (01:21)
+Yeah, hi everyone like I've just said, I'm new to the team. My name is that's right. I am coming on to really help define some of these requirements around limbs. 
+
+Speaker 2 (01:31)
+Anything related to advantage in this case, and just really understand the, I'm trying to understand like, what is being asked, what are, what are the requirements and how do we enable it? Because there could be multiple ways of doing so really right now, I'm just kind of I'm interested in a bunch of questions so like Caleb calevan like our either view located on the pilot lab. I know we're okay, Caleb view at the lab. 
+
+Speaker 1 (01:54)
+Yeah, so just the story from the books you said Caleb is the lab supervisor these are the getting the lab set up in place back, Kentucky Bobby is what the commercial business manager for graphic. 
+
+Speaker 3 (02:04)
+The urgent pr. 
+
+Speaker 1 (02:06)
+So there are a couple of the business airface points that I have trying to sort out like he needs for you know, interaction between the car company and that's a mobile and eventually the venture that we're going to start up and 2028 forward. So yeah, so the python flank was a little bit more of a unique sort of break in in the process, and that's what we've been talking about. We've basically, as you, and I have talked just to kind of bring that backful circle because he was in some conversation before we've chased every rumor and ghost and figment that we can about consentual systems and things that people have mentioned that are used in some way shape or form with B.Tech pilot planets, you know, different things, like that, everything that we keep uncovering kind of comes back down to, it seems like the options for Kentucky, with the timing that they're dealing with starting in the first-quarter is either kind of leveraging what's already being done out of B.Tech in lab vintage, for 
+
+Speaker 1 (02:50)
+graphite product or we're probably going to have to use the system that superior graphite has been using, which is kind of their ERP. That has quality functionality, it's just not as much known, and really one of the main principles that we were looking at is if we're going to have lab generated information for Kentucky, that's also going to be sort of merge up with, or tied in with lavender data based out of B.Tech As used for the product development folks that should all be in one system if we can make that happen. 
+
+Speaker 1 (03:18)
+So I think specific levels that where were we looked up yesterday, if it's possible, I think the first reference would be, can the The existing things are being done I would be talking a lot of advantage, but graphite can't be levers, that somehow for similar data capture at the time recognizing not only that, we're not looking to automate data flow from instruments, but is there an option that gives Taylor to his folks, data entry capacity directly? Into lab image. 
+
+Speaker 2 (03:45)
+Everything sounds fine, so just a couple of questions. So you're currently sending samples across to Texas or testing at detox to understand correctly. 
+
+Speaker 3 (03:54)
+Let me let me take a step back and kind of lay it on for you. So because the project is moving so fast we don't have an end-to-end workflow, that mirrors the commercial system, the commercial system has about eight different steps that we work from and allow them mechanical, and then we have some more traditional chemical engineering, kind of steps, and then more mechanical game, but it's been spread out, we have some pullers and greenback and inhabits to Kentucky, and then backups towards and we have a product in everybody tech, so it's bounds in all over the place. 
+
+Speaker 3 (04:16)
+And we've been tracking that trying to get a hierarchy or a history across the samples as they move through that workload, by using them's ids, enter the vtex. So vtx, we kind of enter him all this stuff for us that it's all-in-one place so far now 
+
+Speaker 2 (04:28)
+You know nothing. 
+
+Speaker 3 (04:30)
+Yeah, sorry, right, you know, it'll be that guy who was interesting. 
+
+Speaker 2 (04:37)
+They're simple manager too, which I know is which I heard is going to be deployed before the commercial night. There's a lot of time 
+
+Speaker 3 (04:42)
+Right? At that timeline, it's much harder, right? 
+
+Speaker 4 (04:44)
+I've seen I cannot have since any more traffic. There is some kind of a bomb that single manager in the current process is right every time This was verified or validated in semifinal. 
+
+Speaker 1 (04:54)
+So we have talked to seven people. Different parts of glo, we reached out to people who were directly in the business at B.Tech west, the only thing that we found mentioned definitively, that has any reference at all to segment managers is really mice. The data software has talked about pilot plant central manager, which really built on the modest platform. 
+
+Speaker 1 (05:14)
+We've not found anything else that is I'll call it single manager proper, that's supported by the human team in manufacturing app manufacturing apps, reached out to their product owner, and several other people in that space as well that they want to wear anything that took, if there is something that's being, you know, sort of managed directly by people in the business, we haven't found who that might be yet, but we haven't got to keep people in the business where the reason in the business. If we haven't come up with anything. 
+
+Speaker 3 (05:34)
+Yeah, so Jennifer can speak to. It's a patchwork of stuff with over 200 people generating data for him. Right? 
+
+Speaker 3 (05:38)
+There's been a hot bunch of businesses that have been shut together over here. 
+
+Speaker 4 (05:41)
+Yeah, I'm curious when Spencer mudden gets back. If we can maybe get hiccup, plug into this and see, since he's the modest, you know? 
+
+Speaker 1 (05:48)
+Yeah, say what he knows. 
+
+Speaker 2 (05:50)
+Gosh. 
+
+Speaker 1 (05:51)
+It's talking about what you were explaining. I think, already caught up to pull your dry light out with. Yeah, so 
+
+Speaker 3 (05:56)
+We're using the love vantage numbers, love vantage today with the existing workflow. So the portion of the etfect that we do interface with is mainly detect west John Longwell's group, and they are all using lab vantage to do generate our final product sales. 
+
+Speaker 1 (06:07)
+And so to carry that further, what's going to happen with the pilot, because all of those disparate steps that you talk about, they're kind of at a hodgepodge of places are going to come together at Portland facility in Qatar right now, right? 
+
+Speaker 3 (06:16)
+Yeah, so now we're trying to build that in a place in Kentucky, so we have all inter, and we'd like to still maintain your ability to see the heritage or the lineage samples and pursue all the steps. But that's behind the Scott, in the end, we need something to manage the love data. 
+
+Speaker 1 (06:30)
+So in parallel, we're working with the post on the ground of Kentucky and they're putting in the plcs, and whatever they're going to use to control and manage those different steps in the process, and we're working with them to put in the proper technical pieces, to grab the data. From those distinct plcs, consolidate that data feed and then send it to also the manufacturing day, like in the end, with the represents that are part of that Those people live data sort of parallel stream, you know, different sources, different data set in some ways, but we need to get that data somewhere that's viewable and accessible by integrac, you know, BTC and stc. 
+
+Speaker 1 (07:00)
+And then some folks, there are trying to help support the product development mark. Greatness aspects of your graph. 
+
+Speaker 2 (07:04)
+Does anyone know how other pilot labs work? Like? Are they? 
+
+Speaker 2 (07:08)
+They're not directly connected to lap, manage that you might know 
+
+Speaker 4 (07:12)
+I don't. I mean outside of just chatting with you. Seeing, you know, I know that other hurricane never shoots. 
+
+Speaker 4 (07:16)
+I had them and use that advantage and you know, put some activities into the master data. Yeah 
+
+Speaker 1 (07:20)
+Well, you know, there's not a better 
+
+Speaker 3 (07:22)
+Yeah, so the heritage chemical sites like B.Tech definitely have that so B.Tech and SDC and etc and otc shutdown, whereas your heritage refining and upstream sites, those are the ones that have the other things like minus, that's where you saw somebody even the fields of those guys have minus as well. You know, the rest of our guys into B. Take 
+
+Speaker 2 (07:37)
+So I don't want to get advantage happy tech. But one more question, do you think so you're looking to enter the samples into lab vantage from Kentucky, but you want to test them there as well, right? 
+
+Speaker 3 (07:46)
+There'll be some testing throughout the steps in Kentucky, and then we'll have the final product testing will happen to be tech, because that's where our release lab, essentially, because you can do to be on 70 sales customers, because that's kind of if you have 7 customers that is going to storage. 
+
+Speaker 2 (07:59)
+Today is testimony, Kentucky. And how would that work like is the is there network access there? Like, how would how would user projections work? 
+
+Speaker 2 (08:07)
+Would we be able to access lab, manage from the Kentucky network, is really one of those games. 
+
+Speaker 1 (08:12)
+We shouldn't be able to, you know, we can give people to see any computer at the Kentucky site, and they can leverage the emigs network to connect xmo mobile's corporate number. 
+
+Speaker 4 (08:20)
+And I think we gave somebody the access sensor I don't know if we were able to test it or not David at the last meeting. 
+
+Speaker 2 (08:25)
+Yes, he was out he was out Beverly park. He was at that location. 
+
+Speaker 1 (08:28)
+That work. 
+
+Speaker 2 (08:29)
+Same network, but same problem right? Because they're That doesn't really solve the problem, because if he can access live advantage from a cd computer that doesn't fix, how does the data get from a lab network to the cme computer? They're still missing piece there. 
+
+Speaker 1 (08:45)
+I understand yeah, Caleb's about that. 
+
+Speaker 5 (08:46)
+I think we're probably just going to have to do manual data entry into the system if we don't have anything linked 
+
+Speaker 3 (08:52)
+Okay, that's kind of what we talk about the 2 options that are available to us in the timeframe that we're talking about, because we know single monitors, years out, Mr. Kirsten, sort of we have the existing sap systems from here to GM's build, if S manual entry and everything on the right, it has a quality module, it'll track us up, but it's almost there's no integration. There's no intriguation all and then we have that advantage, which will be again, probably manual release of the game, and then we can work on, because I think we're trying to, you know, give you guys tiers of what do I have to have? 
+
+Speaker 3 (09:14)
+I want to have later, we'll start a manual entry, and then want to move towards immigration so both integrated manual entry can start, so I think from the perspective of the cars we have this week. It's like if those are equal from that perspective that we'd rather have something. It's a little more integrated, like some model which would mean 
+
+Speaker 4 (09:30)
+Because the integration is blood. Exactly, we're talking a lot from the instruments itself, where we're 
+
+Speaker 3 (09:33)
+No, sorry, I mean, data, visibility and connectivity like, because I can create that hierarchy, and that lineage to examples. It's connected 
+
+Speaker 1 (09:39)
+And like what I was saying, there's there's needs around this live data. This, the super set of live data that by the python, some of which is tested Kentucky, some of which is still testing detect that all needs to come together to so again. In theory, we could use the system that's local. 
+
+Speaker 1 (09:54)
+To severe graphic hair to secure graphite, but now we've got all that pilot generated data in a different system which stood up here, how to get that back to the B.Tech or go back into ExxonMobil, and now we're trying to match up process data in process ample data finish product data for B.Tech across these disparate streams, if we can break it down to basically 2 streams, that's a little bit easier, the piece accounted from the pilot process units we're already bringing some of the data to daily, so that's proven the pieces of live and going into other ExxonMobil systems. 
+
+Speaker 1 (10:19)
+And neuropathies, you know, that's happening, broadly speaking, so we're not reading any too big 
+
+Speaker 2 (10:25)
+I think it would be good even to see if Caleb can get access and account just so we can start doing some good thing and Caleb, I would be interested. It seems like since you're the loud contact there I'd be interested in knowing like how many how many distinct tests do you like how many? Tests, do you guys need You know, the first-quarter, and like, what's the what's kind of the data shape right? 
+
+Speaker 2 (10:45)
+Are the matrices, how big, or how big is that kind of data, since it's being mainly under just calculus? 
+
+Speaker 5 (10:50)
+All right, they turn out like the number of individual analyzes. We would have to create 
+
+Speaker 2 (10:53)
+I'd be like, yeah, the number of test methods 
+
+Speaker 5 (10:57)
+Putting a lot of that together right now, so I'll give you an ongoing updated list. 
+
+Speaker 1 (11:00)
+President. Okay, I probably it probably wouldn't. Those testicles look like, not just another analysis, but I think one of the expenses is interested in data points, or is this like a time series of data over, you know, how does this product change? 
+
+Speaker 1 (11:11)
+Okay, we're aware right? That's the other two different. They didn't integrate two different things. 
+
+Speaker 2 (11:15)
+Yeah, like, if you're doing, like some sort of like time based test right? You might have a curved or a plot, or are you just interested in providing single numerical data, right? Like time to set or something like that. 
+
+Speaker 2 (11:26)
+I don't know, I don't know what your pests are, but I do think I do think if it would be useful. So it'll be considered all of that master data in my footage, so it would be good to start, you know, formalizing what those master data requirements are how many tests are we talking about what is the shape of the data that's being output? We're going to have to define the equipment, right? 
+
+Speaker 2 (11:43)
+That is being used to generate those data. There's a bunch of master data, right? And I can send you it template that might help you start thinking about how we would need to collect that altogether. 
+
+Speaker 2 (11:53)
+To get it to my advantage. Or do you think have you started? You said you started working on that? 
+
+Speaker 2 (11:59)
+So do you think? What kind of time front do you think it would be reasonable to get that 
+
+Speaker 5 (12:04)
+I don't know how much information you're requiring of me. It's hard to give you a timeline, but we have a couple of pieces of equipment in place right now, we have a list of vehicles that come in. We have most of our procedures already defined, but with each of those I don't have exactly what I say to watch how many individual pieces of data would need to be input. 
+
+Speaker 5 (12:18)
+Until I've been able to get you the full look of what data looks like right now. I say that like sort of the screening tests, I don't know exactly how many screens are involved in that measurement to know how many data inputs for that one analysis would be. So those things would be in defined right now. 
+
+Speaker 5 (12:30)
+So okay 
+
+Speaker 1 (12:31)
+We're building the engine model on TikTok. 
+
+Speaker 2 (12:33)
+Yeah, yeah, another question, are you guys? Do you have you heard anything about like? Q Kim G or diams. 
+
+Speaker 2 (12:41)
+Okay, you are so 
+
+Speaker 5 (12:42)
+We're building that at the same time. 
+
+Speaker 2 (12:44)
+You do that too, yeah. That so is all the daily journal generating for risk, I guess. 
+
+Speaker 5 (12:49)
+As of this moment, yes, because I don't, I don't think anything we're building this currently explicitly for the pilot plate, and my body said a second ago, that final products get shipped to B.Tech for that release. So everything that we have as of this moment is process only, but that is in discussion to see if any of that might be medium risk 
+
+Speaker 2 (13:07)
+Okay, so we'll have to keep that plugin as we, because the reason why is we might need to promote some quality related data and practices but the other question so are the tests that you need to run, are there in Kentucky, the same tests that are currently being going to detect where they are there? Because they're overlap, or they totally different. 
+
+Speaker 5 (13:25)
+There's a couple of things that will mirror because we will have some similar instruments by some exact same instruments. And we'll start doing, you know, Ram Robin, so there will be comparative data 
+
+Speaker 2 (13:38)
+What is the do you need the round robins to be completed before the end of the first-quarter, particularly like when you're before you produce a data, right? 
+
+Speaker 5 (13:46)
+I mean, we're going to have to qualify everything in the house first before we start doing true round, Robin kind of stuff update on that specific for round Robin, they're probably not done by first-quarter, I think the main thing would just be that for this exercise, to get something set up just so we could enter our own data. And then progress for new 
+
+Speaker 2 (14:01)
+Yeah, it would be really useful to know the full set of tests that are being that are already being done at V tech, like if you have activity, ids, found an ideals so we can pull that master data and ideally that might help accelerate for you guys, what, you know, generating all of that master data that we would just want to know what are the additional test methods that are not currently part of that list that we need to work with you guys to develop all of that, so I think that would probably be the first step is identifying the tests that are currently on a B.Tech, the activity ids, and then identifying a list of additional testing methods that you're going to be doing at Kentucky, that are part of that bet list and Yeah, I think if you're playing on annually. 
+
+Speaker 2 (14:43)
+Entering the data, it has been a cme. It towards a matter of getting the quality practices in place. Getting the master data, find Getting the site related masturbated processes But it's almost going to be like a third party lab situation. 
+
+Speaker 2 (15:02)
+I'm discussing you need to check the quality of people how they want to handle it. 
+
+Speaker 1 (15:05)
+That's a good way of trying to I mean, that's A In terms of connectivity, that's probably a better brain forward, trying to stand up. The third party, the third party pict. 
+
+Speaker 2 (15:16)
+Yeah How do you see anything kind of like that? Where that there's like another site where they're kind of treated as a third party? I'm wondering if maybe Brazil or someone in South America, I just I don't know, yeah. 
+
+Speaker 5 (15:26)
+Yeah 
+
+Speaker 4 (15:27)
+Not the last few minutes to tell that I'm worried about seeing anything focused on that specifically. It's supposed to be a big lapse, but it's I circle back to yasini and says she's lonely set on that stuff, and she could probably give examples. 
+
+Speaker 1 (15:39)
+I think the other way to me the other way of looking at it is if we work sitting in the pilot up in Kentucky because of the specific furnaces that we need that already there at thawkins website and we're doing this in daytown, like what would be the proposal in the landscape at that point, right? So we're building out any pilot plant in daytown, and that's what's going to be done at bt. You have more integration with the insurance themselves, but a lot of what we're talking about would be the same in terms of what system I would think would be. 
+
+Speaker 1 (15:59)
+The same in terms of what system we're doing, it's all the same considerations you're talking about since there, but I think we'd be leveraging the defect facilities for the testing and those protocols notificating 57 years ago. 
+
+Speaker 2 (16:10)
+Yeah, I guess the difference is that those are. Those are actually like the ones that be tech are actually glo labs so that they're already fully embedded in all of the data quality requirements, security requirements, all that tough stuff part of the network. 
+
+Speaker 3 (16:23)
+Bros, we talk about describing this as a third party lab, so initially, I'm curious, is this a step in the same direction that we then build on to do integration of the instruments in the future, or is that actually going to completely rebuild it into a off a different direction and talk about connecting the instrumentation, that cable stand up into the network and then allowing it into leverage. 
+
+Speaker 2 (16:42)
+I think I don't think we would need to rebuild it, right once we have that master data defined, that should be the bridge, we need the critical piece, there would be like the research it. How are they getting? How are they getting the equipment on the same network? 
+
+Speaker 2 (16:56)
+That's really the problem that we can Expand what we've done with lab, manage and build in like final cursors, and help automate some of those so that they're not mainly entering things, but yeah, that would be more of a research, it related setup, sometimes before we 
+
+Speaker 1 (17:10)
+I can body look at the label in the diagram as we build out the ExxonMobil network and start to introduce that to the Kentucky site, what's good to talk about with the research it networks, and some of those things would be a segmented network off of our Lord, and we would make sure that we put those it ranges and all the configurations in place so that we could start to do that integration and build that as time goes on, and that we're already trying to design the network and start developing equipment orders, so they can progress that as early as possible as it turns out, so I think we would. 
+
+Speaker 1 (17:33)
+Be able to leverage that, and just continue to incrementally, add those components into the picture for Kentucky, and then as we start to stand up and pull forward some of the systems for ag. One, we can have a discussion at the right point in time of what stays in what we're talking about here for the pilot planet, what stays for what goes into strategic systems, for example, manager commercial unit, or doing everything over to kind of center's point that the pilot plant isn't really Geo advantage long-term maybe what we put in today, or maybe it makes sense for the sites standpoint to move it all over into one. 
+
+Speaker 1 (18:00)
+System and line a lot of the commercial, like we can manage that make those decisions and manage that as those components become available until we're talking, a lot of switchers are describing that we're talking about for lab bandage, and how those lab insurance would be integrated. The components are either similar components that we got to put in for the fullboard quality management processes and capabilities. 
+
+Speaker 3 (18:17)
+And I was just trying to understand this, it's like, oh, this is a distreet thing. Hey, we gotta connect it. And then we've had another initiative to kind of build some household, or is it just kind of a continuous rolling out improvements over the time just to understand from the organizational aspect. 
+
+Speaker 3 (18:26)
+What we're talking about? 
+
+Speaker 2 (18:28)
+Yeah, I think I think once that network piece is established, there will be some additional work, so there will be an additional initiative to I would say, do some build some of that automation, convert tracking data. And it depends on the complexity of the data, but I mean, if the lab is continuing to onboard additional test methods, right? Like, you're reacting to whatever you learn, so you need additional information. 
+
+Speaker 2 (18:49)
+I mean, that would be a continuous thing that support as well. 
+
+Speaker 1 (18:54)
+Can you say something? 
+
+Speaker 5 (18:55)
+This is kind of gonna say almost everything you said sales that the end goal in a lot of the stuff that is going to the pipeline will eventually end up in a big commercial lab. So doing a ton of work to fully integrate this into lab vantage that would then just be replaced by manager down the road, if I'm already, I'm looking at staffing right like thinking of the increased workload of manually doing all those kinds of I'm already staffing for and planning on doing manual data entry, like I don't think, building the connections from instruments into the network, and then having to redo that layer, looking at the cost of benefit ratio of that so as long as I can get you the data into the system manually the whole time, then we can do all the work later. 
+
+Speaker 5 (19:29)
+If everybody's happy that I can give you that data in a simple form. Great, let's not overwork, the issue just give me what I the minimum I need to give you the minimum that you need until the full system comes in, right so sorry. Yeah, so don't draw don't overwork, it Spencer, what let's just build the best base level system, we can and tell everybody's happy enough. 
+
+Speaker 5 (19:44)
+And then we'll leave it there until the big stuff comes into play. 
+
+Speaker 3 (19:48)
+Okay, it wasn't my lens is just from a quality and consistency perspective, right? More maintenance. You have the more like you are faffing your air, and we are making decisions, so real data as it is individual. 
+
+Speaker 3 (19:58)
+If a couple of things are setting us up in the wrong direction, you can lose time we can't flip so that's from my head. Okay, I don't think it changes the decision right now, but I do wonder, because that is an aspect that we got cont. 
+
+Speaker 5 (20:06)
+That worries me just as much as it does you, and even some of the instrument choices that we're pushing are going to go to that exact point. If it's not much work Spencer, I'm on the marble, Bobby, if it is a lot of work, I'm morbid, was set up movie, so I'm gonna be flexible to sport, whatever we end up doing. 
+
+Speaker 2 (20:21)
+Yeah, I would just reinforce like the bottom line there, I think would be the it security piece, getting it out of that work. I don't think the I don't think the subsequent automation would be as difficult. That's my assumption. 
+
+Speaker 1 (20:31)
+Not the same day and probably, but I said just what it was probably some of the foundations of that, and so you're instead of generating a data getting that into a cloud that can be uploaded, that probably is not a very important matter what the target is, you know, if that party changes right. So some of those pieces, you know, you're not going to have to start back from scratch, quickly to regrow, that mapping even some of the tools that those athletes are starting, but You see me sort of 
+
+Speaker 5 (20:52)
+That's gonna save. I mean, if it's If creating a network, I mean, I'm going to see a me there on their Wi-Fi, so it's definitely definitely doable thing. And if it has to, we can create just one computer getting step-like in and out several but sits in one place. 
+
+Speaker 5 (21:04)
+And that's where everybody goes like we can make it pretty simple because it's not, it's not a big operation right now and it won't even be one of those podcasts fully running. So it might not be too much work in that sense, right? 
+
+Speaker 1 (21:14)
+Yeah, I mean, you can work with Eric to whatever jobs you would need and connectivity. I find recommend doing something wired, but we can. It's the same thing that you're talking about how you're connected to the second, and also the other folks that are working there doing that We're reading some of those things now and then that will continue to get easier as we're able to get the notable I have a couple minutes Uber time, I think of good discussion sounds like we've got alignment with the follow-ups scale's ability, the responsibility access my vantage from Kentucky, and then some at least share what we know now in terms of the test. 
+
+Speaker 1 (21:45)
+Cases, test methods that's procedures that have played a Joe on that and see if we can 
+
+Speaker 4 (21:50)
+Before I tried that, we should have access to that advantage. Now, it's not the next 15 minutes. 
+
+Speaker 5 (21:53)
+It's that sorry, but we're having shovel side here, so I'll give it a few more minutes and I'll recapitulate. 
+
+Speaker 4 (21:57)
+Yeah, it's been onto a proof at least the 2 roles that I gave you, and then, but it should within the next, I don't think some propagated assistance. We should have access, okay. 
+
+Speaker 1 (22:05)
+I'm all sitting at the AI notes a little bit and the dog 
